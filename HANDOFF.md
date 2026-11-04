@@ -5,8 +5,8 @@ _Last updated: 2026-10-22 by Muse Spark (opencode) - S2 batch-3 prep: batch-3 en
 <!-- STATUS:BEGIN (generated from docs/STATUS.yaml; do not edit) -->
 
 Plan of record: docs/PLAN_V2.md (sha256 fd3cd030dd71…, method vv2.6)
-Current step: S4; STATUS.yaml updated: 2026-10-22
-Last gate: green - ruff ok / format ok / mypy --strict ok / pytest green / coverage 85.92% / plan-compliance ok
+Current step: S5; STATUS.yaml updated: 2026-10-22
+Last gate: green - ruff ok / format ok / mypy --strict ok / pytest green / coverage 87.68% / plan-compliance ok
 Counts: queue pairs 244/245, labels 243, quarantined 0, gold 32, gold open items 1, calibration sample 38
 
 <!-- STATUS:END -->
@@ -22,13 +22,13 @@ deterministic streaming engine (Python reference + MQL5 port). Plan of record:
 
 ## 2. Current status
 
-- Current step: S3 in progress (Phase 5b: market data layer + session calendar + axis resolution) — see `docs/STATUS.yaml`; S0/S1/S2 done
+- Current step: S5 (Gold-Test then Silver-Dev labeling, parallel with S6) — see `docs/STATUS.yaml`; S0/S1/S2/S3/S4 done
 - Plan of record: docs/PLAN_V2.md (sha256 fd3cd030dd717d4c…, method v2.6, ADR-012); `docs/MASTER_PROMPT.md` superseded for phase order/sizing/process
-- Phase status: predecessor phases 0-4 done; wave-2 fill-out done (queue 244/244, 162 labels); S0 done; S1 done; S2 done (commit 30c2ab1, tag S2-done)
-- Last green quality gate: 2026-10-25 (ruff ✓ / format ✓ / mypy --strict ✓ / pytest green, 273 collected / coverage 86.97% ≥85)
+- Phase status: predecessor phases 0-4 done; S0 done; S1 done; S2 done (commit 30c2ab1, tag S2-done); S3 done (commit b87a7c5, tag S3-done); S4 done (date alignment + label→bar attachment)
+- Last green quality gate: 2026-11-04 (ruff ✓ / format ✓ / mypy --strict ✓ / pytest green, coverage 87.68% ≥85)
 - S3 infrastructure complete: `session_calendar.py` (DST/half-day/78-bar RTH), `market_bars.py` (CSV adapter + coverage), `axis_calibration.py` (placeholder), MQL5 export scripts (`ExportSymbols.mq5`, `ExportRatesM5.mq5`, `ParityExport.mq5`), `docs/MT5_EXPORT.md`, `scripts/resolve_axis.py`, `scripts/market_validate.py`, CLI `coverage` + `data-check`, config files (`broker_time.yaml`, `calendar_us.yaml`, `default.yaml`)
 - S3 tests: `test_session_calendar.py`, `test_market_bars.py`, `test_market_validate.py` — all passing
-- **BLOCKED at CHECKPOINT B:** no MT5 M5 CSVs in `data/market/raw/` yet. Need user to export US500 + SP500Z6 (+ siblings) per `docs/MT5_EXPORT.md` before broker-time validation, similarity gate, and coverage probe can run against real data.
+- CHECKPOINT B resolved: US500 M5 CSV in `data/market/raw/` (394,817 rows, 2020-07-22 .. 2026-10-23, n_cov=1209 complete RTH sessions). Coverage probe (`coverage.json`) and data-check (`data_check.json`) already run against real data.
 
 ## 3. What was done in this session
 

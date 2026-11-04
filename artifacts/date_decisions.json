@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "checkpoint": "D",
+  "note": "Checkpoint D decisions for ambiguous dates. Both Sunday dates inside coverage window are marked non_attachable because no established project rule or reliable source evidence determines whether they refer to the previous or next trading session. Original S2 label dates are preserved unchanged; no artificial date override mapping is created.",
+  "decisions": {
+    "74b07ffbe6c9": "non_attachable",
+    "eb744a59b92e": "non_attachable"
+  },
+  "reasons": {
+    "74b07ffbe6c9": "No established rule or reliable source evidence to map to previous/next trading session; do not guess.",
+    "eb744a59b92e": "No established rule or reliable source evidence to map to previous/next trading session; do not guess."
+  }
+}

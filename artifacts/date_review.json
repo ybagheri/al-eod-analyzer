@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "checkpoint": "D",
+  "note": "Ambiguous and missing dates require user decision before attachment. Do not guess; record the decision here.  Never create an artificial date override mapping for a non_attachable decision.",
+  "ambiguous": [
+    {
+      "image_id": "74b07ffbe6c9",
+      "original_date": "2026-03-22",
+      "normalized_date": "2026-03-22",
+      "classification": "ambiguous",
+      "session": null,
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "date field present: datetime.date(2026, 3, 22)",
+          "ok": true
+        },
+        {
+          "step": "parse",
+          "detail": "date already parsed: 2026-03-22",
+          "ok": true
+        },
+        {
+          "step": "coverage",
+          "detail": "2026-03-22 inside coverage window",
+          "ok": true
+        },
+        {
+          "step": "trading_day",
+          "detail": "2026-03-22 is closed (weekend/holiday)",
+          "ok": false
+        }
+      ],
+      "needs_review": true,
+      "decision": "non_attachable"
+    },
+    {
+      "image_id": "eb744a59b92e",
+      "original_date": "2024-11-10",
+      "normalized_date": "2024-11-10",
+      "classification": "ambiguous",
+      "session": null,
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "date field present: datetime.date(2024, 11, 10)",
+          "ok": true
+        },
+        {
+          "step": "parse",
+          "detail": "date already parsed: 2024-11-10",
+          "ok": true
+        },
+        {
+          "step": "coverage",
+          "detail": "2024-11-10 inside coverage window",
+          "ok": true
+        },
+        {
+          "step": "trading_day",
+          "detail": "2024-11-10 is closed (weekend/holiday)",
+          "ok": false
+        }
+      ],
+      "needs_review": true,
+      "decision": "non_attachable"
+    }
+  ],
+  "missing": [
+    {
+      "image_id": "54e906d39e09",
+      "original_date": null,
+      "normalized_date": null,
+      "classification": "missing",
+      "session": null,
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "label has no date field",
+          "ok": false
+        }
+      ],
+      "needs_review": false,
+      "decision": "pending"
+    },
+    {
+      "image_id": "5f578e1b453d",
+      "original_date": null,
+      "normalized_date": null,
+      "classification": "missing",
+      "session": null,
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "label has no date field",
+          "ok": false
+        }
+      ],
+      "needs_review": false,
+      "decision": "pending"
+    },
+    {
+      "image_id": "a9d707ed92f6",
+      "original_date": null,
+      "normalized_date": null,
+      "classification": "missing",
+      "session": null,
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "label has no date field",
+          "ok": false
+        }
+      ],
+      "needs_review": false,
+      "decision": "pending"
+    },
+    {
+      "image_id": "aa65bbe62442",
+      "original_date": null,
+      "normalized_date": null,
+      "classification": "missing",
+      "session": null,
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "label has no date field",
+          "ok": false
+        }
+      ],
+      "needs_review": false,
+      "decision": "pending"
+    }
+  ]
+}

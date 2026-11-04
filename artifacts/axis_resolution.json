@@ -1,0 +1,155 @@
+{
+  "fixtures_dir": "tests\\fixtures\\batch3",
+  "n_fixtures": 4,
+  "note": "Verdict pending broker bars (CHECKPOINT B) + chart anchor bar-index hints (S2 labels)",
+  "results": {
+    "ag_44b": {
+      "chart_date": "2020-09-01",
+      "hypotheses": [
+        {
+          "median_cx_error_px": null,
+          "n_markers_scored": 0,
+          "name": "H_PT",
+          "note": "no usable date markers (next_session markers skipped)"
+        },
+        {
+          "median_cx_error_px": null,
+          "n_markers_scored": 0,
+          "name": "H_ET+0",
+          "note": "no usable date markers (next_session markers skipped)"
+        },
+        {
+          "median_cx_error_px": null,
+          "n_markers_scored": 0,
+          "name": "H_ET+12",
+          "note": "no usable date markers (next_session markers skipped)"
+        },
+        {
+          "median_cx_error_px": null,
+          "n_markers_scored": 0,
+          "name": "H_ET+13",
+          "note": "no usable date markers (next_session markers skipped)"
+        }
+      ],
+      "image_size": [
+        1920,
+        1080
+      ],
+      "n_markers": 2,
+      "n_ticks": 14,
+      "px_per_bar": 10.779840848806366,
+      "px_per_minute": 2.155968169761273
+    },
+    "ag_479": {
+      "chart_date": "2023-03-30",
+      "hypotheses": [
+        {
+          "median_cx_error_px": 711.8353846153843,
+          "n_markers_scored": 2,
+          "name": "H_PT",
+          "note": "median |cx error| in pixels for date markers"
+        },
+        {
+          "median_cx_error_px": 693.75,
+          "n_markers_scored": 2,
+          "name": "H_ET+0",
+          "note": "median |cx error| in pixels for date markers"
+        },
+        {
+          "median_cx_error_px": 693.75,
+          "n_markers_scored": 2,
+          "name": "H_ET+12",
+          "note": "median |cx error| in pixels for date markers"
+        },
+        {
+          "median_cx_error_px": 693.75,
+          "n_markers_scored": 2,
+          "name": "H_ET+13",
+          "note": "median |cx error| in pixels for date markers"
+        }
+      ],
+      "image_size": [
+        1920,
+        1080
+      ],
+      "n_markers": 2,
+      "n_ticks": 25,
+      "px_per_bar": 17.163461538461537,
+      "px_per_minute": 3.4326923076923075
+    },
+    "ag_519": {
+      "chart_date": "2024-09-11",
+      "hypotheses": [
+        {
+          "median_cx_error_px": 562.993029655647,
+          "n_markers_scored": 2,
+          "name": "H_PT",
+          "note": "median |cx error| in pixels for date markers"
+        },
+        {
+          "median_cx_error_px": 530.0,
+          "n_markers_scored": 2,
+          "name": "H_ET+0",
+          "note": "median |cx error| in pixels for date markers"
+        },
+        {
+          "median_cx_error_px": 530.0,
+          "n_markers_scored": 2,
+          "name": "H_ET+12",
+          "note": "median |cx error| in pixels for date markers"
+        },
+        {
+          "median_cx_error_px": 530.0,
+          "n_markers_scored": 2,
+          "name": "H_ET+13",
+          "note": "median |cx error| in pixels for date markers"
+        }
+      ],
+      "image_size": [
+        1920,
+        1080
+      ],
+      "n_markers": 2,
+      "n_ticks": 22,
+      "px_per_bar": 13.336326658700559,
+      "px_per_minute": 2.667265331740112
+    },
+    "ag_554a": {
+      "chart_date": "2024-07-24",
+      "hypotheses": [
+        {
+          "median_cx_error_px": 554.9259924976554,
+          "n_markers_scored": 2,
+          "name": "H_PT",
+          "note": "median |cx error| in pixels for date markers"
+        },
+        {
+          "median_cx_error_px": 541.75,
+          "n_markers_scored": 2,
+          "name": "H_ET+0",
+          "note": "median |cx error| in pixels for date markers"
+        },
+        {
+          "median_cx_error_px": 541.75,
+          "n_markers_scored": 2,
+          "name": "H_ET+12",
+          "note": "median |cx error| in pixels for date markers"
+        },
+        {
+          "median_cx_error_px": 541.75,
+          "n_markers_scored": 2,
+          "name": "H_ET+13",
+          "note": "median |cx error| in pixels for date markers"
+        }
+      ],
+      "image_size": [
+        1280,
+        720
+      ],
+      "n_markers": 2,
+      "n_ticks": 20,
+      "px_per_bar": 13.381785974783787,
+      "px_per_minute": 2.6763571949567573
+    }
+  }
+}

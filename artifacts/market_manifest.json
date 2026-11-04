@@ -1,0 +1,117 @@
+{
+  "raw_dir": "E:\\al-eod-analyzer\\data\\market\\raw",
+  "ok": false,
+  "symbols_scan_present": true,
+  "files": [
+    {
+      "symbol": "US500",
+      "file": "rates_US500_M5.csv",
+      "sha256": "26a85d69006880bc920f3c5b92ce55fe9db54e201a66b76a4b70e63c106f8369",
+      "n_errors": 0,
+      "errors": [],
+      "n_anomalies": 2,
+      "anomalies": [
+        "line255122:duplicate_time",
+        "line353180:duplicate_time"
+      ],
+      "coverage": {
+        "n_rows": 394817,
+        "first_ts": "2020-07-22 16:00:00",
+        "last_ts": "2026-10-23 23:50:00",
+        "n_days": 1619,
+        "bars_per_day_min": 7,
+        "bars_per_day_max": 277,
+        "bars_per_day_median": 264,
+        "days_with_288_bars": 0,
+        "missing_weekdays": [
+          "2020-12-25",
+          "2021-01-01",
+          "2021-12-24",
+          "2022-04-15",
+          "2022-12-26",
+          "2023-01-02",
+          "2023-12-25",
+          "2024-01-01",
+          "2024-03-29",
+          "2024-12-25",
+          "2025-01-01",
+          "2025-04-18",
+          "2025-12-25",
+          "2026-01-01"
+        ],
+        "gaps_over_3_days": [
+          {
+            "from": "2020-12-24",
+            "to": "2020-12-28",
+            "calendar_days": 4
+          },
+          {
+            "from": "2020-12-31",
+            "to": "2021-01-04",
+            "calendar_days": 4
+          },
+          {
+            "from": "2021-12-23",
+            "to": "2021-12-27",
+            "calendar_days": 4
+          },
+          {
+            "from": "2022-04-14",
+            "to": "2022-04-18",
+            "calendar_days": 4
+          },
+          {
+            "from": "2022-12-23",
+            "to": "2022-12-27",
+            "calendar_days": 4
+          },
+          {
+            "from": "2022-12-30",
+            "to": "2023-01-03",
+            "calendar_days": 4
+          },
+          {
+            "from": "2023-12-22",
+            "to": "2023-12-26",
+            "calendar_days": 4
+          },
+          {
+            "from": "2023-12-29",
+            "to": "2024-01-02",
+            "calendar_days": 4
+          },
+          {
+            "from": "2024-03-28",
+            "to": "2024-04-01",
+            "calendar_days": 4
+          },
+          {
+            "from": "2025-04-17",
+            "to": "2025-04-21",
+            "calendar_days": 4
+          }
+        ]
+      },
+      "first_ts": "2020-07-22 16:00:00",
+      "last_ts": "2026-10-23 23:50:00",
+      "export_info": {
+        "symbol": "US500",
+        "description": "Standard & Poor's 500",
+        "path": "Indices\\Indices CFD 2\\US500",
+        "digits": "1",
+        "point": "0.1",
+        "tick_size": "0.1",
+        "tick_value": "0.10",
+        "contract_size": "1.00",
+        "expiration": "",
+        "trade_mode": "4",
+        "currency_profit": "USD",
+        "currency_margin": "USD",
+        "bar_count": "394817",
+        "first_bar": "2020-07-22 16:00:00",
+        "last_bar": "2026-10-23 23:50:00"
+      },
+      "bar_count_matches_info": true
+    }
+  ]
+}

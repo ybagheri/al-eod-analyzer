@@ -1,0 +1,123 @@
+{
+  "broker_rule": "server = ET + 7 h (US DST)",
+  "direction_agreement": 0.8571428571428571,
+  "gate_decision": "GO-STRUCTURAL",
+  "go_fine": false,
+  "go_structural": true,
+  "median_bar_index_error": 0.0,
+  "n_valid": 7,
+  "n_with_anchors": 9,
+  "raw_csv": "data\\market\\raw\\rates_US500_M5.csv",
+  "results": [
+    {
+      "day": "2023-06-22",
+      "dir_a": "up",
+      "dir_h": "up",
+      "dir_match": true,
+      "hi_a": 77,
+      "hi_e": 1,
+      "hi_h": 78,
+      "id": "09bb32c388fa",
+      "lo_a": 1,
+      "lo_e": 1,
+      "lo_h": 2,
+      "n": 78
+    },
+    {
+      "day": "2023-02-13",
+      "dir_a": "up",
+      "dir_h": "up",
+      "dir_match": true,
+      "hi_a": 54,
+      "hi_e": 0,
+      "hi_h": 54,
+      "id": "0c3c16440e61",
+      "lo_a": 1,
+      "lo_e": 0,
+      "lo_h": 1,
+      "n": 78
+    },
+    {
+      "day": "2025-03-04",
+      "dir_a": "down",
+      "dir_h": "down",
+      "dir_match": true,
+      "hi_a": 70,
+      "hi_e": 1,
+      "hi_h": 71,
+      "id": "1482a480053f",
+      "lo_a": 10,
+      "lo_e": 1,
+      "lo_h": 11,
+      "n": 78
+    },
+    {
+      "day": "2024-08-20",
+      "dir_a": "down",
+      "dir_h": "flat",
+      "dir_match": false,
+      "hi_a": 5,
+      "hi_e": 0,
+      "hi_h": 5,
+      "id": "225420eb92a0",
+      "lo_a": 42,
+      "lo_e": 0,
+      "lo_h": 42,
+      "n": 78
+    },
+    {
+      "day": "2022-10-19",
+      "dir_a": "up",
+      "dir_h": "up",
+      "dir_match": true,
+      "hi_a": 12,
+      "hi_e": 0,
+      "hi_h": 12,
+      "id": "29bdc49c41ad",
+      "lo_a": 43,
+      "lo_e": 0,
+      "lo_h": 43,
+      "n": 78
+    },
+    {
+      "day": "2020-01-21",
+      "id": "3836e286d67e",
+      "skipped": true
+    },
+    {
+      "day": "2024-02-09",
+      "dir_a": "up",
+      "dir_h": "up",
+      "dir_match": true,
+      "hi_a": 63,
+      "hi_e": 1,
+      "hi_h": 62,
+      "id": "3fe93407e2d4",
+      "lo_a": 0,
+      "lo_e": 0,
+      "lo_h": 0,
+      "n": 77
+    },
+    {
+      "day": "2023-10-25",
+      "dir_a": "down",
+      "dir_h": "down",
+      "dir_match": true,
+      "hi_a": 0,
+      "hi_e": 0,
+      "hi_h": 0,
+      "id": "430055a59e82",
+      "lo_a": 52,
+      "lo_e": 1,
+      "lo_h": 51,
+      "n": 78
+    },
+    {
+      "day": "2019-11-18",
+      "id": "bb12359b02fb",
+      "skipped": true
+    }
+  ],
+  "stop": false,
+  "tolerance_bars": 5
+}

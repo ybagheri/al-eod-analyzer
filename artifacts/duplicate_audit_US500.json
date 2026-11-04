@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "symbol": "US500",
+  "note": "Deterministic deduplication audit. Raw CSV files are unchanged. Identical duplicates are consolidated (first occurrence kept). Conflicting duplicates are both kept and flagged.",
+  "raw_preserved": true,
+  "n_duplicates_removed": 2,
+  "n_conflicting_kept": 0,
+  "duplicates": [
+    {
+      "line_number": 255122,
+      "timestamp_server": "2024-11-01 00:00:00",
+      "is_identical": true,
+      "kept_line": 255121,
+      "disposition": "removed_identical_duplicate"
+    },
+    {
+      "line_number": 353180,
+      "timestamp_server": "2026-03-26 00:00:00",
+      "is_identical": true,
+      "kept_line": 353179,
+      "disposition": "removed_identical_duplicate"
+    }
+  ]
+}

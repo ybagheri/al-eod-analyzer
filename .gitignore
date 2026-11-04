@@ -39,6 +39,7 @@ artifacts/crops/
 artifacts/overlays/
 artifacts/review*/
 artifacts/eval/backtests/
+artifacts/label_attachment.json
 *.log
 
 # Batch-3 calibration support files (image-derived OCR: contains price-axis
