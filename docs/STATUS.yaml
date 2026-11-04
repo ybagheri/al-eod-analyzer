@@ -13,7 +13,7 @@ steps:
   S1: {name: "Dependency and environment repair", status: done, commit: 3fd83a8}  # 3fd83a8 + 0c776a4 + step-final; wheelhouse workflow offline-install demonstrated
   S2: {name: "Extraction v3: compact schema, validator-gated writes, anchors", status: done, commit: 30c2ab1}  # ..63ddbc6 + b5f62ab + 3ff9a14; tag S2-done 3ff9a14
   S3: {name: "Phase 5b: market data layer + session calendar + axis resolution", status: done, commit: b87a7c5}  # tag S3-done
-  S4: {name: "Phase 5c: date alignment and label->bar attachment", status: done, commit: d119a93}  # tag S4-done
+  S4: {name: "Phase 5c: date alignment and label->bar attachment", status: done, commit: 704dcac}  # tag S4-done
   S5: {name: "Phase 5a-reduced: Silver-Dev and Gold-Test labeling", status: pending, commit: null}
   S6: {name: "Phase 6: Python streaming engine v0", status: pending, commit: null}
   S7: {name: "Phase 7: evaluation framework + first baseline report", status: pending, commit: null}
