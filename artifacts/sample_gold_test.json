@@ -1,0 +1,803 @@
+{
+  "chosen_dates": [
+    "2026-07-22",
+    "2026-07-21",
+    "2026-07-20",
+    "2026-07-17",
+    "2026-07-16",
+    "2026-07-15",
+    "2026-07-14",
+    "2026-07-13",
+    "2026-07-09",
+    "2026-07-08",
+    "2026-07-07",
+    "2026-07-06",
+    "2026-07-01",
+    "2026-06-30",
+    "2026-06-29",
+    "2026-06-25",
+    "2026-06-24",
+    "2026-06-23",
+    "2026-06-22",
+    "2026-06-17",
+    "2026-06-16",
+    "2026-06-15",
+    "2026-06-12",
+    "2026-06-11",
+    "2026-06-10",
+    "2026-06-09",
+    "2026-06-08",
+    "2026-06-07",
+    "2026-06-04",
+    "2026-06-03",
+    "2026-06-02",
+    "2026-06-01",
+    "2026-05-28",
+    "2026-05-27",
+    "2026-05-21",
+    "2026-05-20",
+    "2026-05-19",
+    "2026-05-18",
+    "2026-05-14",
+    "2026-05-13",
+    "2026-05-12",
+    "2026-05-11",
+    "2026-05-07",
+    "2026-05-06",
+    "2026-05-05",
+    "2026-05-04",
+    "2026-04-30",
+    "2026-04-29",
+    "2026-04-28",
+    "2026-04-27",
+    "2026-04-23",
+    "2026-04-22",
+    "2026-04-21",
+    "2026-04-20",
+    "2026-04-16",
+    "2026-04-15",
+    "2026-04-14",
+    "2026-04-13",
+    "2026-04-09",
+    "2026-04-08",
+    "2026-04-07",
+    "2026-04-06",
+    "2026-04-01",
+    "2026-03-31",
+    "2026-03-30",
+    "2026-03-29",
+    "2026-03-26",
+    "2026-03-24",
+    "2026-03-23",
+    "2026-03-20",
+    "2026-03-19",
+    "2026-03-18",
+    "2026-03-17",
+    "2026-03-16",
+    "2026-03-15",
+    "2026-03-12",
+    "2026-03-11",
+    "2026-03-10",
+    "2026-03-09",
+    "2026-03-05"
+  ],
+  "coverage_window": {
+    "end": "2026-10-23",
+    "start": "2020-07-22"
+  },
+  "date_range": {
+    "end": "2026-07-22",
+    "start": "2026-03-05"
+  },
+  "day_type_breakdown": {
+    "bear_trend_from_open": 8,
+    "bear_trending_trading_range": 1,
+    "broad_bear_channel": 11,
+    "broad_bull_channel": 4,
+    "bull_trend_from_open": 12,
+    "bull_trend_resumption": 2,
+    "bull_trending_trading_range": 1,
+    "small_pullback_bull_trend": 6,
+    "spike_and_channel_bear": 5,
+    "spike_and_channel_bull": 1,
+    "trading_range": 33,
+    "trading_range_bull_breakout": 1,
+    "trend_reversal_to_bull": 1,
+    "unmapped": 9
+  },
+  "family_breakdown": {
+    "broad_channel": 15,
+    "small_pullback_trend": 6,
+    "spike_and_channel": 6,
+    "tr_breakout": 1,
+    "trading_range": 33,
+    "trend_from_open": 20,
+    "trend_resumption": 2,
+    "trend_reversal": 1,
+    "trending_trading_range": 2,
+    "unmapped/other": 9
+  },
+  "frozen": true,
+  "frozen_at": "2026-11-05T10:50:58.559560+00:00",
+  "items": [
+    {
+      "date": "2026-07-22",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Parabolic-Trend-Then-Trading-Range-Day_2026_07_22.jpg",
+      "image_id": "d540bad0caab"
+    },
+    {
+      "date": "2026-07-21",
+      "day_type": "bull_trend_from_open",
+      "family": "trend_from_open",
+      "filename": "SP500-Emini-M5-Parabolic-Bull-Trend-to-Trading-Range-Endless-Pullback_2026_07_21.jpg",
+      "image_id": "96b38d89d57d"
+    },
+    {
+      "date": "2026-07-20",
+      "day_type": "spike_and_channel_bear",
+      "family": "spike_and_channel",
+      "filename": "SP500-Emini-M5-Spike-Channel-Bear-Trend-Day_2026_07_20.jpg",
+      "image_id": "7a1ee789632b"
+    },
+    {
+      "date": "2026-07-17",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Bull-Vacuum-Retrace-to-EMA-then-Trading-Range-Day_2026_07_17.jpg",
+      "image_id": "911e8e79967b"
+    },
+    {
+      "date": "2026-07-16",
+      "day_type": "broad_bear_channel",
+      "family": "broad_channel",
+      "filename": "SP500-Emini-M5-Broad-Bear-Channel-Lower-High-Major-Trend-Reversal-Day_2026_07_16.jpg",
+      "image_id": "8a30f46fe52d"
+    },
+    {
+      "date": "2026-07-15",
+      "day_type": "broad_bear_channel",
+      "family": "broad_channel",
+      "filename": "SP500-Emini-M5-Broad-Bear-Channel-Trend-then-Bull-Reversal-Trading-Range-Day_2026_07_15.jpg",
+      "image_id": "ac7c1de5de36"
+    },
+    {
+      "date": "2026-07-14",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Parabolic-Bull-Wedge-Rally-to-Trading-Range-Day_2026_07_14.jpg",
+      "image_id": "544b2e0f24ab"
+    },
+    {
+      "date": "2026-07-13",
+      "day_type": "bear_trend_from_open",
+      "family": "trend_from_open",
+      "filename": "SP500-Emini-M5-Gap-Down-and-All-Day-Bear-Trend_2026_07_13.jpg",
+      "image_id": "1a14e1e8dd2a"
+    },
+    {
+      "date": "2026-07-13",
+      "day_type": "trading_range_bull_breakout",
+      "family": "tr_breakout",
+      "filename": "SP500-Emini-M5-Bear-Vacuum-Selloff-to-Trading-Range-Bull-Breakout_2026_07_13.jpg",
+      "image_id": "46a4b17701fd"
+    },
+    {
+      "date": "2026-07-09",
+      "day_type": "small_pullback_bull_trend",
+      "family": "small_pullback_trend",
+      "filename": "SP500-Emini-M5-Trading-Range-Breakout-to-Small-Pullback-Bull-Trend_2026_07_09.jpg",
+      "image_id": "a6af34fc5bef"
+    },
+    {
+      "date": "2026-07-08",
+      "day_type": "spike_and_channel_bear",
+      "family": "spike_and_channel",
+      "filename": "SP500-Emini-M5-Spike-Channel-Bear-Trend-continued-Bull-Reversal-to-Endless-Pullback_2026_07_08.jpg",
+      "image_id": "578bb173359e"
+    },
+    {
+      "date": "2026-07-07",
+      "day_type": "bear_trend_from_open",
+      "family": "trend_from_open",
+      "filename": "SP500-Emini-M5-Bear-Trend-from-the-Open-to-Trading-Range_2026_07_07.jpg",
+      "image_id": "024bb28c12d8"
+    },
+    {
+      "date": "2026-07-06",
+      "day_type": "spike_and_channel_bear",
+      "family": "spike_and_channel",
+      "filename": "SP500-Emini-M5-Spike-Channel-Bear-Trend-then-Minor-Bull-Reversal_2026_07_06.jpg",
+      "image_id": "181fcdcbaae8"
+    },
+    {
+      "date": "2026-07-06",
+      "day_type": "bull_trend_from_open",
+      "family": "trend_from_open",
+      "filename": "SP500-Emini-M5-Trading-Range-Open-then-Parabolic-Bull-Trend_2026_07_06.jpg",
+      "image_id": "ebec39f5d3e0"
+    },
+    {
+      "date": "2026-07-01",
+      "day_type": null,
+      "family": "unmapped/other",
+      "filename": "SP500-Emini-M5-Bull-V-Reversal-then-Lower-High-Major-Trend-Reversal_2026_07_01.jpg",
+      "image_id": "e875236d683d"
+    },
+    {
+      "date": "2026-06-30",
+      "day_type": "bull_trend_from_open",
+      "family": "trend_from_open",
+      "filename": "SP500-Emini-M5-Bull-Trend-from-the-Open-to-End-of-Day-Minor-Reversal_2026_06_30.jpg",
+      "image_id": "34f32520a737"
+    },
+    {
+      "date": "2026-06-29",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Trading-Range-Day-with-End-of-Day-Vacuum-Test-1_2026_06_29.jpg",
+      "image_id": "07c8c16ebfa4"
+    },
+    {
+      "date": "2026-06-29",
+      "day_type": "small_pullback_bull_trend",
+      "family": "small_pullback_trend",
+      "filename": "SP500-Emini-M5-Climactic-Bear-Reversal-then-Small-Pullback-Bull-Trend_2026_06_29.jpg",
+      "image_id": "a028ea1b14d9"
+    },
+    {
+      "date": "2026-06-25",
+      "day_type": null,
+      "family": "unmapped/other",
+      "filename": "SP500-Emini-M5-Bear-Spike-to-Complex-Bear-Flag-becomes-Endless-Pullback_2026_06_25.jpg",
+      "image_id": "a88d9bebe37c"
+    },
+    {
+      "date": "2026-06-24",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Trending-Trading-Range-Day-June-24-2026_2026_06_24.jpg",
+      "image_id": "d353443e6252"
+    },
+    {
+      "date": "2026-06-23",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Trading-Range-Day-June-23-2026_2026_06_23.jpg",
+      "image_id": "d9dbffbf4721"
+    },
+    {
+      "date": "2026-06-22",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Trading-Range-Open-to-Bear-Spike-Channel-then-Endless-Pullback_2026_06_22.jpg",
+      "image_id": "a911ffb00764"
+    },
+    {
+      "date": "2026-06-22",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Bear-Spike-then-Trading-Range-Day-forms-Wedge-Bear-Flag_2026_06_22.jpg",
+      "image_id": "fa898e2e9764"
+    },
+    {
+      "date": "2026-06-17",
+      "day_type": null,
+      "family": "unmapped/other",
+      "filename": "SP500-Emini-M5-Expanding-Triangle-then-FOMC-Bear-Breakout-Trend-to-Close-1_2026_06_17.jpg",
+      "image_id": "1a0475c1435c"
+    },
+    {
+      "date": "2026-06-16",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Trending-Trading-Range-Day-Lower-High-MTR-Continued_2026_06_16.jpg",
+      "image_id": "970c36614898"
+    },
+    {
+      "date": "2026-06-15",
+      "day_type": "bull_trend_from_open",
+      "family": "trend_from_open",
+      "filename": "SP500-Emini-M5-Bull-Trend-from-the-Open-then-Lower-High-Major-Trend-Reversal-1_2026_06_15.jpg",
+      "image_id": "9226c8aeee9a"
+    },
+    {
+      "date": "2026-06-12",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Trading-Range-to-Bull-Breakout-then-Tight-Trading-Range_2026_06_12.jpg",
+      "image_id": "62153b729500"
+    },
+    {
+      "date": "2026-06-11",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Trading-Range-Day-then-Higher-Low-Major-Trend-Reversal_2026_06_11.jpeg",
+      "image_id": "f8c43f83a73d"
+    },
+    {
+      "date": "2026-06-10",
+      "day_type": "bull_trend_from_open",
+      "family": "trend_from_open",
+      "filename": "SP500-Emini-M5-Bull-Trend-from-the-Open-then-Higher-High-Major-Trend-Reversal_2026_06_10.jpg",
+      "image_id": "1e1e44d7c2e3"
+    },
+    {
+      "date": "2026-06-09",
+      "day_type": "bull_trend_from_open",
+      "family": "trend_from_open",
+      "filename": "SP500-Emini-M5-Bull-Trend-from-the-Open-then-Bear-Reversal-then-Midday-Bull-Reversal_2026_06_09.jpg",
+      "image_id": "7dcc1ae33dc1"
+    },
+    {
+      "date": "2026-06-08",
+      "day_type": null,
+      "family": "unmapped/other",
+      "filename": "SP500-Emini-M5-Bear-Trap-Bull-Reversal-then-Lower-High-Major-Trend-Reversal_2026_06_08.jpg",
+      "image_id": "61527045af90"
+    },
+    {
+      "date": "2026-06-07",
+      "day_type": "bear_trend_from_open",
+      "family": "trend_from_open",
+      "filename": "SP500-Emini-M5-Bear-Trend-from-Open-Spike-and-Channel-All-Day-Trend_2026_06_07.jpg",
+      "image_id": "7b897fb9eae8"
+    },
+    {
+      "date": "2026-06-04",
+      "day_type": "small_pullback_bull_trend",
+      "family": "small_pullback_trend",
+      "filename": "SP500-Emini-M5-Parabolic-Bull-Trend-from-Open-to-Small-Pullback-Bull-Trend_2026_06_04.jpg",
+      "image_id": "4f04ec01589e"
+    },
+    {
+      "date": "2026-06-03",
+      "day_type": "spike_and_channel_bear",
+      "family": "spike_and_channel",
+      "filename": "SP500-Emini-M5-Bear-Spike-and-Channel-to-Midday-Reversal-Then-Trading-Range_2026_06_03.jpg",
+      "image_id": "dc392f6aaeb1"
+    },
+    {
+      "date": "2026-06-02",
+      "day_type": "bull_trend_from_open",
+      "family": "trend_from_open",
+      "filename": "SP500-Emini-M5-Climactic-Bull-Trend-to-Endless-Pullback-and-Late-Resumption_2026_06_02.jpg",
+      "image_id": "85a3ea59533c"
+    },
+    {
+      "date": "2026-06-01",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Bull-Spike-to-MM-Target-Then-Bear-Reversal-Trading-Range-Day_2026_06_01.jpg",
+      "image_id": "e85595c17242"
+    },
+    {
+      "date": "2026-06-01",
+      "day_type": "bull_trend_from_open",
+      "family": "trend_from_open",
+      "filename": "SP500-Emini-M5-Extended-Opening-Trading-Range-to-Parabolic-Bull-Trend_2026_06_01.jpg",
+      "image_id": "4a9bf4c597d0"
+    },
+    {
+      "date": "2026-05-28",
+      "day_type": "bear_trend_from_open",
+      "family": "trend_from_open",
+      "filename": "SP500-Emini-M5-Major-Bull-Surprise-ATH-Test-Then-Minor-Reversal-and-Trend-Resumption_2026_05_28.jpg",
+      "image_id": "68ee3cb24076"
+    },
+    {
+      "date": "2026-05-27",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Trading-Range-Day-with-Close-near-Open_2026_05_27.jpg",
+      "image_id": "b3571500186a"
+    },
+    {
+      "date": "2026-05-27",
+      "day_type": "broad_bear_channel",
+      "family": "broad_channel",
+      "filename": "SP500-Emini-M5-Wedge-Flag-and-Then-Bear-Channel-into-Trading-Range_2026_05_27.jpg",
+      "image_id": "8a3747cf23d0"
+    },
+    {
+      "date": "2026-05-27",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Gap-Up-Then-Sideways-Trading-Range-Day_2026_05_27.jpg",
+      "image_id": "507203335b16"
+    },
+    {
+      "date": "2026-05-21",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Lower-Trading-Range-Then-Bull-Breakout-into-Upper-Trading-Range_2026_05_21.jpg",
+      "image_id": "5528b0a5bf78"
+    },
+    {
+      "date": "2026-05-20",
+      "day_type": "spike_and_channel_bull",
+      "family": "spike_and_channel",
+      "filename": "SP500-Emini-M5-Gap-Up-then-Spike-and-Channel-Bull-Trend-Day_2026_05_20.jpg",
+      "image_id": "f7e64373be98"
+    },
+    {
+      "date": "2026-05-19",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Opening-Expanding-Triangle-Then-Trading-Range-Day_2026_05_19.jpg",
+      "image_id": "0530de2852c0"
+    },
+    {
+      "date": "2026-05-18",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Big-Gap-Down-Then-Trading-Range-Day_2026_05_18.jpg",
+      "image_id": "6fdc669c3c58"
+    },
+    {
+      "date": "2026-05-18",
+      "day_type": "broad_bear_channel",
+      "family": "broad_channel",
+      "filename": "SP500-Emini-M5-Bear-Channel-from-Open-with-End-of-Day-Pullback_2026_05_18.jpg",
+      "image_id": "cfadf38b6cae"
+    },
+    {
+      "date": "2026-05-14",
+      "day_type": "bull_trend_resumption",
+      "family": "trend_resumption",
+      "filename": "SP500-Emini-M5-Bull-Trend-Resumption-50PC-Pullback-Then-Sideways-Up-into-Close_2026_05_14.jpg",
+      "image_id": "57c8f535f34b"
+    },
+    {
+      "date": "2026-05-13",
+      "day_type": "small_pullback_bull_trend",
+      "family": "small_pullback_trend",
+      "filename": "SP500-Emini-M5-Small-Pullback-Bull-Trend-and-Breakout-to-New-All-time-High_2026_05_13.jpg",
+      "image_id": "756e789bb499"
+    },
+    {
+      "date": "2026-05-12",
+      "day_type": null,
+      "family": "unmapped/other",
+      "filename": "SP500-Emini-M5-Gap-Down-and-Selloff-to-Major-Trend-Reversal_2026_05_12.jpg",
+      "image_id": "6f9ec268edd2"
+    },
+    {
+      "date": "2026-05-11",
+      "day_type": "broad_bull_channel",
+      "family": "broad_channel",
+      "filename": "SP500-Emini-M5-Spike-and-Bull-Channel-Then-Major-Trend-Reversal-Attempt_2026_05_11.jpg",
+      "image_id": "86c3b3034dac"
+    },
+    {
+      "date": "2026-05-11",
+      "day_type": "broad_bull_channel",
+      "family": "broad_channel",
+      "filename": "SP500-Emini-M5-Opening-Spike-Then-Broad-Bull-Channel-up-to-New-All-time-High_2026_05_11.jpg",
+      "image_id": "4e96fb6e09ac"
+    },
+    {
+      "date": "2026-05-07",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Upper-Trading-Range-and-New-All-time-High-Selloff-to-Lower-Range_2026_05_07.jpg",
+      "image_id": "2a6116048c82"
+    },
+    {
+      "date": "2026-05-06",
+      "day_type": "bull_trend_resumption",
+      "family": "trend_resumption",
+      "filename": "SP500-Emini-M5-Big-Gap-Up-Bull-Trend-Resumption-from-Open_2026_05_06.jpg",
+      "image_id": "2451e063322e"
+    },
+    {
+      "date": "2026-05-05",
+      "day_type": "bull_trending_trading_range",
+      "family": "trending_trading_range",
+      "filename": "SP500-Emini-M5-Big-Gap-Up-Then-Bull-Trending-Trading-Range-Day_2026_05_05.jpg",
+      "image_id": "3bf8d1294aea"
+    },
+    {
+      "date": "2026-05-04",
+      "day_type": "broad_bear_channel",
+      "family": "broad_channel",
+      "filename": "SP500-Emini-M5-Rally-to-New-All-time-High-Then-Broad-Bear-Channel-and-Trending-Trading-Range_2026_05_04.jpg",
+      "image_id": "11b8d24f5481"
+    },
+    {
+      "date": "2026-05-04",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Opening-Bear-Reversal-Selloff-Then-Trading-Range_2026_05_04.jpg",
+      "image_id": "f7b35d220c1d"
+    },
+    {
+      "date": "2026-04-30",
+      "day_type": "small_pullback_bull_trend",
+      "family": "small_pullback_trend",
+      "filename": "SP500-Emini-M5-Opening-Range-Then-Small-Pullback-Bull-Trend-to-New-All-time-High_2026_04_30.jpg",
+      "image_id": "55b594ea8064"
+    },
+    {
+      "date": "2026-04-29",
+      "day_type": "broad_bear_channel",
+      "family": "broad_channel",
+      "filename": "SP500-Emini-M5-Broad-Bear-Channel-Inside-Tradng-Range-Day_2026_04_29.jpg",
+      "image_id": "189730200a33"
+    },
+    {
+      "date": "2026-04-28",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Gap-Down-Selloff-Midday-Reversal-and-Trading-Range-Day_2026_04_28.jpg",
+      "image_id": "110e4e0eb532"
+    },
+    {
+      "date": "2026-04-27",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Opening-Triangle-Breakout-Rally-to-New-All-Time-High-Then-Trading-Range_2026_04_27.jpg",
+      "image_id": "d941beadce26"
+    },
+    {
+      "date": "2026-04-27",
+      "day_type": null,
+      "family": "unmapped/other",
+      "filename": "SP500-Emini-M5-Lower-and-Upper-Ranges-up-to-New-All-time-High_2026_04_27.jpg",
+      "image_id": "429c4b00f762"
+    },
+    {
+      "date": "2026-04-23",
+      "day_type": null,
+      "family": "unmapped/other",
+      "filename": "SP500-Emini-M5-Upper-Range-Bear-Breakout-50-Pullback-Then-Sideways_2026_04_23.jpg",
+      "image_id": "68ca18b4045b"
+    },
+    {
+      "date": "2026-04-22",
+      "day_type": "broad_bull_channel",
+      "family": "broad_channel",
+      "filename": "SP500-Emini-M5-Gap-Up-Then-Broad-Bull-Channel-in-Trading-Range-Day_2026_04_22.jpg",
+      "image_id": "85ca608069c4"
+    },
+    {
+      "date": "2026-04-21",
+      "day_type": "broad_bear_channel",
+      "family": "broad_channel",
+      "filename": "SP500-Emini-M5-Broad-Bear-Channel-Working-Down-from-All-time-High_2026_04_21.jpg",
+      "image_id": "1796f3637732"
+    },
+    {
+      "date": "2026-04-20",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Big-Gap-Up-Rally-to-New-All-time-High-Then-Trading-Range_2026_04_20.jpg",
+      "image_id": "b2bd8ba437ef"
+    },
+    {
+      "date": "2026-04-20",
+      "day_type": "broad_bull_channel",
+      "family": "broad_channel",
+      "filename": "SP500-Emini-M5-Opening-Range-Spike-Down-Then-Tight-Bull-Channel_2026_04_20.jpg",
+      "image_id": "627f681e97ef"
+    },
+    {
+      "date": "2026-04-16",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Bulls-Push-up-to-New-All-time-High-in-Trading-Range-Day_2026_04_16.jpg",
+      "image_id": "fa6c4d802532"
+    },
+    {
+      "date": "2026-04-15",
+      "day_type": "bull_trend_from_open",
+      "family": "trend_from_open",
+      "filename": "SP500-Emini-M5-Bull-Trend-from-Open-Pushing-Up-to-All-time-High_2026_04_15.jpg",
+      "image_id": "53dd08148ef8"
+    },
+    {
+      "date": "2026-04-14",
+      "day_type": "bull_trend_from_open",
+      "family": "trend_from_open",
+      "filename": "SP500-Emini-M5-Bull-Trend-from-Open-Then-Sideways-from-Midday_2026_04_14.jpg",
+      "image_id": "4651b1536949"
+    },
+    {
+      "date": "2026-04-13",
+      "day_type": null,
+      "family": "unmapped/other",
+      "filename": "SP500-Emini-M5-Gap-Up-Double-Top-Then-Upper-and-Lower-Trading-Ranges_2026_04_13.jpg",
+      "image_id": "6b8bc4e2c757"
+    },
+    {
+      "date": "2026-04-13",
+      "day_type": "bull_trend_from_open",
+      "family": "trend_from_open",
+      "filename": "SP500-Emini-M5-Gap-Down-Opening-Range-Breakout-into-Bull-Trend-Day_2026_04_13.jpg",
+      "image_id": "cfab75fc3c09"
+    },
+    {
+      "date": "2026-04-09",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Trending-Trading-Range-Day-with-Upper-and-Lower-Ranges_2026_04_09.jpg",
+      "image_id": "a1665785d3aa"
+    },
+    {
+      "date": "2026-04-08",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Big-Gap-Up-Then-Broad-Sideways-Trading-Range_2026_04_08.jpg",
+      "image_id": "15254ec5c819"
+    },
+    {
+      "date": "2026-04-07",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Gap-Down-to-Wedge-Trading-Range-Day-with-Late-Breakout_2026_04_07.jpg",
+      "image_id": "c4d388046286"
+    },
+    {
+      "date": "2026-04-06",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Big-Gap-Down-Rally-to-Buy-Climax-Then-Trading-Range_2026_04_06.jpg",
+      "image_id": "4d2d47856071"
+    },
+    {
+      "date": "2026-04-01",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Trading-Range-Open-Rally-and-Reversal-in-Trading-Range-Day_2026_04_01.jpg",
+      "image_id": "902bbc92d932"
+    },
+    {
+      "date": "2026-03-31",
+      "day_type": "small_pullback_bull_trend",
+      "family": "small_pullback_trend",
+      "filename": "SP500-Emini-M5-Opening-Range-Breakout-Then-Small-Pullback-Bull-Trend_2026_03_31.jpg",
+      "image_id": "cbaf4610d9e8"
+    },
+    {
+      "date": "2026-03-30",
+      "day_type": "broad_bear_channel",
+      "family": "broad_channel",
+      "filename": "SP500-Emini-M5-Big-Gap-Up-but-Still-in-Bear-Channel_2026_03_30.jpg",
+      "image_id": "79f7eb90baff"
+    },
+    {
+      "date": "2026-03-29",
+      "day_type": "bear_trend_from_open",
+      "family": "trend_from_open",
+      "filename": "SP500-Emini-M5-Gap-Down-Sideways-Then-Midday-Bear-Trend-Resumption_2026_03_29.jpg",
+      "image_id": "19334fa58839"
+    },
+    {
+      "date": "2026-03-26",
+      "day_type": "bear_trend_from_open",
+      "family": "trend_from_open",
+      "filename": "SP500-Emini-M5-Gap-Down-Bear-and-Bull-Traps-Then-Strong-Bear-Trend_2026_03_26.jpg",
+      "image_id": "10d702744bd7"
+    },
+    {
+      "date": "2026-03-24",
+      "day_type": "bull_trend_from_open",
+      "family": "trend_from_open",
+      "filename": "SP500-Emini-M5-Gap-Down-Bull-Trend-Then-Trading-Range_2026_03_24.jpg",
+      "image_id": "925b80a220ab"
+    },
+    {
+      "date": "2026-03-23",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Gap-Up-Major-Then-Minor-Reversal-in-Trading-Range-Day_2026_03_23.jpg",
+      "image_id": "7fd91a13c438"
+    },
+    {
+      "date": "2026-03-20",
+      "day_type": "bear_trend_from_open",
+      "family": "trend_from_open",
+      "filename": "SP500-Emini-M5-Gap-Down-Sideways-Then-Bear-Trend-Resumption_2026_03_20.jpg",
+      "image_id": "74b07ffbe6c9"
+    },
+    {
+      "date": "2026-03-19",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Trading-Range-Day-with-Late-Bull-Breakout_2026_03_19.jpg",
+      "image_id": "9a15c77af54d"
+    },
+    {
+      "date": "2026-03-18",
+      "day_type": null,
+      "family": "unmapped/other",
+      "filename": "SP500-Emini-M5-EOD-Review-March-18-2026_2026_03_18.jpg",
+      "image_id": "c1efbd14efef"
+    },
+    {
+      "date": "2026-03-18",
+      "day_type": "bear_trend_from_open",
+      "family": "trend_from_open",
+      "filename": "SP500-Emini-M5-Limit-Order-Open-Sideways-Then-Bear-Trend-Resumption_2026_03_18.jpg",
+      "image_id": "05c670939b86"
+    },
+    {
+      "date": "2026-03-17",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Upper-and-Lower-Trading-Range-in-Trading-Range-Day_2026_03_17.jpg",
+      "image_id": "fa2ac06ed95e"
+    },
+    {
+      "date": "2026-03-16",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Big-Gap-Up-Then-Trading-Range-and-Inside-Day_2026_03_16.jpg",
+      "image_id": "e140b880b69e"
+    },
+    {
+      "date": "2026-03-15",
+      "day_type": "broad_bear_channel",
+      "family": "broad_channel",
+      "filename": "SP500-Emini-M5-Gap-Up-Rally-to-Bull-Trap-Then-Down-in-Broad-Bear-Channel_2026_03_15.jpg",
+      "image_id": "e862a2082281"
+    },
+    {
+      "date": "2026-03-12",
+      "day_type": "bear_trending_trading_range",
+      "family": "trending_trading_range",
+      "filename": "SP500-Emini-M5-Gap-Down-Then-Bear-Trending-Trading-Range-Day_2026_03_12.jpg",
+      "image_id": "b8ced9abf412"
+    },
+    {
+      "date": "2026-03-11",
+      "day_type": "broad_bear_channel",
+      "family": "broad_channel",
+      "filename": "SP500-Emini-M5-Bear-Channel-with-Midday-Minor-Reversal-into-Trading-Range_2026_03_11.jpg",
+      "image_id": "defb5314b7f7"
+    },
+    {
+      "date": "2026-03-10",
+      "day_type": "trading_range",
+      "family": "trading_range",
+      "filename": "SP500-Emini-M5-Opening-Pullback-Then-2nd-Leg-Up-in-Trading-Range-Day_2026_03_10.jpg",
+      "image_id": "b4b2e76e5f00"
+    },
+    {
+      "date": "2026-03-09",
+      "day_type": "broad_bear_channel",
+      "family": "broad_channel",
+      "filename": "SP500-Emini-M5-Gap-Down-in-Market-Bear-Channel-and-Trading-Range-Day_2026_03_09.jpg",
+      "image_id": "a1821ba34346"
+    },
+    {
+      "date": "2026-03-09",
+      "day_type": "trend_reversal_to_bull",
+      "family": "trend_reversal",
+      "filename": "SP500-Emini-M5-Gap-Down-Double-Bottom-Strong-Rally-Outside-Up-Day_2026_03_09.jpg",
+      "image_id": "a1efef9ab7eb"
+    },
+    {
+      "date": "2026-03-05",
+      "day_type": "spike_and_channel_bear",
+      "family": "spike_and_channel",
+      "filename": "SP500-Emini-M5-Bear-Spike-and-Channel-with-Late-Major-Trend-Reversal_2026_03_05.jpg",
+      "image_id": "c687a6d8722f"
+    }
+  ],
+  "min_n": 80,
+  "n_charts": 95,
+  "n_dates": 80,
+  "provenance": {
+    "case": "A (N_cov >= 400)",
+    "coverage_source": "artifacts/coverage.json (n_cov=1209, US500 DST-aware)",
+    "source": "artifacts/title_map_batch1.json + artifacts/manifest_batch1.json"
+  },
+  "schema_version": 1,
+  "selection_method": "newest_date_block",
+  "sha256": "0dd7b2d4108c1a5e0a4426e50224d0d3ec055eaee1f41df76a8cd26fbd181bd7",
+  "stratification": "day_type_family",
+  "target_n": 100,
+  "tier": "gold-test"
+}

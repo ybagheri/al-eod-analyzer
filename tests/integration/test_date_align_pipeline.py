@@ -27,8 +27,8 @@ def test_align_all_labels_end_to_end(tmp_path: Path) -> None:
     result = aligner.align_labels_dir(LABELS_DIR)
 
     counts = result.counts()
-    assert counts["total"] == 244
-    assert counts["resolved"] == 226
+    assert counts["total"] == 250
+    assert counts["resolved"] == 232
     assert counts["ambiguous"] == 2
     assert counts["invalid"] == 0
     assert counts["out_of_coverage"] == 12
@@ -65,11 +65,11 @@ def test_artifacts_written(tmp_path: Path) -> None:
     DateAligner.write_review(result, tmp_path / "date_review.json")
 
     inventory = json.loads((tmp_path / "date_inventory.json").read_text(encoding="utf-8"))
-    assert inventory["counts"]["total"] == 244
-    assert len(inventory["results"]) == 244
+    assert inventory["counts"]["total"] == 250
+    assert len(inventory["results"]) == 250
 
     overrides = json.loads((tmp_path / "date_overrides.json").read_text(encoding="utf-8"))
-    assert len(overrides) == 226  # one per resolved label
+    assert len(overrides) == 232  # one per resolved label
 
     review = json.loads((tmp_path / "date_review.json").read_text(encoding="utf-8"))
     assert review["checkpoint"] == "D"
@@ -121,4 +121,4 @@ def test_overrides_exclude_non_attachable(tmp_path: Path) -> None:
     overrides = json.loads((tmp_path / "date_overrides.json").read_text(encoding="utf-8"))
     assert "74b07ffbe6c9" not in overrides
     assert "eb744a59b92e" not in overrides
-    assert len(overrides) == 226
+    assert len(overrides) == 232

@@ -1,0 +1,120 @@
+{
+  "anchors": {
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 40,
+    "low_of_day_bar_index_hint": 5,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "up"
+  },
+  "axis": {
+    "first_label": "9:45",
+    "last_label": "9:45",
+    "style": "et_style_0900_1500"
+  },
+  "day_type": "bull_trend_from_open",
+  "day_type_conf": 0.6,
+  "events": [
+    {
+      "conf": 0.8,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "gap",
+      "outcome": "success",
+      "raw_label": "Large Gap Up at the Open and Pullback to 50% Retracement Bull Gap",
+      "start_bar_index_hint": 1
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "OIOO BO Mode",
+      "start_bar_index_hint": 10
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "micro_double_top",
+      "outcome": "success",
+      "raw_label": "Micro-Double Top",
+      "start_bar_index_hint": 12
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Parabolic Wedge",
+      "start_bar_index_hint": 12
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Wedge Bull Flag",
+      "start_bar_index_hint": 24
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Opening Bull Wedge",
+      "start_bar_index_hint": 36
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "double_top",
+      "outcome": "success",
+      "raw_label": "Double Top",
+      "start_bar_index_hint": 40
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "20+ bar Trading Range BO direction probability shifts to 50:50",
+      "start_bar_index_hint": 42
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "double_bottom",
+      "outcome": "unclear",
+      "raw_label": "Double Bottom",
+      "start_bar_index_hint": 60
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "HR Opening Bull Wedge",
+      "start_bar_index_hint": 70
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "double_top",
+      "outcome": "unclear",
+      "raw_label": "Double Top",
+      "start_bar_index_hint": 76
+    }
+  ],
+  "image_id": "96b38d89d57d",
+  "scope_note": "",
+  "scope_ok": true
+}

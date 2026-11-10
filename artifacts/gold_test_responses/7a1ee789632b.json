@@ -1,0 +1,111 @@
+{
+  "image_id": "7a1ee789632b",
+  "scope_ok": true,
+  "scope_note": "",
+  "day_type": "spike_and_channel_bear",
+  "day_type_conf": 0.8,
+  "axis": {
+    "style": "et_style_0900_1500",
+    "first_label": "9:45",
+    "last_label": "16:00"
+  },
+  "anchors": {
+    "open_dir_first_hour": "down",
+    "day_close_vs_open": "below",
+    "high_of_day_bar_index_hint": 2,
+    "low_of_day_bar_index_hint": 72,
+    "n_bars_visible": 78
+  },
+  "events": [
+    {
+      "kind": "spike",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": 11,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.8,
+      "raw_label": "Bear Spike Breakout / HR Bear Spike Breakout"
+    },
+    {
+      "kind": "failed_breakout",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.7,
+      "raw_label": "Failed Breakout of Yesterday's High"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 24,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Wedge Bear Flag"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 33,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "Lower High"
+    },
+    {
+      "kind": "double_top",
+      "start_bar_index_hint": 36,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Double Top"
+    },
+    {
+      "kind": "channel",
+      "start_bar_index_hint": 36,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.7,
+      "raw_label": "Broad Bear Channel"
+    },
+    {
+      "kind": "double_bottom",
+      "start_bar_index_hint": 48,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "unclear",
+      "conf": 0.6,
+      "raw_label": "Double Bottom"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 54,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Wedge Bear Flag"
+    },
+    {
+      "kind": "measured_move",
+      "start_bar_index_hint": 72,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "MM Bear Spike Breakout"
+    },
+    {
+      "kind": "double_bottom",
+      "start_bar_index_hint": 74,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "unclear",
+      "conf": 0.5,
+      "raw_label": "Double Bottom"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "image_id": "544b2e0f24ab",
+  "scope_ok": true,
+  "scope_note": "",
+  "day_type": "trading_range",
+  "day_type_conf": 0.6,
+  "axis": {
+    "style": "et_style_0900_1500",
+    "first_label": "9:45",
+    "last_label": "Wed"
+  },
+  "anchors": {
+    "open_dir_first_hour": "up",
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 13,
+    "low_of_day_bar_index_hint": 12,
+    "n_bars_visible": 78
+  },
+  "events": [
+    {
+      "kind": "gap",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.7,
+      "raw_label": "Small Gap Up on the Open"
+    },
+    {
+      "kind": "wedge",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "Bear Wedge"
+    },
+    {
+      "kind": "wedge",
+      "start_bar_index_hint": 6,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Parabolic Wedge Rally"
+    },
+    {
+      "kind": "measured_move",
+      "start_bar_index_hint": 10,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "HR Bear Wedge MM"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 14,
+      "end_bar_index_hint": null,
+      "direction": "neutral",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "6 Bar Ledge = magnet"
+    },
+    {
+      "kind": "double_top",
+      "start_bar_index_hint": 26,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.7,
+      "raw_label": "Double Top"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 26,
+      "end_bar_index_hint": null,
+      "direction": "neutral",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "Big Round Number $7600 - magnet"
+    },
+    {
+      "kind": "failed_breakout",
+      "start_bar_index_hint": 20,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Failed Bear Wedge Breakout - bulls will buy for poss MM"
+    },
+    {
+      "kind": "channel",
+      "start_bar_index_hint": 30,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Tight Bear Channel"
+    },
+    {
+      "kind": "double_bottom",
+      "start_bar_index_hint": 36,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Double Bottoms"
+    },
+    {
+      "kind": "channel",
+      "start_bar_index_hint": 44,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Tight Bull Channel"
+    },
+    {
+      "kind": "double_top",
+      "start_bar_index_hint": 48,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "unclear",
+      "conf": 0.6,
+      "raw_label": "Double Top"
+    },
+    {
+      "kind": "double_bottom",
+      "start_bar_index_hint": 60,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Multiple Double Bottoms"
+    },
+    {
+      "kind": "tight_trading_range",
+      "start_bar_index_hint": 70,
+      "end_bar_index_hint": null,
+      "direction": "neutral",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "Tight Trading Range Minor Reversal"
+    },
+    {
+      "kind": "double_top",
+      "start_bar_index_hint": 76,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "unclear",
+      "conf": 0.5,
+      "raw_label": "Double Top"
+    }
+  ]
+}

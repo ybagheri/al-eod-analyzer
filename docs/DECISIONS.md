@@ -144,3 +144,13 @@
   median error <= 3). Consequence: eval.tolerance_bars = 5 in config/default.yaml;
   evaluation uses tolerance ±5 bars and "present within window" logic only.
   Not STOP -> no USER CHECKPOINT C triggered.
+
+## Decision - Gold-Test sample selection and freeze (S5, 2026-11-05)
+
+- Context: S5 item 1 requires a deterministic, seeded sample file `artifacts/sample_gold_test.json` built from covered charts only, newest block first, stratified by day-type family, frozen before any Gold-Test labeling or model tuning. Case A applies (N_cov = 1,209 >= 400): Gold-Test = newest ~100 charts (min 80).
+- Selection method: newest_date_block. All 1,678 unique batch-1 charts were joined with title_map_batch1.json; covered = resolved date inside [2020-07-22, 2026-10-23] (US500 DST-aware coverage, n_cov=1,209). Covered charts were grouped by calendar date (all files of a date share the same split), dates sorted newest-first, and whole dates accumulated newest-first until the count reached the target zone (>= 80 min, ~100 target). The newest block spans 2026-03-05 .. 2026-07-22 across 80 dates.
+- Result: 95 charts (>= 80 min, within target zone), stratified by day_type family. Family breakdown: trading_range 33, trend_from_open 20, broad_channel 15, unmapped/other 9, spike_and_channel 6, small_pullback_trend 6, trend_resumption 2, trending_trading_range 2, tr_breakout 1, trend_reversal 1.
+- Exclusions: 307 charts outside coverage, 1 chart without a date, 1 undated newly-observed chart (not part of batch-1, not included). No existing S2 labels were modified or silently reused as Gold-Test annotations.
+- Freeze: `artifacts/sample_gold_test.json` has `frozen: true`; `artifacts/gold_test_manifest.json` has `frozen: true` with the 95 image_ids. The sample's SHA-256 is recorded below. Any change to a frozen Gold-Test label requires an ADR + user approval; Gold-Test is read-only for engine/tuning.
+- SHA-256 of `artifacts/sample_gold_test.json` (canonical, pre-sha content): 0dd7b2d4108c1a5e0a4426e50224d0d3ec055eaee1f41df76a8cd26fbd181bd7.
+- SHA-256 of `artifacts/gold_test_manifest.json`: 88cab4f09d901ca7e02de13407d31c2f02ceba828aab38deb27944478e6921ee.

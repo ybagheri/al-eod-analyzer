@@ -1,0 +1,57 @@
+{
+  "anchors": {
+    "day_close_vs_open": "near",
+    "high_of_day_bar_index_hint": 36,
+    "low_of_day_bar_index_hint": 72,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "up"
+  },
+  "axis": {
+    "first_label": "10:00",
+    "last_label": "15:30",
+    "style": "et_style_0900_1500"
+  },
+  "day_type": "trading_range",
+  "day_type_conf": 0.65,
+  "events": [
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "double_top",
+      "outcome": "unclear",
+      "raw_label": "Double Top with Yesterday's Bar 42",
+      "start_bar_index_hint": 42
+    },
+    {
+      "conf": 0.7,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Double Bottom Breakout fails Bulls Trapped -> break even",
+      "start_bar_index_hint": 60
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "major_bull_surprise",
+      "outcome": "success",
+      "raw_label": "Major Bull Surprise Bar",
+      "start_bar_index_hint": 78
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "sell_the_close",
+      "outcome": "success",
+      "raw_label": "End of Day Profit-taking | Trapped bulls",
+      "start_bar_index_hint": 78
+    }
+  ],
+  "image_id": "d540bad0caab",
+  "scope_note": "",
+  "scope_ok": true
+}

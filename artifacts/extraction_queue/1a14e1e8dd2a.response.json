@@ -1,0 +1,147 @@
+{
+  "anchors": {
+    "day_close_vs_open": "below",
+    "high_of_day_bar_index_hint": 1,
+    "low_of_day_bar_index_hint": 72,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "down"
+  },
+  "axis": {
+    "first_label": "10:00",
+    "last_label": "Tue",
+    "style": "et_style_0900_1500"
+  },
+  "day_type": "bear_trend_from_open",
+  "day_type_conf": 0.85,
+  "events": [
+    {
+      "conf": 0.8,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "gap",
+      "outcome": "success",
+      "raw_label": "Large Gap Down",
+      "start_bar_index_hint": 1
+    },
+    {
+      "conf": 0.7,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "double_top",
+      "outcome": "success",
+      "raw_label": "Double Top",
+      "start_bar_index_hint": 6
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Higher High DT Bear Flag at EMA",
+      "start_bar_index_hint": 12
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Double Top Bear Flag at EMA",
+      "start_bar_index_hint": 24
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "wedge",
+      "outcome": "unclear",
+      "raw_label": "Parabolic Wedge Bottom",
+      "start_bar_index_hint": 24
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "major_bear_surprise",
+      "outcome": "success",
+      "raw_label": "2R Major Bear Surprise Bar",
+      "start_bar_index_hint": 30
+    },
+    {
+      "conf": 0.7,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "major_bear_surprise",
+      "outcome": "success",
+      "raw_label": "Major Bear Surprise Bar - 70% chance MM down based on body",
+      "start_bar_index_hint": 36
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "channel_line_overshoot",
+      "outcome": "success",
+      "raw_label": "Channel trendline overshoot - exhaustion signal",
+      "start_bar_index_hint": 36
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "climax",
+      "outcome": "success",
+      "raw_label": "Sell Climax into target",
+      "start_bar_index_hint": 36
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Double Top Bear Flag at EMA",
+      "start_bar_index_hint": 46
+    },
+    {
+      "conf": 0.7,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Bear Breakout below Bear Flag - follow through comes 5 bars later",
+      "start_bar_index_hint": 60
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "70% chance MM down based on body",
+      "start_bar_index_hint": 62
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Lower Range / HR Lower Range",
+      "start_bar_index_hint": 64
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Yesterday's Low - magnet",
+      "start_bar_index_hint": 72
+    }
+  ],
+  "image_id": "1a14e1e8dd2a",
+  "scope_note": "",
+  "scope_ok": true
+}

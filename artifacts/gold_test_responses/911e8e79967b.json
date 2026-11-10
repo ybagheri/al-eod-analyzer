@@ -1,0 +1,57 @@
+{
+  "image_id": "911e8e79967b",
+  "scope_ok": true,
+  "scope_note": "",
+  "day_type": "trading_range",
+  "day_type_conf": 0.6,
+  "axis": {
+    "style": "et_style_0900_1500",
+    "first_label": "10:00",
+    "last_label": "9:45"
+  },
+  "anchors": {
+    "open_dir_first_hour": "up",
+    "day_close_vs_open": "near",
+    "high_of_day_bar_index_hint": 48,
+    "low_of_day_bar_index_hint": 78,
+    "n_bars_visible": 78
+  },
+  "events": [
+    {
+      "kind": "breakout",
+      "start_bar_index_hint": 12,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.7,
+      "raw_label": "MM Bull Breakout"
+    },
+    {
+      "kind": "pullback_50pct",
+      "start_bar_index_hint": 36,
+      "end_bar_index_hint": null,
+      "direction": "neutral",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Pullback to 50% Retracement Today's Bull Trend"
+    },
+    {
+      "kind": "double_bottom",
+      "start_bar_index_hint": 24,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "unclear",
+      "conf": 0.5,
+      "raw_label": "Double Bottom"
+    },
+    {
+      "kind": "micro_double_top",
+      "start_bar_index_hint": 36,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Micro-Double Top"
+    }
+  ]
+}

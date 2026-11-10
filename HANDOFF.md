@@ -1,13 +1,13 @@
 # HANDOFF
-_Last updated: 2026-10-22 by Muse Spark (opencode) - S2 batch-3 prep: batch-3 entries in axis_marker_registry.json (44b right-edge next_session semantics, 519/554a no-marker), scripts/check_axis_markers.py next_session/null handling, tests/fixtures/batch3 + BATCH3_HANDOFF.md git-ignored (image-derived market data), docs/evidence/S2.md batch-3 status section; batch-3 reviewer v3 payloads APPLIED (13/13 calibration payloads; scope_ok+alias normalizations logged in S2.md; 2 more golden fixtures frozen; pytest 276; user spot-check pending before tag).
+_Last updated: 2026-11-10 by GLM-5.3-Flash (opencode) - S5 continued: Gold-Test block-1 charts labeled and converted (8/95 vision labels; see STATUS.yaml s5_progress), R-FINISH fill-only conversion finished (extract --fill-only: scanned=274, labeled=254, 0 quarantines; run with --data-dir data/raw_batch1), batch-1 stats file re-synced to current manifest (dates now 2018-11-19..2026-07-22), docs/evidence/S5.md opened. Gold-Test sample frozen decision recorded in DECISIONS.md (2026-11-05, 95 charts, user checkpoint E pending).
 <!-- previous: 2026-10-19 wave-2 fill-out complete (extraction_queue 244/244, 162 labels) -->
 
 <!-- STATUS:BEGIN (generated from docs/STATUS.yaml; do not edit) -->
 
 Plan of record: docs/PLAN_V2.md (sha256 fd3cd030dd71…, method vv2.6)
-Current step: S5; STATUS.yaml updated: 2026-10-22
-Last gate: green - ruff ok / format ok / mypy --strict ok / pytest green / coverage 87.68% / plan-compliance ok
-Counts: queue pairs 244/245, labels 243, quarantined 0, gold 32, gold open items 1, calibration sample 38
+Current step: S5; STATUS.yaml updated: 2026-11-10
+Last gate: green - ruff ok / format ok / mypy --strict ok / pytest green (date-align integration counts updated 244->250 after +6 gold labels) / coverage 87.56% / plan-compliance ok
+Counts: queue pairs 250/250, labels 250, quarantined 0, gold 32, gold open items 1, calibration sample 38
 
 <!-- STATUS:END -->
 

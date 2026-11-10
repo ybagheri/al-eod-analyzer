@@ -1,7 +1,7 @@
 {
-  "corrupt": 1,
-  "date_max": "2026-10-14",
-  "date_min": "2018-11-18",
+  "corrupt": 0,
+  "date_max": "2026-07-22",
+  "date_min": "2018-11-19",
   "duplicate_files": [
     "SP500-Emini-M5-Bear-Spike-and-Channel-with-Late-Major-Trend-Reversal_2026_03_05.jpg",
     "SP500-Emini-M5-Bear-Spike-then-Trading-Range-Day-forms-Wedge-Bear-Flag_2026_06_22.jpg",
@@ -99,7 +99,7 @@
     "SP500-Emini-M5-Chart-High-2-Bottom-Then-Trading-Range_2023_08_14.jpg",
     "SP500-Emini-M5-Chart-High-2-Bottom-Then-Wedge-Top_2025_03_06.jpg",
     "SP500-Emini-M5-Chart-High-2-Double-Bottom-Then-Small-PB-Bull-Trend-Day_2024_07_08.jpg",
-    "SP500-Emini-M5-Chart-High-2-and-Then-Small-Pullback-Bull-Trend_2024_02_12.jpg",
+    "SP500-Emini-M5-Chart-High-2-and-Then-Small-Pullback-Bull-Trend_2024_02_09.jpg",
     "SP500-Emini-M5-Chart-Higher-High-DT-Then-Small-Trading-Range-Day_2024_04_01.jpg",
     "SP500-Emini-M5-Chart-Higher-High-Double-Top-Wedge-Bottom-at-EMA_2023_03_21.png",
     "SP500-Emini-M5-Chart-Higher-Low-DB-Then-Trending-Trading-Range-Day_2024_08_19.jpg",
@@ -370,9 +370,8 @@
   ],
   "duplicates": 364,
   "formats": {
-    "?": 1,
     "JPEG": 985,
-    "PNG": 1058
+    "PNG": 1057
   },
   "missing_dates": [
     "2018-11-20",
@@ -1509,90 +1508,7 @@
     "2026-07-11",
     "2026-07-12",
     "2026-07-18",
-    "2026-07-19",
-    "2026-07-23",
-    "2026-07-24",
-    "2026-07-25",
-    "2026-07-26",
-    "2026-07-27",
-    "2026-07-28",
-    "2026-07-29",
-    "2026-07-30",
-    "2026-07-31",
-    "2026-08-01",
-    "2026-08-02",
-    "2026-08-03",
-    "2026-08-04",
-    "2026-08-05",
-    "2026-08-06",
-    "2026-08-07",
-    "2026-08-08",
-    "2026-08-09",
-    "2026-08-10",
-    "2026-08-11",
-    "2026-08-12",
-    "2026-08-13",
-    "2026-08-14",
-    "2026-08-15",
-    "2026-08-16",
-    "2026-08-17",
-    "2026-08-18",
-    "2026-08-19",
-    "2026-08-20",
-    "2026-08-21",
-    "2026-08-22",
-    "2026-08-23",
-    "2026-08-24",
-    "2026-08-25",
-    "2026-08-26",
-    "2026-08-27",
-    "2026-08-28",
-    "2026-08-29",
-    "2026-08-30",
-    "2026-08-31",
-    "2026-09-01",
-    "2026-09-02",
-    "2026-09-03",
-    "2026-09-04",
-    "2026-09-05",
-    "2026-09-06",
-    "2026-09-07",
-    "2026-09-08",
-    "2026-09-09",
-    "2026-09-10",
-    "2026-09-11",
-    "2026-09-12",
-    "2026-09-13",
-    "2026-09-14",
-    "2026-09-15",
-    "2026-09-16",
-    "2026-09-17",
-    "2026-09-18",
-    "2026-09-19",
-    "2026-09-20",
-    "2026-09-21",
-    "2026-09-22",
-    "2026-09-23",
-    "2026-09-24",
-    "2026-09-25",
-    "2026-09-26",
-    "2026-09-27",
-    "2026-09-28",
-    "2026-09-29",
-    "2026-09-30",
-    "2026-10-01",
-    "2026-10-02",
-    "2026-10-03",
-    "2026-10-04",
-    "2026-10-05",
-    "2026-10-06",
-    "2026-10-07",
-    "2026-10-08",
-    "2026-10-09",
-    "2026-10-10",
-    "2026-10-11",
-    "2026-10-12",
-    "2026-10-13"
+    "2026-07-19"
   ],
   "ok": 1678,
   "phash_collisions": [
@@ -1979,10 +1895,6 @@
     [
       "SP500-Emini-M5-Chart-High-2-Double-Bottom-Then-Small-PB-Bull-Trend-Day_2024_07_05.jpg",
       "SP500-Emini-M5-Chart-High-2-Double-Bottom-Then-Small-PB-Bull-Trend-Day_2024_07_08.jpg"
-    ],
-    [
-      "SP500-Emini-M5-Chart-High-2-and-Then-Small-Pullback-Bull-Trend_2024_02_09.jpg",
-      "SP500-Emini-M5-Chart-High-2-and-Then-Small-Pullback-Bull-Trend_2024_02_12.jpg"
     ],
     [
       "SP500-Emini-M5-Chart-Higher-High-DT-Then-Small-Trading-Range-Day_2024_03_28.jpg",
@@ -3013,10 +2925,6 @@
       "SP500-Emini-M5-weak-bull-trend-reversal_2020_07_20.png"
     ],
     [
-      "SP500-Emini-M5-weak-bull-trend_2018_11_18.png",
-      "SP500-Emini-M5-weak-bull-trend_2019_11_18.png"
-    ],
-    [
       "SP500-Emini-M5-weak-rally-then-late-bear-trend-reversal-1_2020_12_23.png",
       "SP500-Emini-M5-weak-rally-then-late-bear-trend-reversal_2020_12_23.png"
     ],
@@ -3070,11 +2978,11 @@
     ]
   ],
   "schema_version": 1,
-  "tiny": 1,
-  "total": 2044,
+  "tiny": 0,
+  "total": 2042,
   "width_buckets": {
     "large>=1600": 1061,
     "medium<1600": 976,
-    "small<800": 7
+    "small<800": 5
   }
 }

@@ -1,0 +1,66 @@
+{
+  "image_id": "8a30f46fe52d",
+  "scope_ok": true,
+  "scope_note": "",
+  "day_type": "trend_reversal_to_bull",
+  "day_type_conf": 0.6,
+  "axis": {
+    "style": "et_style_0900_1500",
+    "first_label": "9:45",
+    "last_label": "Fri"
+  },
+  "anchors": {
+    "open_dir_first_hour": "down",
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 12,
+    "low_of_day_bar_index_hint": 48,
+    "n_bars_visible": 72
+  },
+  "events": [
+    {
+      "kind": "gap",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.7,
+      "raw_label": "Gap down"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 12,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Wedge Bear Flag to Yesterday's Close/ Bear Breakout point"
+    },
+    {
+      "kind": "double_top",
+      "start_bar_index_hint": 36,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Multiple Double Tops = Lower High"
+    },
+    {
+      "kind": "major_trend_reversal",
+      "start_bar_index_hint": 48,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.7,
+      "raw_label": "Major Trend Reversal"
+    },
+    {
+      "kind": "bull_spike",
+      "start_bar_index_hint": 72,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Bull Spike"
+    }
+  ]
+}
