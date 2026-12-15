@@ -1,0 +1,156 @@
+{
+  "image_id": "a028ea1b14d9",
+  "scope_ok": true,
+  "scope_note": "",
+  "day_type": "small_pullback_bull_trend",
+  "day_type_conf": 0.55,
+  "axis": {
+    "style": "et_style_0900_1500",
+    "first_label": "9:45",
+    "last_label": "Tue"
+  },
+  "anchors": {
+    "open_dir_first_hour": "down",
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 72,
+    "low_of_day_bar_index_hint": 11,
+    "n_bars_visible": 78
+  },
+  "events": [
+    {
+      "kind": "gap",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.7,
+      "raw_label": "Large gap up at the open & Bull continuation"
+    },
+    {
+      "kind": "wedge",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Wedge Top"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "neutral",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "Bull Wedge up from Bar 78 yesterday"
+    },
+    {
+      "kind": "double_top",
+      "start_bar_index_hint": 3,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "DoubleTop 6/25 & 6/26"
+    },
+    {
+      "kind": "exhaustive_climax",
+      "start_bar_index_hint": 2,
+      "end_bar_index_hint": 11,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.7,
+      "raw_label": "Climactic Bear Selloff closes overnight gap"
+    },
+    {
+      "kind": "measured_move",
+      "start_bar_index_hint": 2,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "MM Lower Range"
+    },
+    {
+      "kind": "failed_breakout",
+      "start_bar_index_hint": 11,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.7,
+      "raw_label": "Strong Bull signal after Bear trap"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 8,
+      "end_bar_index_hint": null,
+      "direction": "neutral",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "Lower Range"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "neutral",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "Yesterday's Close"
+    },
+    {
+      "kind": "wedge",
+      "start_bar_index_hint": 12,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Bull Micro-Wedge Flag to EMA x 2"
+    },
+    {
+      "kind": "measured_move",
+      "start_bar_index_hint": 20,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "MM Wedge Flag"
+    },
+    {
+      "kind": "wedge",
+      "start_bar_index_hint": 24,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Wedge Flag"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 48,
+      "end_bar_index_hint": null,
+      "direction": "neutral",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "Big Round Number $7500 magnet"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 48,
+      "end_bar_index_hint": null,
+      "direction": "neutral",
+      "outcome": "unclear",
+      "conf": 0.5,
+      "raw_label": "50% Retraction of recent Daily Bear wedge"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 60,
+      "end_bar_index_hint": null,
+      "direction": "neutral",
+      "outcome": "unclear",
+      "conf": 0.5,
+      "raw_label": "Limit Order Trading"
+    }
+  ]
+}

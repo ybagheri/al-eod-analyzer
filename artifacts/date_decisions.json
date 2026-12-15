@@ -9,5 +9,17 @@
   "reasons": {
     "74b07ffbe6c9": "No established rule or reliable source evidence to map to previous/next trading session; do not guess.",
     "eb744a59b92e": "No established rule or reliable source evidence to map to previous/next trading session; do not guess."
+  },
+  "date_override_candidates": {
+    "_note": "Human-confirmed date discrepancies found during the S5 Gold-Test block 1 review (2026-11-11). Recorded as candidates only: no override is applied by the current code, and no label, manifest or frozen Gold-Test file is modified. Applying one requires an ADR + user approval; see docs/CHECKPOINT_E1.md section 8.4/8.5 and docs/DECISIONS.md (ADR-015/016 and the 2026-11-11 decision record).",
+    "07c8c16ebfa4": {
+      "status": "candidate_not_applied",
+      "declared_date": "2026-06-29",
+      "confirmed_date": "2026-06-26",
+      "basis": "Human reviewer decision 2026-11-11: the chart shows the session 2026-06-26 (axis day markers Fri->Mon, chart note 'Last Friday of Quarter 2'); the filename/manifest date 2026-06-29 is wrong. Instrument note (ADR-015): the broker CSV is a different instrument, so the CSV shape comparison is not_comparable and is not part of the basis for this decision.",
+      "decided_by": "human reviewer",
+      "decided_at": "2026-11-11",
+      "apply_via": "Option A of docs/CHECKPOINT_E1.md section 8.5 (aligner override input) - requires ADR + approval; Option C (non_attachable) is the safe interim state"
+    }
   }
 }

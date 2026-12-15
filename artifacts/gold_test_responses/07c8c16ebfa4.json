@@ -1,0 +1,174 @@
+{
+  "image_id": "07c8c16ebfa4",
+  "scope_ok": true,
+  "scope_note": "",
+  "day_type": "trading_range",
+  "day_type_conf": 0.7,
+  "axis": {
+    "style": "et_style_0900_1500",
+    "first_label": "10:00",
+    "last_label": "Mon"
+  },
+  "anchors": {
+    "open_dir_first_hour": "up",
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 36,
+    "low_of_day_bar_index_hint": 1,
+    "n_bars_visible": 78
+  },
+  "events": [
+    {
+      "kind": "gap",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.8,
+      "raw_label": "Large gap down at the open and Bear continuation with Bar 1"
+    },
+    {
+      "kind": "failed_breakout",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Trapped Bears on Bar 1 close - magnet"
+    },
+    {
+      "kind": "measured_move",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "fail",
+      "conf": 0.5,
+      "raw_label": "MM Yesterday's 2nd Double Top"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "neutral",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "Opening Range"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "neutral",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "Yesterday's Double Top Bar 20 & Bar 34"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "neutral",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "Yesterday's Breakout Point/ Bar 81 Low"
+    },
+    {
+      "kind": "double_bottom",
+      "start_bar_index_hint": 12,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Double Bottom"
+    },
+    {
+      "kind": "wedge",
+      "start_bar_index_hint": 12,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Wedge"
+    },
+    {
+      "kind": "wedge",
+      "start_bar_index_hint": 36,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.7,
+      "raw_label": "Wedge Top"
+    },
+    {
+      "kind": "double_top",
+      "start_bar_index_hint": 38,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Double Top"
+    },
+    {
+      "kind": "channel",
+      "start_bar_index_hint": 42,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.7,
+      "raw_label": "Broad Bear Channel"
+    },
+    {
+      "kind": "failed_breakout",
+      "start_bar_index_hint": 60,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Bulls fail to break Bear Channel Trendline"
+    },
+    {
+      "kind": "wedge",
+      "start_bar_index_hint": 66,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "unclear",
+      "conf": 0.5,
+      "raw_label": "Wedge Reversal"
+    },
+    {
+      "kind": "measured_move",
+      "start_bar_index_hint": 66,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "fail",
+      "conf": 0.5,
+      "raw_label": "1.5R Wedge Reversal"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 72,
+      "end_bar_index_hint": null,
+      "direction": "neutral",
+      "outcome": "unclear",
+      "conf": 0.6,
+      "raw_label": "Failed H3"
+    },
+    {
+      "kind": "exhaustive_climax",
+      "start_bar_index_hint": 76,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.7,
+      "raw_label": "Bear Vacuum Selloff at End of Day"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 78,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "Trapped Bears exit breakeven"
+    }
+  ]
+}

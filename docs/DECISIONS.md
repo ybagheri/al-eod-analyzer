@@ -1,4 +1,4 @@
-
+﻿
 ## ADR-012 - Master re-plan v2.6: tiered labels, market-data-first, validator-gated writes (2026-10-19, accepted)
 
 - Context: the 2026-10-19 wave finished R-FINISH (extraction_queue 244/244
@@ -21,7 +21,7 @@
      jumps ahead of further extraction.
   2. Scope is data-driven and newest-first: coverage C comes from the
      broker feed (`US500` CFD and/or stitched futures contracts), N_cov
-     decides Case A/B/C sizing (ADR-012 sizing table in PLAN_V2 §3), and
+     decides Case A/B/C sizing (ADR-012 sizing table in PLAN_V2 آ§3), and
      the chronological split freezes the newest block as Gold-Test
      (`splits.test_start_date`; boundary never moves).
   3. Tiered labels: Bronze (title-map day_type + bronze sanity), Silver-Dev
@@ -142,7 +142,7 @@
   anchors, 7 valid against real bars. Direction agreement 85.7% (6/7), median
   |bar-index error| 0 bars. Gate decision: GO-STRUCTURAL (agreement 75-90%,
   median error <= 3). Consequence: eval.tolerance_bars = 5 in config/default.yaml;
-  evaluation uses tolerance ±5 bars and "present within window" logic only.
+  evaluation uses tolerance آ±5 bars and "present within window" logic only.
   Not STOP -> no USER CHECKPOINT C triggered.
 
 ## Decision - Gold-Test sample selection and freeze (S5, 2026-11-05)
@@ -154,3 +154,148 @@
 - Freeze: `artifacts/sample_gold_test.json` has `frozen: true`; `artifacts/gold_test_manifest.json` has `frozen: true` with the 95 image_ids. The sample's SHA-256 is recorded below. Any change to a frozen Gold-Test label requires an ADR + user approval; Gold-Test is read-only for engine/tuning.
 - SHA-256 of `artifacts/sample_gold_test.json` (canonical, pre-sha content): 0dd7b2d4108c1a5e0a4426e50224d0d3ec055eaee1f41df76a8cd26fbd181bd7.
 - SHA-256 of `artifacts/gold_test_manifest.json`: 88cab4f09d901ca7e02de13407d31c2f02ceba828aab38deb27944478e6921ee.
+
+## ADR-015 - Instrument mismatch: broker CSV is not the charted futures contract (2026-11-11, user-approved)
+
+- Context: the MT5 export metadata confirms (2026-11-11) that the
+  MetaTrader-exported CSV represents **US500 / Standard & Poor's 500 CFD**
+  (path `Indices\Indices CFD 2\US500`, see `data/market/raw/US500_export_info.txt`),
+  while the Al Brooks chart images depict E-mini S&P 500 (ES) futures.
+  These are **different instruments** and must not be treated as
+  interchangeable ground truth. Absolute price levels, OHLC, session
+  highs/lows/close, candle shape and intraday moves therefore differ between
+  the two sources for reasons that are not labelling errors.
+- Decision:
+  1. **Chart-derived labels are authoritative.** A chart label is never
+     rejected, corrected or re-rated because it disagrees with the broker CSV.
+  2. Every comparison between a chart-derived value (anchor, price read, bar
+     index, candle shape) and the broker CSV is marked **`not_comparable`**.
+     `not_comparable` is a documentation/evidence status, not a label id and
+     not a taxonomy entry: no new taxonomy id is introduced, and the label
+     schema (`scope_ok` / `scope_note`) and the attachment statuses
+     (`attached` / `candidate` / `unresolved`) are unchanged.
+  3. The broker CSV remains **contextual / secondary evidence only**.
+  4. Consequence for earlier steps: the S3 similarity gate (ADR-014) compared
+     ES-chart anchors against US500 bars, so its evidence - and the
+     `eval.tolerance_bars = 5` derived from it - are cross-instrument and are
+     therefore recorded as **`not_comparable`**. `tolerance_bars = 5` stays in
+     `config/default.yaml` as a provisional assumption and must be re-derived
+     against the actual ES series (`SP500Z6` export, ADR-014) before it is
+     treated as validated. Tracked as an open risk for S7 (see
+     `docs/evidence/S5.md` and `docs/STATUS.yaml`).
+  5. Chart-internal evidence (axis day markers, on-chart date references,
+     annotator notes) remains the primary source for session-date questions.
+- Impact on S5 labelling: none - all block-1 labels stand as read from the
+  chart image. The earlier "CFD vs chart" observations are retained in
+  `docs/CHECKPOINT_E1.md` as an audit trail and re-labelled `not_comparable`.
+
+## ADR-016 - MetaTrader CSV timestamps are candle OPEN times (2026-11-11, user-approved)
+
+- Context: the human reviewer confirms (2026-11-11) that MetaTrader CSV
+  timestamps denote the **open** of the candle, not its close.
+- Decision:
+  1. `time_server` is the **open** time of the bar. For M5: a bar stamped
+     `15:55` covers 15:55-16:00; a bar stamped `16:00` is the next interval.
+  2. The US RTH session 09:30-16:00 ET therefore consists of the bars stamped
+     `09:30 ... 15:55` (78 bars for a regular day); the bar stamped `16:00` is
+     outside RTH. This matches `SessionCalendar.session_bars()` (bar_index 0 =
+     09:30 = interval start, last RTH bar stamped 15:55) and is consistent with
+     the broker-time rule `server = ET + 7 h` (ADR-014).
+  3. The `15:55` bar must **not** be dropped, and the `16:00` bar's close must
+     **not** be substituted for it. The earlier suggestion to do so (raised by
+     the agent in `docs/CHECKPOINT_E1.md` 2026-11-10) is **withdrawn**.
+  4. Outlier prints observed on the ET 15:55 bar (2024-12-18 and 2026-06-26,
+     |close-open| > 40 points against a 2.5-point median and 10.2-point p95
+     over the whole history; one isolated wick on 2025-03-07) remain an
+     **unresolved data-quality finding**. Cause unknown (broker print / feed
+     event); no correction, rewrite, exclusion or "fix" is applied, and the
+     raw CSV stays untouched.
+- Open defect reported (not fixed in this task, code changes need approval):
+  `LabelAttacher._bars_for_et_date` selects **all** bars whose ET date equals
+  the session date (276 bars for the near-24h CFD series) instead of the
+  78-bar RTH window, and `_bar_ref_for_index` then maps calendar bar indices
+  (0-based from the 09:30 open) directly onto that list. Measured on
+  2026-07-16: the 09:30 ET bar sits at position **114**, so every BarRef in
+  `artifacts/label_attachment.json` carries a constant +114-bar offset and the
+  range check `0 <= bar_index_hint < len(bars)` is too permissive (275 instead
+  of 78). Counts of attached/candidate/unresolved are unaffected (they do not
+  depend on the offset), but the referenced OHLC/timestamps are wrong.
+
+## Decision - Gold-Test block 1 reviewer decisions (S5, 2026-11-11, user-approved)
+
+- Context: CHECKPOINT E #1 (`docs/CHECKPOINT_E1.md`) was reviewed by the human
+  reviewer on 2026-11-11. Two filename/date cases were decided.
+- Decision 1 - `181fcdcbaae8`: the **filename date 2026-07-06 is correct**.
+  No change to the date, filename, manifest entry or label metadata. The
+  agent's 2026-11-10 hypothesis (that the chart showed the Thu 2026-07-02
+  session) is **not adopted**; the observation stays in the audit trail but
+  carries no action.
+- Decision 2 - `07c8c16ebfa4`: the chart shows the session **2026-06-26** while
+  the filename/manifest say 2026-06-29. This is a **human-confirmed date
+  discrepancy**. The file is not renamed, the frozen Gold-Test sample/manifest
+  are not touched, and the label is not modified. The case is recorded as a
+  human-confirmed **date-override candidate** in
+  `artifacts/date_decisions.json` (new top-level key
+  `date_override_candidates`, inert for the current code) and in
+  `docs/CHECKPOINT_E1.md` آ§8.
+- Not applied: the S4.1 workflow has no supported override input today
+  (`scripts/date_align.py` derives the normalized date from the label's own
+  `date`; `DateAligner.write_overrides` is an output artifact; and
+  `scripts/attach_labels.py` consumes only `artifacts/date_inventory.json`).
+  The exact safe procedure and the three implementation options are documented
+  in `docs/CHECKPOINT_E1.md` آ§8.4 and require an ADR + user approval before
+  any of them is executed.
+
+## ADR-017 - RTH-window fix in LabelAttacher + Option A date-override input (2026-12-15, user-approved)
+
+- Context: ADR-016 recorded an open defect found during the block-1 inspection
+  (`docs/CHECKPOINT_E1.md` 8.4.1): `LabelAttacher._bars_for_et_date` selected
+  every bar whose ET date equals the session date (276 bars for the near-24h
+  CFD series) instead of the 78-bar RTH window, so every `BarRef` in
+  `artifacts/label_attachment.json` carried a constant +114-bar offset (probe
+  on 2026-07-16: the 09:30 ET bar sat at index 114) and the `bar_index_hint`
+  range check was too permissive (275 instead of 78). Separately, the reviewer
+  confirmed the `07c8c16ebfa4` date discrepancy but the S4.1 workflow had no
+  supported override input (`docs/CHECKPOINT_E1.md` 8.5, Option A).
+- Decision (implemented in the working tree by the previous session, verified
+  and documented here on 2026-12-15):
+  1. `_bars_for_et_date` now selects only session bars: same ET date AND ET
+     time in [`session_open_et`, `session_close_et`); closed days return an
+     empty list. `SessionCalendar` remains the single source for session
+     bounds (ADR-014/ADR-016, 78 bars for a regular day).
+  2. The `bar_index_hint` range check uses
+     `calendar.bar_count(session_date)` instead of `len(bars)`, so a hint
+     outside [0, 78) can no longer be silently mapped.
+  3. Option A override input: `scripts/date_align.py` accepts
+     `--date-overrides <json>` (flat `{image_id: ISO date}` or
+     `{"overrides": {...}}`); `DateAlignerConfig.date_overrides` is consulted
+     in `DateAligner.align_one`; a human override is recorded as
+     `NormalizationStep(step="human_override", ...)` and the label's own
+     `original` date is preserved. Invalid ISO, out-of-coverage and closed-day
+     overrides return the documented classifications instead of guessing.
+     Label files, the frozen Gold-Test sample/manifest and the raw CSVs are
+     never mutated.
+  4. `artifacts/date_overrides_input.json` holds the reviewer-confirmed
+     `181fcdcbaae8 -> 2026-07-06` (a no-op: the label already carries that
+     date; it exercises the mechanism end to end). The `07c8c16ebfa4`
+     candidate (2026-06-26) stays recorded as a candidate and is NOT applied.
+  5. Artifacts regenerated 2026-12-15 with the fixed code:
+     `artifacts/date_inventory.json` 263 labels / 245 resolved (0 date changes
+     vs the previous run; the +19 records are labels created since),
+     `artifacts/label_attachment.json` (git-ignored) 245 eligible / 105
+     attached / 109 candidate / 31 unresolved; every probed `BarRef` now
+     carries `bar_index_et` 0..77 with `timestamp_et` between 09:30 and 15:55
+     and `bar_count_available = 78`. The pre-fix run was computed over 226
+     eligible labels (107/90/29), so the counts are not directly comparable;
+     the stricter range check is expected to move some hints out of range.
+  6. Tests: new regression tests in `tests/unit/test_label_attachment.py`
+     (RTH window filter, BarRef correctness at indices 0/1/77, closed day,
+     hint range) and `tests/unit/test_date_alignment.py` (override applied /
+     invalid / out-of-coverage / closed-day, original preserved).
+- Status: **ACCEPTED (user-approved 2026-12-15).** The code fix and the
+  regenerated artifacts are the approved state; the decision is recorded in
+  `docs/STATUS.yaml` and `HANDOFF.md`.
+- Open risk: attachment-derived metrics (and `eval.tolerance_bars = 5`, still
+  cross-instrument per ADR-015) must be recomputed after approval before S7
+  treats them as validated.
+

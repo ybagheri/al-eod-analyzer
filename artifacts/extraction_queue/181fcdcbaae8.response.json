@@ -1,0 +1,129 @@
+{
+  "anchors": {
+    "day_close_vs_open": "below",
+    "high_of_day_bar_index_hint": 6,
+    "low_of_day_bar_index_hint": 54,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "up"
+  },
+  "axis": {
+    "first_label": "10:00",
+    "last_label": "Fri",
+    "style": "et_style_0900_1500"
+  },
+  "day_type": "spike_and_channel_bear",
+  "day_type_conf": 0.7,
+  "events": [
+    {
+      "conf": 0.7,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "double_top",
+      "outcome": "success",
+      "raw_label": "Double Top",
+      "start_bar_index_hint": 6
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "measured_move",
+      "outcome": "unclear",
+      "raw_label": "MM Yesterday's Closing Trading Range / Leg 3",
+      "start_bar_index_hint": 6
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "AIS but Weak Bear Channel is series of flat trading range flags",
+      "start_bar_index_hint": 6
+    },
+    {
+      "conf": 0.8,
+      "direction": "bear",
+      "end_bar_index_hint": 24,
+      "kind": "spike",
+      "outcome": "success",
+      "raw_label": "Bear Spike Leg 1",
+      "start_bar_index_hint": 12
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Yesterday's Closing Trading Range Low",
+      "start_bar_index_hint": 1
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Bull Trap",
+      "start_bar_index_hint": 24
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double Bottom",
+      "start_bar_index_hint": 24
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "2R Bear Spike Leg 1",
+      "start_bar_index_hint": 30
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "double_top",
+      "outcome": "success",
+      "raw_label": "Double Top",
+      "start_bar_index_hint": 48
+    },
+    {
+      "conf": 0.7,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double Bottom",
+      "start_bar_index_hint": 54
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Minor Bull Reversal",
+      "start_bar_index_hint": 66
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "50% Retracement Bull Trend Beginning Fri 26th June",
+      "start_bar_index_hint": 66
+    }
+  ],
+  "image_id": "181fcdcbaae8",
+  "scope_note": "",
+  "scope_ok": true
+}

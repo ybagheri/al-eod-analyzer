@@ -1,0 +1,183 @@
+{
+  "image_id": "578bb173359e",
+  "scope_ok": true,
+  "scope_note": "",
+  "day_type": "spike_and_channel_bear",
+  "day_type_conf": 0.55,
+  "axis": {
+    "style": "et_style_0900_1500",
+    "first_label": "9:45",
+    "last_label": "Thu"
+  },
+  "anchors": {
+    "open_dir_first_hour": "down",
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 48,
+    "low_of_day_bar_index_hint": 24,
+    "n_bars_visible": 78
+  },
+  "events": [
+    {
+      "kind": "gap",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.7,
+      "raw_label": "Gap down"
+    },
+    {
+      "kind": "wedge",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "Wedge Rally"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Wedge Bear Flag continuation of yesterday's Bear Spike"
+    },
+    {
+      "kind": "spike",
+      "start_bar_index_hint": 9,
+      "end_bar_index_hint": 24,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.8,
+      "raw_label": "Bear Spike (continuation of yesterday's Bear Spike)"
+    },
+    {
+      "kind": "measured_move",
+      "start_bar_index_hint": 9,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "MM Yesterday's Bear Spike"
+    },
+    {
+      "kind": "measured_move",
+      "start_bar_index_hint": 9,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "fail",
+      "conf": 0.5,
+      "raw_label": "2R Yesterday's Bear Spike"
+    },
+    {
+      "kind": "channel",
+      "start_bar_index_hint": 12,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Bear Channel"
+    },
+    {
+      "kind": "micro_double_bottom",
+      "start_bar_index_hint": 24,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Micro-Double Bottom"
+    },
+    {
+      "kind": "h2",
+      "start_bar_index_hint": 28,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "H2 Buy after Higher Low"
+    },
+    {
+      "kind": "trading_range_begin",
+      "start_bar_index_hint": 24,
+      "end_bar_index_hint": null,
+      "direction": "neutral",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "Trading Range = sideways Trendline break"
+    },
+    {
+      "kind": "trading_range_end",
+      "start_bar_index_hint": 29,
+      "end_bar_index_hint": null,
+      "direction": "neutral",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "Trading Range = sideways Trendline break"
+    },
+    {
+      "kind": "trend_line_break",
+      "start_bar_index_hint": 30,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Final Leg overshoots channel trendline - exhaustion signal"
+    },
+    {
+      "kind": "wedge",
+      "start_bar_index_hint": 36,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.7,
+      "raw_label": "Wedge"
+    },
+    {
+      "kind": "double_bottom",
+      "start_bar_index_hint": 48,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Double Bottom"
+    },
+    {
+      "kind": "climax",
+      "start_bar_index_hint": 48,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Buy Climax"
+    },
+    {
+      "kind": "double_top",
+      "start_bar_index_hint": 50,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Double Top"
+    },
+    {
+      "kind": "failed_breakout",
+      "start_bar_index_hint": 50,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "Double Bottom bull reversal fails - endless pullback"
+    },
+    {
+      "kind": "double_bottom",
+      "start_bar_index_hint": 60,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "unclear",
+      "conf": 0.5,
+      "raw_label": "Double Bottoms"
+    }
+  ]
+}

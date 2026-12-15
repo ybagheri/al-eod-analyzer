@@ -1,0 +1,156 @@
+{
+  "image_id": "d9dbffbf4721",
+  "scope_ok": true,
+  "scope_note": "",
+  "day_type": "trading_range",
+  "day_type_conf": 0.75,
+  "axis": {
+    "style": "et_style_0900_1500",
+    "first_label": "9:45",
+    "last_label": "Wed"
+  },
+  "anchors": {
+    "open_dir_first_hour": "up",
+    "day_close_vs_open": "near",
+    "high_of_day_bar_index_hint": 11,
+    "low_of_day_bar_index_hint": 1,
+    "n_bars_visible": 78
+  },
+  "events": [
+    {
+      "kind": "gap",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.7,
+      "raw_label": "Large gap down at the open"
+    },
+    {
+      "kind": "channel",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": 12,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Tight Bull Channel"
+    },
+    {
+      "kind": "pullback_50pct",
+      "start_bar_index_hint": 12,
+      "end_bar_index_hint": null,
+      "direction": "neutral",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "50% Retraction of Gap Down"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "neutral",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "6/10 Close of Day and Open of the Day today"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "neutral",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "6/10 Low of Day"
+    },
+    {
+      "kind": "failed_breakout",
+      "start_bar_index_hint": 24,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Trapped Bears breakeven"
+    },
+    {
+      "kind": "micro_double_bottom",
+      "start_bar_index_hint": 24,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Micro-Double Bottom"
+    },
+    {
+      "kind": "wedge",
+      "start_bar_index_hint": 36,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Wedge Top"
+    },
+    {
+      "kind": "trading_range_begin",
+      "start_bar_index_hint": 24,
+      "end_bar_index_hint": null,
+      "direction": "neutral",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "Trading Range"
+    },
+    {
+      "kind": "trading_range_end",
+      "start_bar_index_hint": 34,
+      "end_bar_index_hint": null,
+      "direction": "neutral",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "Trading Range"
+    },
+    {
+      "kind": "measured_move",
+      "start_bar_index_hint": 24,
+      "end_bar_index_hint": null,
+      "direction": "bear",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "2R Trading Range"
+    },
+    {
+      "kind": "double_bottom",
+      "start_bar_index_hint": 60,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.6,
+      "raw_label": "Double Bottom"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 12,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "Bar 12 Bulls exit breakeven"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "Double Bottom with 6/11 Surprise Bull Breakout"
+    },
+    {
+      "kind": "unmapped",
+      "start_bar_index_hint": 1,
+      "end_bar_index_hint": null,
+      "direction": "bull",
+      "outcome": "success",
+      "conf": 0.5,
+      "raw_label": "Bull Trend from the Open"
+    }
+  ]
+}

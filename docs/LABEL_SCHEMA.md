@@ -49,6 +49,11 @@ happens in Phase 5.
 | `high_of_day_bar_index_hint` / `low_of_day_bar_index_hint` | int≥0 \| null | From the first bar of the shown session (±2 tolerance) |
 | `n_bars_visible` | int≥0 \| null | Bar count of the shown session |
 
+Anchors are **chart-derived observations** (read off the chart image). They are
+not validated against the broker CSV: the exported series is a different
+instrument from the charted futures contract (ADR-015), so any anchor↔CSV
+comparison is `not_comparable` and never a reason to change a label.
+
 ## Compact response schema v3 (extract_v3 / extract_day_v3)
 
 The vision agent returns ONE compact JSON object per chart (never DayLabel v1,

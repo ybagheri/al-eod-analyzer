@@ -1,0 +1,174 @@
+{
+  "anchors": {
+    "day_close_vs_open": "below",
+    "high_of_day_bar_index_hint": 8,
+    "low_of_day_bar_index_hint": 16,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "down"
+  },
+  "axis": {
+    "first_label": "9:45",
+    "last_label": "Tue",
+    "style": "et_style_0900_1500"
+  },
+  "day_type": "trading_range",
+  "day_type_conf": 0.55,
+  "events": [
+    {
+      "conf": 0.7,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "gap",
+      "outcome": "success",
+      "raw_label": "Gap up and continuation at the open",
+      "start_bar_index_hint": 1
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge Top Bears will sell for poss MM",
+      "start_bar_index_hint": 8
+    },
+    {
+      "conf": 0.7,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Failed Bull Breakout of Trading Range High",
+      "start_bar_index_hint": 10
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "6/15 Open of the Day - Bulls trapped",
+      "start_bar_index_hint": 1
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Opening Range",
+      "start_bar_index_hint": 1
+    },
+    {
+      "conf": 0.7,
+      "direction": "bear",
+      "end_bar_index_hint": 18,
+      "kind": "spike",
+      "outcome": "success",
+      "raw_label": "Sell Vacuum test of support / Bear Spike & Channel",
+      "start_bar_index_hint": 12
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "1.5R Opening Range",
+      "start_bar_index_hint": 12
+    },
+    {
+      "conf": 0.7,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "double_top",
+      "outcome": "success",
+      "raw_label": "Double Top",
+      "start_bar_index_hint": 24
+    },
+    {
+      "conf": 0.7,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Channel start",
+      "start_bar_index_hint": 26
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Trading Range Mid Point",
+      "start_bar_index_hint": 30
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_begin",
+      "outcome": "success",
+      "raw_label": "Trading Range",
+      "start_bar_index_hint": 54
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_end",
+      "outcome": "success",
+      "raw_label": "Trading Range",
+      "start_bar_index_hint": 76
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double Bottoms",
+      "start_bar_index_hint": 66
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "double_top",
+      "outcome": "success",
+      "raw_label": "Double Top",
+      "start_bar_index_hint": 60
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double Bottoms",
+      "start_bar_index_hint": 72
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Trading Range Bear Flag becomes Endless Pullback. Breakout direction probability changes to 50:50",
+      "start_bar_index_hint": 62
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Multi-day Trading Range began 6/17",
+      "start_bar_index_hint": 1
+    }
+  ],
+  "image_id": "a911ffb00764",
+  "scope_note": "",
+  "scope_ok": true
+}

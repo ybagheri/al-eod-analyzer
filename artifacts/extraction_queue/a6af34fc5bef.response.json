@@ -1,0 +1,156 @@
+{
+  "anchors": {
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 54,
+    "low_of_day_bar_index_hint": 11,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "down"
+  },
+  "axis": {
+    "first_label": "9:45",
+    "last_label": "16:00",
+    "style": "et_style_0900_1500"
+  },
+  "day_type": "small_pullback_bull_trend",
+  "day_type_conf": 0.55,
+  "events": [
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Overnight High",
+      "start_bar_index_hint": 1
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "lower_low_double_bottom",
+      "outcome": "success",
+      "raw_label": "Lower Low Double Bottom",
+      "start_bar_index_hint": 10
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Tight Bear Channel Vacuum Test of Support - Bears trapped at Trading Range Low & EMA",
+      "start_bar_index_hint": 12
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "h1",
+      "outcome": "success",
+      "raw_label": "High 1 Buy",
+      "start_bar_index_hint": 12
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Tuesday's Bar 70 Low Breakout Point/ High of Yesterday",
+      "start_bar_index_hint": 12
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 36,
+      "kind": "spike",
+      "outcome": "success",
+      "raw_label": "Spike & Channel Wedge Rally",
+      "start_bar_index_hint": 13
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Micro-Wedge",
+      "start_bar_index_hint": 18
+    },
+    {
+      "conf": 0.7,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Breakout above Micro-Wedge so Poss MM / Bull Spike Breakout",
+      "start_bar_index_hint": 24
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "h2",
+      "outcome": "success",
+      "raw_label": "buy High 1/High 2 setups",
+      "start_bar_index_hint": 20
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "MM Bull Spike Breakout",
+      "start_bar_index_hint": 24
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Bull Trend from the Open",
+      "start_bar_index_hint": 30
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Bull s keep EMA gap open = trend strength signal",
+      "start_bar_index_hint": 42
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "7/6 Breakout Point Bar 81 Low",
+      "start_bar_index_hint": 54
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "1.5R Bull Spike Breakout",
+      "start_bar_index_hint": 54
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double Bottom",
+      "start_bar_index_hint": 66
+    }
+  ],
+  "image_id": "a6af34fc5bef",
+  "scope_note": "",
+  "scope_ok": true
+}

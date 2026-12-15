@@ -31,6 +31,38 @@ time_server,open,high,low,close,tick_volume,real_volume,spread
   `first_bar`, `last_bar`, digits, point, tick value/size, contract size,
   expiration — used to cross-check the CSV.
 
+### Timestamp semantics (confirmed by the human reviewer, 2026-11-11)
+
+`time_server` is the **OPEN time** of the bar, not its close time.
+
+- M5 bar stamped `15:55` = the interval **15:55 → 16:00**.
+- Bar stamped `16:00` = the next interval (16:00 → 16:05), i.e. already
+  outside the 09:30-16:00 ET regular session.
+- Consequence: a regular US RTH session is the 78 bars stamped
+  `09:30 … 15:55`; the `15:55` bar is a **valid** session bar and must not be
+  dropped, and the `16:00` bar's close must not be substituted for it.
+- The same convention is implemented in `SessionCalendar.session_bars()`
+  (`src/brooks_lab/domain/session_calendar.py`): `bar_index` 0 = 09:30 =
+  interval start, last RTH bar stamped 15:55, and the broker-time rule
+  `server = ET + 7 h` (ADR-014) is applied consistently with it.
+- See ADR-016 for the outlier prints that remain an unresolved data-quality
+  finding (no correction applied).
+
+### Instrument of the exported series (confirmed by the human reviewer, 2026-11-11)
+
+The exported series is identified from MT5 export metadata as **US500 /
+Standard and Poor's 500 CFD** (path Indices\\Indices CFD 2\\US500, see
+data/market/raw/US500_export_info.txt). The Al Brooks chart images depict
+E-mini S&P 500 (ES) futures. These are **different instruments**:
+
+- Absolute price level, OHLC, session high/low/close, candle shape and intraday
+  moves may therefore differ for reasons that have nothing to do with the
+  labels.
+- Any comparison between a chart-derived value and this CSV is therefore
+  **`not_comparable`** and may only be used as secondary/contextual evidence.
+- Chart-derived labels are authoritative and are never corrected because of a
+  CSV disagreement (ADR-015).
+
 ## Terminal procedure (one symbol at a time)
 
 1. Docker-copied or manually copied scripts go to
