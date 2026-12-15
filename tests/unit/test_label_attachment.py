@@ -331,3 +331,183 @@ def test_write_attachment_report(tmp_path: Path) -> None:
     assert data["summary"]["unresolved"] == 0
     assert len(data["results"]) == 1
     assert data["results"][0]["image_id"] == "img1"
+
+
+# =====================================================================
+# Regression tests for the S4 +114-bar offset defect (CHECKPOINT_E1 §8.4.1)
+# =====================================================================
+
+ET = timezone(timedelta(hours=-5))  # EST (standard time, Jan 2024)
+SESSION_DATE = date(2024, 1, 3)  # Wednesday, regular session
+
+
+def _full_day_bars(et_open: datetime) -> list[Bar]:
+    """Generate ~276 M5 bars for one ET date, including overnight CFD bars."""
+    bars: list[Bar] = []
+    overnight_start = et_open - timedelta(hours=16, minutes=30)  # 17:00 ET prev day
+    for i in range(95):
+        ts_server = overnight_start + ET_OFFSET + timedelta(minutes=5 * i)
+        bars.append(_make_bar(ts_server, 90.0 + 0.01 * i))
+    for i in range(78):
+        ts_server = et_open + ET_OFFSET + timedelta(minutes=5 * i)
+        bars.append(_make_bar(ts_server, 100.0 + 0.01 * i))
+    after_start = et_open + timedelta(hours=6, minutes=30)  # 16:00 ET
+    for i in range(12):
+        ts_server = after_start + ET_OFFSET + timedelta(minutes=5 * i)
+        bars.append(_make_bar(ts_server, 108.0 + 0.01 * i))
+    return bars
+
+
+def test_bars_for_et_date_filters_to_rth_session(tmp_path: Path) -> None:
+    """Test A: _bars_for_et_date returns exactly the 78-bar RTH window."""
+    et_open = datetime(2024, 1, 3, 9, 30, tzinfo=ET)
+    bars = _full_day_bars(et_open)
+    repo = _make_repository(tmp_path, bars)
+    cal = _make_calendar()
+    attacher = LabelAttacher(cal, repo)
+
+    result = attacher._bars_for_et_date(SESSION_DATE)
+
+    assert len(result) == 78, f"expected 78 RTH bars, got {len(result)}"
+    et0 = result[0].timestamp_server - ET_OFFSET
+    assert et0 == datetime(2024, 1, 3, 9, 30)
+    last_et = result[-1].timestamp_server - ET_OFFSET
+    assert last_et == datetime(2024, 1, 3, 15, 55)
+    for bar in result:
+        et_dt = bar.timestamp_server - ET_OFFSET
+        assert et_dt >= datetime(2024, 1, 3, 9, 30), f"overnight bar at {et_dt}"
+        assert et_dt <= datetime(2024, 1, 3, 15, 55), f"after-hours bar at {et_dt}"
+    et_times = [(b.timestamp_server - ET_OFFSET) for b in result]
+    assert et_times == sorted(et_times)
+
+
+def test_barref_correctness_rth_indices(tmp_path: Path) -> None:
+    """Test B: BarRef at index 0/1/77 maps to correct ET timestamps and OHLC."""
+    et_open = datetime(2024, 1, 3, 9, 30, tzinfo=ET)
+    bars = _full_day_bars(et_open)
+    repo = _make_repository(tmp_path, bars)
+    cal = _make_calendar()
+    attacher = LabelAttacher(cal, repo)
+
+    rth_bars = attacher._bars_for_et_date(SESSION_DATE)
+
+    bar_ref_0 = attacher._bar_ref_for_index(rth_bars, 0, SESSION_DATE)
+    assert bar_ref_0 is not None
+    assert bar_ref_0["timestamp_et"] == "2024-01-03 09:30:00"
+    assert bar_ref_0["bar_index_et"] == 0
+    assert bar_ref_0["close"] == 100.0
+    assert bar_ref_0["open"] == 99.5
+
+    bar_ref_1 = attacher._bar_ref_for_index(rth_bars, 1, SESSION_DATE)
+    assert bar_ref_1 is not None
+    assert bar_ref_1["timestamp_et"] == "2024-01-03 09:35:00"
+    assert bar_ref_1["bar_index_et"] == 1
+    assert bar_ref_1["close"] == 100.01
+    assert bar_ref_1["open"] == 99.51
+
+    bar_ref_77 = attacher._bar_ref_for_index(rth_bars, 77, SESSION_DATE)
+    assert bar_ref_77 is not None
+    assert bar_ref_77["timestamp_et"] == "2024-01-03 15:55:00"
+    assert bar_ref_77["bar_index_et"] == 77
+    assert bar_ref_77["close"] == 100.77
+    assert bar_ref_77["open"] == 100.27
+
+
+def test_bar_index_hint_rejected_outside_rth_session(tmp_path: Path) -> None:
+    """Test C: bar_index_hint=100 is rejected for a normal RTH session."""
+    et_open = datetime(2024, 1, 3, 9, 30, tzinfo=ET)
+    bars = _full_day_bars(et_open)
+    repo = _make_repository(tmp_path, bars)
+    cal = _make_calendar()
+    attacher = LabelAttacher(cal, repo)
+
+    full_count = len(bars)
+    assert full_count > 100, f"full-day fixture has {full_count} bars"
+
+    rth_bars = attacher._bars_for_et_date(SESSION_DATE)
+    assert len(rth_bars) == 78
+
+    nd = _make_normalized_date("img1", SESSION_DATE)
+    label = _make_label(
+        "img1",
+        SESSION_DATE,
+        events=[
+            _make_event("test event", bar_index_hint=100),
+        ],
+    )
+    result = attacher._attach_one(label, nd)
+
+    assert result["status"] == AttachmentStatus.UNRESOLVED
+    ea = result["event_attachments"][0]
+    assert ea["status"] == AttachmentStatus.UNRESOLVED
+    assert ea["bar_refs"] == []
+    assert result["bar_count_available"] == 78
+
+
+def test_end_to_end_attachment_0935_rth(tmp_path: Path) -> None:
+    """Test D: End-to-end attachment for an event at 09:35 ET (PT 06:35)."""
+    et_open = datetime(2024, 1, 3, 9, 30, tzinfo=ET)
+    bars = _full_day_bars(et_open)
+    repo = _make_repository(tmp_path, bars)
+    cal = _make_calendar()
+    attacher = LabelAttacher(cal, repo)
+
+    session_date = SESSION_DATE
+    nd = _make_normalized_date("img_d", session_date)
+    label = _make_label(
+        "img_d",
+        session_date,
+        events=[
+            _make_event("Open reversal", start_time="06:35"),  # PT 06:35 = ET 09:35
+        ],
+    )
+    result = attacher._attach_one(label, nd)
+
+    assert result["status"] == AttachmentStatus.ATTACHED
+    assert result["bar_count_available"] == 78
+    ea = result["event_attachments"][0]
+    assert ea["status"] == AttachmentStatus.ATTACHED
+    br = ea["bar_refs"][0]
+    assert br["timestamp_et"] == "2024-01-03 09:35:00"
+    assert br["bar_index_et"] == 1
+    assert br["close"] == 100.01
+    assert br["open"] == 99.51
+
+
+def test_early_close_session_bar_count(tmp_path: Path) -> None:
+    """Test E: Early-close (half-day) session uses calendar's actual close time.
+
+    2026-11-27 is a half day (day after Thanksgiving) closing at 13:00 ET.
+    Session length = (13:00 - 09:30) / 5min = 42 bars.
+    First bar 09:30 ET, last bar 12:55 ET.
+    """
+    import datetime as dt_module
+
+    early_close_date = date(2026, 11, 27)
+    cal = SessionCalendar(holidays_half={early_close_date})
+    assert cal.is_half_day(early_close_date), "2026-11-27 should be a half day"
+
+    kind = cal.session_kind(early_close_date)
+    assert kind == "half"
+    expected_count = cal.bar_count(early_close_date)
+    assert expected_count == 42, f"expected 42 bars for half day, got {expected_count}"
+
+    open_et = cal.session_open_et(early_close_date)
+    close_et = cal.session_close_et(early_close_date)
+    assert open_et.time() == dt_module.time(9, 30)
+    assert close_et.time() == dt_module.time(13, 0)
+
+    bars: list[Bar] = []
+    for i in range(expected_count):
+        ts_server = open_et + timedelta(hours=7) + timedelta(minutes=5 * i)
+        bars.append(_make_bar(ts_server, 100.0 + 0.01 * i))
+
+    repo = _make_repository(tmp_path, bars)
+    attacher = LabelAttacher(cal, repo)
+    rth_bars = attacher._bars_for_et_date(early_close_date)
+
+    assert len(rth_bars) == expected_count
+    first_et = rth_bars[0].timestamp_server - timedelta(hours=7)
+    assert first_et.time() == dt_module.time(9, 30)
+    last_et = rth_bars[-1].timestamp_server - timedelta(hours=7)
+    assert last_et.time() == dt_module.time(12, 55)

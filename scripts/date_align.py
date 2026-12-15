@@ -57,6 +57,12 @@ def main(argv: list[str] | None = None) -> int:
         default=None,
         help="JSON file mapping image_id -> Checkpoint D decision (e.g. non_attachable)",
     )
+    parser.add_argument(
+        "--date-overrides",
+        default=None,
+        help="JSON file mapping image_id -> human-confirmed override date (ISO format). "
+        "Applied in DateAligner.align_one() without mutating label files.",
+    )
     args = parser.parse_args(argv)
 
     labels_dir = Path(args.labels_dir)
@@ -67,11 +73,27 @@ def main(argv: list[str] | None = None) -> int:
         return 1
 
     calendar = load_calendar()
+    # Load optional human-confirmed date overrides (Option A, CHECKPOINT_E1 آ§8.5)
+    date_overrides: dict[str, str] = {}
+    if args.date_overrides:
+        overrides_path = Path(args.date_overrides)
+        if overrides_path.is_file():
+            raw_overrides = json.loads(overrides_path.read_text(encoding="utf-8"))
+            # Support both flat {image_id: date} and nested {"overrides": {...}} formats
+            date_overrides = (
+                raw_overrides.get("overrides", raw_overrides)
+                if isinstance(raw_overrides, dict)
+                else raw_overrides
+            )
+        else:
+            print(f"date-overrides file not found: {overrides_path}", file=sys.stderr)
+            return 1
     config = DateAlignerConfig(
         coverage_start=COVERAGE_START,
         coverage_end=COVERAGE_END,
         calendar=calendar,
         calendar_source="config/calendar_us.yaml",
+        date_overrides=date_overrides,
     )
     aligner = DateAligner(config)
 

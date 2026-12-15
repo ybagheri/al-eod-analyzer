@@ -4,8 +4,8 @@
   "coverage_end": "2026-10-23",
   "calendar_source": "config/calendar_us.yaml",
   "counts": {
-    "total": 244,
-    "resolved": 226,
+    "total": 263,
+    "resolved": 245,
     "ambiguous": 2,
     "invalid": 0,
     "out_of_coverage": 12,
@@ -264,6 +264,38 @@
         {
           "step": "trading_day",
           "detail": "2022-04-22 is regular trading session",
+          "ok": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "image_id": "07c8c16ebfa4",
+      "original_date": "2026-06-26",
+      "normalized_date": "2026-06-26",
+      "classification": "resolved",
+      "session": "regular",
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "date field present: datetime.date(2026, 6, 26)",
+          "ok": true
+        },
+        {
+          "step": "parse",
+          "detail": "date already parsed: 2026-06-26",
+          "ok": true
+        },
+        {
+          "step": "coverage",
+          "detail": "2026-06-26 inside coverage window",
+          "ok": true
+        },
+        {
+          "step": "trading_day",
+          "detail": "2026-06-26 is regular trading session",
           "ok": true
         }
       ],
@@ -686,6 +718,43 @@
       "needs_review": false
     },
     {
+      "image_id": "181fcdcbaae8",
+      "original_date": "2026-07-02",
+      "normalized_date": "2026-07-06",
+      "classification": "resolved",
+      "session": "regular",
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "date field present: datetime.date(2026, 7, 2)",
+          "ok": true
+        },
+        {
+          "step": "parse",
+          "detail": "date already parsed: 2026-07-02",
+          "ok": true
+        },
+        {
+          "step": "coverage",
+          "detail": "2026-07-02 inside coverage window",
+          "ok": true
+        },
+        {
+          "step": "trading_day",
+          "detail": "2026-07-02 is regular trading session",
+          "ok": true
+        },
+        {
+          "step": "human_override",
+          "detail": "181fcdcbaae8: 2026-07-02 -> 2026-07-06",
+          "ok": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
       "image_id": "189730200a33",
       "original_date": "2026-04-29",
       "normalized_date": "2026-04-29",
@@ -872,6 +941,70 @@
         {
           "step": "trading_day",
           "detail": "2023-09-11 is regular trading session",
+          "ok": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "image_id": "1a0475c1435c",
+      "original_date": "2026-06-17",
+      "normalized_date": "2026-06-17",
+      "classification": "resolved",
+      "session": "regular",
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "date field present: datetime.date(2026, 6, 17)",
+          "ok": true
+        },
+        {
+          "step": "parse",
+          "detail": "date already parsed: 2026-06-17",
+          "ok": true
+        },
+        {
+          "step": "coverage",
+          "detail": "2026-06-17 inside coverage window",
+          "ok": true
+        },
+        {
+          "step": "trading_day",
+          "detail": "2026-06-17 is regular trading session",
+          "ok": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "image_id": "1a14e1e8dd2a",
+      "original_date": "2026-07-13",
+      "normalized_date": "2026-07-13",
+      "classification": "resolved",
+      "session": "regular",
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "date field present: datetime.date(2026, 7, 13)",
+          "ok": true
+        },
+        {
+          "step": "parse",
+          "detail": "date already parsed: 2026-07-13",
+          "ok": true
+        },
+        {
+          "step": "coverage",
+          "detail": "2026-07-13 inside coverage window",
+          "ok": true
+        },
+        {
+          "step": "trading_day",
+          "detail": "2026-07-13 is regular trading session",
           "ok": true
         }
       ],
@@ -1705,6 +1838,38 @@
       "needs_review": false
     },
     {
+      "image_id": "34f32520a737",
+      "original_date": "2026-06-30",
+      "normalized_date": "2026-06-30",
+      "classification": "resolved",
+      "session": "regular",
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "date field present: datetime.date(2026, 6, 30)",
+          "ok": true
+        },
+        {
+          "step": "parse",
+          "detail": "date already parsed: 2026-06-30",
+          "ok": true
+        },
+        {
+          "step": "coverage",
+          "detail": "2026-06-30 inside coverage window",
+          "ok": true
+        },
+        {
+          "step": "trading_day",
+          "detail": "2026-06-30 is regular trading session",
+          "ok": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
       "image_id": "379e966dea88",
       "original_date": "2023-07-06",
       "normalized_date": "2023-07-06",
@@ -2527,6 +2692,38 @@
       "needs_review": false
     },
     {
+      "image_id": "544b2e0f24ab",
+      "original_date": "2026-07-14",
+      "normalized_date": "2026-07-14",
+      "classification": "resolved",
+      "session": "regular",
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "date field present: datetime.date(2026, 7, 14)",
+          "ok": true
+        },
+        {
+          "step": "parse",
+          "detail": "date already parsed: 2026-07-14",
+          "ok": true
+        },
+        {
+          "step": "coverage",
+          "detail": "2026-07-14 inside coverage window",
+          "ok": true
+        },
+        {
+          "step": "trading_day",
+          "detail": "2026-07-14 is regular trading session",
+          "ok": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
       "image_id": "54842317b6aa",
       "original_date": "2021-09-07",
       "normalized_date": "2021-09-07",
@@ -2602,6 +2799,38 @@
         {
           "step": "trading_day",
           "detail": "2024-07-24 is regular trading session",
+          "ok": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "image_id": "578bb173359e",
+      "original_date": "2026-07-08",
+      "normalized_date": "2026-07-08",
+      "classification": "resolved",
+      "session": "regular",
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "date field present: datetime.date(2026, 7, 8)",
+          "ok": true
+        },
+        {
+          "step": "parse",
+          "detail": "date already parsed: 2026-07-08",
+          "ok": true
+        },
+        {
+          "step": "coverage",
+          "detail": "2026-07-08 inside coverage window",
+          "ok": true
+        },
+        {
+          "step": "trading_day",
+          "detail": "2026-07-08 is regular trading session",
           "ok": true
         }
       ],
@@ -3511,6 +3740,38 @@
       "needs_review": false
     },
     {
+      "image_id": "7a1ee789632b",
+      "original_date": "2026-07-20",
+      "normalized_date": "2026-07-20",
+      "classification": "resolved",
+      "session": "regular",
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "date field present: datetime.date(2026, 7, 20)",
+          "ok": true
+        },
+        {
+          "step": "parse",
+          "detail": "date already parsed: 2026-07-20",
+          "ok": true
+        },
+        {
+          "step": "coverage",
+          "detail": "2026-07-20 inside coverage window",
+          "ok": true
+        },
+        {
+          "step": "trading_day",
+          "detail": "2026-07-20 is regular trading session",
+          "ok": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
       "image_id": "7b0e3b9fc855",
       "original_date": "2024-06-11",
       "normalized_date": "2024-06-11",
@@ -4215,6 +4476,38 @@
       "needs_review": false
     },
     {
+      "image_id": "911e8e79967b",
+      "original_date": "2026-07-17",
+      "normalized_date": "2026-07-17",
+      "classification": "resolved",
+      "session": "regular",
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "date field present: datetime.date(2026, 7, 17)",
+          "ok": true
+        },
+        {
+          "step": "parse",
+          "detail": "date already parsed: 2026-07-17",
+          "ok": true
+        },
+        {
+          "step": "coverage",
+          "detail": "2026-07-17 inside coverage window",
+          "ok": true
+        },
+        {
+          "step": "trading_day",
+          "detail": "2026-07-17 is regular trading session",
+          "ok": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
       "image_id": "9129b6777564",
       "original_date": "2020-04-02",
       "normalized_date": "2020-04-02",
@@ -4300,6 +4593,70 @@
         {
           "step": "trading_day",
           "detail": "2023-05-31 is regular trading session",
+          "ok": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "image_id": "96b38d89d57d",
+      "original_date": "2026-07-21",
+      "normalized_date": "2026-07-21",
+      "classification": "resolved",
+      "session": "regular",
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "date field present: datetime.date(2026, 7, 21)",
+          "ok": true
+        },
+        {
+          "step": "parse",
+          "detail": "date already parsed: 2026-07-21",
+          "ok": true
+        },
+        {
+          "step": "coverage",
+          "detail": "2026-07-21 inside coverage window",
+          "ok": true
+        },
+        {
+          "step": "trading_day",
+          "detail": "2026-07-21 is regular trading session",
+          "ok": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "image_id": "970c36614898",
+      "original_date": "2026-06-16",
+      "normalized_date": "2026-06-16",
+      "classification": "resolved",
+      "session": "regular",
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "date field present: datetime.date(2026, 6, 16)",
+          "ok": true
+        },
+        {
+          "step": "parse",
+          "detail": "date already parsed: 2026-06-16",
+          "ok": true
+        },
+        {
+          "step": "coverage",
+          "detail": "2026-06-16 inside coverage window",
+          "ok": true
+        },
+        {
+          "step": "trading_day",
+          "detail": "2026-06-16 is regular trading session",
           "ok": true
         }
       ],
@@ -4524,6 +4881,38 @@
         {
           "step": "trading_day",
           "detail": "2022-04-05 is regular trading session",
+          "ok": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "image_id": "a028ea1b14d9",
+      "original_date": "2026-06-29",
+      "normalized_date": "2026-06-29",
+      "classification": "resolved",
+      "session": "regular",
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "date field present: datetime.date(2026, 6, 29)",
+          "ok": true
+        },
+        {
+          "step": "parse",
+          "detail": "date already parsed: 2026-06-29",
+          "ok": true
+        },
+        {
+          "step": "coverage",
+          "detail": "2026-06-29 inside coverage window",
+          "ok": true
+        },
+        {
+          "step": "trading_day",
+          "detail": "2026-06-29 is regular trading session",
           "ok": true
         }
       ],
@@ -4818,6 +5207,38 @@
       "needs_review": false
     },
     {
+      "image_id": "a6af34fc5bef",
+      "original_date": "2026-07-09",
+      "normalized_date": "2026-07-09",
+      "classification": "resolved",
+      "session": "regular",
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "date field present: datetime.date(2026, 7, 9)",
+          "ok": true
+        },
+        {
+          "step": "parse",
+          "detail": "date already parsed: 2026-07-09",
+          "ok": true
+        },
+        {
+          "step": "coverage",
+          "detail": "2026-07-09 inside coverage window",
+          "ok": true
+        },
+        {
+          "step": "trading_day",
+          "detail": "2026-07-09 is regular trading session",
+          "ok": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
       "image_id": "a8803e366fd6",
       "original_date": "2025-09-04",
       "normalized_date": "2025-09-04",
@@ -4876,6 +5297,38 @@
         {
           "step": "trading_day",
           "detail": "2026-06-25 is regular trading session",
+          "ok": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "image_id": "a911ffb00764",
+      "original_date": "2026-06-22",
+      "normalized_date": "2026-06-22",
+      "classification": "resolved",
+      "session": "regular",
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "date field present: datetime.date(2026, 6, 22)",
+          "ok": true
+        },
+        {
+          "step": "parse",
+          "detail": "date already parsed: 2026-06-22",
+          "ok": true
+        },
+        {
+          "step": "coverage",
+          "detail": "2026-06-22 inside coverage window",
+          "ok": true
+        },
+        {
+          "step": "trading_day",
+          "detail": "2026-06-22 is regular trading session",
           "ok": true
         }
       ],
@@ -6368,6 +6821,70 @@
       "needs_review": false
     },
     {
+      "image_id": "d353443e6252",
+      "original_date": "2026-06-24",
+      "normalized_date": "2026-06-24",
+      "classification": "resolved",
+      "session": "regular",
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "date field present: datetime.date(2026, 6, 24)",
+          "ok": true
+        },
+        {
+          "step": "parse",
+          "detail": "date already parsed: 2026-06-24",
+          "ok": true
+        },
+        {
+          "step": "coverage",
+          "detail": "2026-06-24 inside coverage window",
+          "ok": true
+        },
+        {
+          "step": "trading_day",
+          "detail": "2026-06-24 is regular trading session",
+          "ok": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "image_id": "d540bad0caab",
+      "original_date": "2026-07-22",
+      "normalized_date": "2026-07-22",
+      "classification": "resolved",
+      "session": "regular",
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "date field present: datetime.date(2026, 7, 22)",
+          "ok": true
+        },
+        {
+          "step": "parse",
+          "detail": "date already parsed: 2026-07-22",
+          "ok": true
+        },
+        {
+          "step": "coverage",
+          "detail": "2026-07-22 inside coverage window",
+          "ok": true
+        },
+        {
+          "step": "trading_day",
+          "detail": "2026-07-22 is regular trading session",
+          "ok": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
       "image_id": "d9758611c96d",
       "original_date": "2022-08-15",
       "normalized_date": "2022-08-15",
@@ -6394,6 +6911,38 @@
         {
           "step": "trading_day",
           "detail": "2022-08-15 is regular trading session",
+          "ok": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "image_id": "d9dbffbf4721",
+      "original_date": "2026-06-23",
+      "normalized_date": "2026-06-23",
+      "classification": "resolved",
+      "session": "regular",
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "date field present: datetime.date(2026, 6, 23)",
+          "ok": true
+        },
+        {
+          "step": "parse",
+          "detail": "date already parsed: 2026-06-23",
+          "ok": true
+        },
+        {
+          "step": "coverage",
+          "detail": "2026-06-23 inside coverage window",
+          "ok": true
+        },
+        {
+          "step": "trading_day",
+          "detail": "2026-06-23 is regular trading session",
           "ok": true
         }
       ],
@@ -6811,6 +7360,38 @@
       "needs_review": false
     },
     {
+      "image_id": "e875236d683d",
+      "original_date": "2026-07-01",
+      "normalized_date": "2026-07-01",
+      "classification": "resolved",
+      "session": "regular",
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "date field present: datetime.date(2026, 7, 1)",
+          "ok": true
+        },
+        {
+          "step": "parse",
+          "detail": "date already parsed: 2026-07-01",
+          "ok": true
+        },
+        {
+          "step": "coverage",
+          "detail": "2026-07-01 inside coverage window",
+          "ok": true
+        },
+        {
+          "step": "trading_day",
+          "detail": "2026-07-01 is regular trading session",
+          "ok": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
       "image_id": "e8ce92071fd7",
       "original_date": "2022-05-02",
       "normalized_date": "2022-05-02",
@@ -6933,6 +7514,38 @@
         {
           "step": "trading_day",
           "detail": "2025-03-21 is regular trading session",
+          "ok": true
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "image_id": "ebec39f5d3e0",
+      "original_date": "2026-07-06",
+      "normalized_date": "2026-07-06",
+      "classification": "resolved",
+      "session": "regular",
+      "coverage_start": "2020-07-22",
+      "coverage_end": "2026-10-23",
+      "provenance": [
+        {
+          "step": "presence",
+          "detail": "date field present: datetime.date(2026, 7, 6)",
+          "ok": true
+        },
+        {
+          "step": "parse",
+          "detail": "date already parsed: 2026-07-06",
+          "ok": true
+        },
+        {
+          "step": "coverage",
+          "detail": "2026-07-06 inside coverage window",
+          "ok": true
+        },
+        {
+          "step": "trading_day",
+          "detail": "2026-07-06 is regular trading session",
           "ok": true
         }
       ],

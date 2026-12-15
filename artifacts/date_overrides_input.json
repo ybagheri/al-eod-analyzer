@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "note": "Human-confirmed date overrides for S4.1 date alignment (Option A, CHECKPOINT_E1 §8.5). Applied by DateAligner.align_one() without mutating label files. The label's original date field is preserved; the override is recorded in normalization provenance.",
+  "overrides": {
+    "181fcdcbaae8": "2026-07-06"
+  }
+}

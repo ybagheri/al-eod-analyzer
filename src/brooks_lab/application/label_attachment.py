@@ -244,7 +244,8 @@ class LabelAttacher:
 
         # Fall back to bar_index_hint only (weaker evidence).
         if bar_index_hint is not None:
-            if 0 <= bar_index_hint < len(bars):
+            expected_count = self.calendar.bar_count(session_date)
+            if 0 <= bar_index_hint < expected_count:
                 bar_ref = self._bar_ref_for_index(bars, bar_index_hint, session_date)
                 if bar_ref is not None:
                     provenance.append(
@@ -267,7 +268,9 @@ class LabelAttacher:
                 provenance.append(
                     {
                         "step": f"event_{event_index}",
-                        "detail": f"bar_index_hint={bar_index_hint} out of range [0,{len(bars)})",
+                        "detail": (
+                            f"bar_index_hint={bar_index_hint} out of range [0,{expected_count})"
+                        ),
                         "ok": False,
                     }
                 )
@@ -304,11 +307,20 @@ class LabelAttacher:
         self.repository._load()
         all_bars = self.repository._by_symbol.get("US500", [])
         offset = timedelta(hours=7)  # server = ET + 7 h
+        kind = self.calendar.session_kind(session_date)
+        if kind == "closed":
+            return []
+        open_et = self.calendar.session_open_et(session_date)
+        close_et = self.calendar.session_close_et(session_date)
         result: list[Bar] = []
         for bar in all_bars:
             et_dt = bar.timestamp_server - offset
-            if et_dt.date() == session_date:
-                result.append(bar)
+            if et_dt.date() != session_date:
+                continue
+            et_time = et_dt.time()
+            if et_time < open_et.time() or et_time >= close_et.time():
+                continue
+            result.append(bar)
         return result
 
     def _time_to_bar_index(

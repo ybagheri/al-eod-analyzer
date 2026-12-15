@@ -227,3 +227,46 @@ def test_result_counts() -> None:
     assert counts["invalid"] == 0
     assert counts["out_of_coverage"] == 0
     assert counts["needs_review"] == 1
+
+
+# Test F: Date override for 181fcdcbaae8 -> 2026-07-06
+
+
+def test_date_override_resolves_to_confirmed_date() -> None:
+    """Test F: 181fcdcbaae8 resolves to 2026-07-06 via human override.
+
+    The label's own date field (2026-07-02) is preserved as `original`.
+    The override date (2026-07-06) becomes `normalized`. A provenance step
+    records the human_override. No label file is mutated.
+    """
+    cal = SessionCalendar(
+        holidays_full={date(2026, 1, 1), date(2026, 11, 26)},
+        holidays_half={date(2026, 11, 27)},
+    )
+    aligner = DateAligner(
+        DateAlignerConfig(
+            coverage_start=date(2020, 7, 22),
+            coverage_end=date(2026, 10, 23),
+            calendar=cal,
+            date_overrides={"181fcdcbaae8": "2026-07-06"},
+        )
+    )
+
+    label = SimpleNamespace(image_id="181fcdcbaae8", date=date(2026, 7, 2))
+    result = aligner.align_one(label)
+
+    # Label's original date is preserved untouched
+    assert result.original == date(2026, 7, 2)
+    # Normalized date is the human-confirmed override
+    assert result.normalized == date(2026, 7, 6)
+    assert result.classification == DateClassification.RESOLVED
+    assert result.session == "regular"
+
+    # Provenance records the human override
+    override_steps = [s for s in result.provenance if s.step == "human_override"]
+    assert len(override_steps) == 1
+    assert override_steps[0].ok is True
+    assert "181fcdcbaae8: 2026-07-02 -> 2026-07-06" in override_steps[0].detail
+
+    # Label file is not mutated: original still has the pre-override value
+    assert label.date == date(2026, 7, 2)

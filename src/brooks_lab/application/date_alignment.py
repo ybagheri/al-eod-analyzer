@@ -17,7 +17,7 @@ from __future__ import annotations
 
 import json
 import logging
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
 from typing import Any
@@ -40,6 +40,7 @@ class DateAlignerConfig:
     coverage_end: date
     calendar: SessionCalendar
     calendar_source: str = "config/calendar_us.yaml"
+    date_overrides: dict[str, str] = field(default_factory=dict)
 
 
 class DateAligner:
@@ -214,6 +215,76 @@ class DateAligner:
                 ok=True,
             )
         )
+
+        # Step 5: human-confirmed date override (Option A, CHECKPOINT_E1 آ§8.5)
+        override_date_str = self.config.date_overrides.get(image_id)
+        if override_date_str is not None:
+            try:
+                override_date = date.fromisoformat(override_date_str)
+            except ValueError:
+                provenance.append(
+                    NormalizationStep(
+                        step="human_override",
+                        detail=(
+                            f"{image_id}: override date "
+                            f"{override_date_str!r} is not a valid ISO date"
+                        ),
+                        ok=False,
+                    )
+                )
+                return NormalizedDate(
+                    image_id=image_id,
+                    original=original,
+                    normalized=None,
+                    classification=DateClassification.INVALID,
+                    provenance=tuple(provenance),
+                    coverage_start=cov_start,
+                    coverage_end=cov_end,
+                )
+            provenance.append(
+                NormalizationStep(
+                    step="human_override",
+                    detail=f"{image_id}: {original} -> {override_date.isoformat()}",
+                    ok=True,
+                )
+            )
+            if override_date < cov_start or override_date > cov_end:
+                provenance.append(
+                    NormalizationStep(
+                        step="coverage",
+                        detail=f"{override_date.isoformat()} outside coverage window",
+                        ok=False,
+                    )
+                )
+                return NormalizedDate(
+                    image_id=image_id,
+                    original=original,
+                    normalized=override_date,
+                    classification=DateClassification.OUT_OF_COVERAGE,
+                    provenance=tuple(provenance),
+                    coverage_start=cov_start,
+                    coverage_end=cov_end,
+                )
+            override_kind = self.config.calendar.session_kind(override_date)
+            if override_kind == "closed":
+                provenance.append(
+                    NormalizationStep(
+                        step="trading_day",
+                        detail=f"{override_date.isoformat()} is {override_kind} (weekend/holiday)",
+                        ok=False,
+                    )
+                )
+                return NormalizedDate(
+                    image_id=image_id,
+                    original=original,
+                    normalized=override_date,
+                    classification=DateClassification.AMBIGUOUS,
+                    provenance=tuple(provenance),
+                    coverage_start=cov_start,
+                    coverage_end=cov_end,
+                )
+            parsed = override_date
+            kind = override_kind
 
         return NormalizedDate(
             image_id=image_id,
