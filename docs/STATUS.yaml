@@ -2,7 +2,7 @@
 # Rendered into README.md, ROADMAP.md and HANDOFF.md by scripts/sync_status.py;
 # a test (tests/test_status_sync.py) fails if the rendered blocks drift.
 schema_version: 1
-updated_at: "2026-11-10"
+updated_at: "2026-12-15"
 plan:
   file: docs/PLAN_V2.md
   sha256: fd3cd030dd717d4c36cad41dd54181c1ed4de0092fa57ca89f61546eceebee74
@@ -40,12 +40,12 @@ counts:
   batch1_usable: 2042
   batch1_unique_ok: 1678
   batch1_hash_duplicates: 364
-  extraction_queue_pairs: 250
+  extraction_queue_pairs: 263
   extraction_queue_request_only: 0  # bb12359b02fb fresh response re-authored and converted (2026-11-10); R-FINISH conversion complete (extract --fill-only scanned=274 labeled=254 skipped=20 quarantined=0)
-  labels_active: 250
+  labels_active: 263
   labels_quarantined: 0
-  gold_set: 32
-  gold_open_items: 1  # 10401c705b30 pending user gold yes/no (due at first Gold-Test checkpoint)
+  gold_set: 33
+  gold_open_items: 0  # 10401c705b30 marked gold on 2026-12-15 (user decision, review-apply rev7)
   calibration_sample: 38
   day_type_agreement: 0.706  # 34 comparable, taxonomy v1.3, prompt v2
 s2_progress:
@@ -69,11 +69,20 @@ metrics:
   engine: NOT RUN
   parity: NOT RUN
 s5_progress:
+  block1_commit: cbd2dad  # gold-test block 1 (25/25 charts) + CHECKPOINT E #1 decisions
+  s4_fix_commit: ceda436  # RTH-window fix + Option A overrides (ADR-017 user-approved)
   gold_sample: "frozen 95 charts (newest block 2026-03-05..2026-07-22), SHA-256 0dd7b2d4...; artifacts/sample_gold_test.json + gold_test_manifest.json, frozen=true (decision: docs/DECISIONS.md, S5 2026-11-05)"
-  gold_labeled: "8/95 vision-labeled (block 1: d540bad0caab, 96b38d89d57d, 7a1ee789632b, 911e8e79967b, 8a30f46fe52d, ac7c1de5de36, 544b2e0f24ab, 1a14e1e8dd2a); responses via brooks write-response (all valid, 0 quarantines); labels pending 100% user review"
+  gold_labeled: "25/25 of block 1 (first 25 sample charts, 2026-06-16..2026-07-22) labeled: 21 fresh vision labels (this + previous session) + 4 pre-existing R-FINISH labels (46a4b17701fd, 024bb28c12d8, a88d9bebe37c, fa898e2e9764). 46/95 sample charts labeled overall. All responses via brooks write-response (263/263 queue pairs, 0 quarantines). Labels pending 100% user review (CHECKPOINT E #1, docs/CHECKPOINT_E1.md)"
   silver_dev_sample: "pending (older covered blocks, newest-first)"
   notes:
     - "extract --fill-only requires --data-dir data/raw_batch1 (batch-1 images moved there; default data/ quarantines 'unreadable image file')"
     - "run extract with --prompt-file config/prompts/extract_v3.md so request rewrites keep the v3 prompt (2026-11-10 incident: 199 v3 requests rewritten to v2 by a prompt-less convert run; reverted via git checkout, no responses harmed)"
     - "batch-1 stats file synced to current manifest (2042, ok=1678, dates 2018-11-19..2026-07-22; pre-commit copy was stale)"
-    - "anchor notes: these July-2026 charts use et_style_0900_1500 axes; US500 CFD != chart ES price level (basis), so anchors are recorded from chart scale; one CFD-vs-chart first-hour direction disagreement observed for 2026-07-13 (data up vs chart down) - watch at attachment stage"
+    - "CFD vs ES basis gap measured 2026-11-10: charts are ES futures, market feed is the US500 CFD; basis ~+30..+60 points and varies intraday/day - anchors are recorded from the chart scale. SUPERSEDED 2026-11-11 (ADR-015): the CSV is a different instrument, so these comparisons are not_comparable and the 'shape cross-check' framing is withdrawn; the observations stay as audit trail only"
+    - "US500 CFD first-hour direction disagrees with the chart on 2026-07-13 (CFD up vs chart down) and 2026-07-09 (same) - observed 2026-11-10; NOT resolved silently, flagged in docs/CHECKPOINT_E1.md. SUPERSEDED 2026-11-11 (ADR-015): not_comparable, no corrective action"
+    - "two filename/date cases flagged 2026-11-10 (not changed then): 181fcdcbaae8 and 07c8c16ebfa4; evidence: axis day-marker chips, chart-internal date references, CFD shape match. DECIDED 2026-11-11: see the 2026-11-11 date-decisions note below"
+    - "US500 CFD session tail observation (2026-11-10): the ET 15:55 bar showed outlier prints on 2024-12-18 and 2026-06-26 and an isolated wick on 2025-03-07. The 15:55-bar removal / 16:00-close substitution suggestion is WITHDRAWN 2026-11-11 (ADR-016: MT timestamps are candle OPEN times, the 15:55 bar is a valid RTH bar); the outlier prints remain an unresolved data-quality finding with no correction applied"
+    - "2026-11-11 reviewer decisions (ADR-015/ADR-016): the exported CSV is a different instrument (Dow Jones CFD) than the charted ES futures -> every chart<->CSV comparison is not_comparable, chart-derived labels are authoritative, the CSV is contextual evidence only; the earlier 15:55-bar removal suggestion is WITHDRAWN (MT timestamps are candle OPEN times, the 15:55 bar is a valid RTH bar) and the outlier prints stay an unresolved data-quality finding"
+    - "2026-11-11 date decisions: 181fcdcbaae8 filename date 2026-07-06 confirmed correct (no change); 07c8c16ebfa4 recorded as a human-confirmed date-override candidate (chart shows 2026-06-26, filename says 2026-06-29) in artifacts/date_decisions.json - NOT applied, procedure in docs/CHECKPOINT_E1.md 8.5"
+    - "2026-11-11 open defect (reported, not fixed): LabelAttacher._bars_for_et_date returns the whole ET day (276 bars) instead of the 78-bar RTH window, so every BarRef in artifacts/label_attachment.json carries a constant +114-bar offset (probe 2026-07-16) and the bar_index_hint range check is too permissive; counts unaffected, referenced OHLC/timestamps wrong - needs ADR + approval"
+    - "2026-12-15 RTH-window fix + Option A date-override input implemented in the tree, regression-tested, artifacts regenerated (date_inventory 263/245; label_attachment 245 eligible / 105 attached / 109 candidate / 31 unresolved; probe 2026-07-16 bar_count=78, indices 0..77). ADR-017 ACCEPTED (user-approved 2026-12-15); 07c8c16ebfa4 override stays a candidate (not applied); 10401c705b30 marked gold (user decision 2026-12-15)"
