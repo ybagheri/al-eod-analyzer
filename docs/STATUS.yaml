@@ -69,6 +69,8 @@ metrics:
   engine: NOT RUN
   parity: NOT RUN
 s5_progress:
+  block2_commit: 21fe05c  # gold-test block 2 (25/25 charts) + CHECKPOINT E #2 decisions
+  date_fix_commit: 08ae2b6  # option (a): drop non-trading manifest date candidates
   block1_commit: cbd2dad  # gold-test block 1 (25/25 charts) + CHECKPOINT E #1 decisions
   s4_fix_commit: ceda436  # RTH-window fix + Option A overrides (ADR-017 user-approved)
   gold_sample: "frozen 95 charts (newest block 2026-03-05..2026-07-22), SHA-256 0dd7b2d4...; artifacts/sample_gold_test.json + gold_test_manifest.json, frozen=true (decision: docs/DECISIONS.md, S5 2026-11-05)"
