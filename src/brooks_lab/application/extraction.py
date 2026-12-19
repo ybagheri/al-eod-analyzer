@@ -16,8 +16,9 @@ from pydantic import BaseModel, ConfigDict
 from pydantic import Field as PydField
 
 from brooks_lab.application.schema_v3 import looks_like_v3, parse_v3_response
-from brooks_lab.domain.imaging import Manifest
+from brooks_lab.domain.imaging import ImageRecord, Manifest
 from brooks_lab.domain.labels import LABEL_SCHEMA_VERSION, DayLabel, ExtractionMeta
+from brooks_lab.domain.session_calendar import SessionCalendar
 from brooks_lab.infrastructure.label_store import TaxonomyMigrations, load_day_label
 from brooks_lab.infrastructure.taxonomy import Taxonomy
 from brooks_lab.infrastructure.vision import (
@@ -135,6 +136,56 @@ class ExtractionPromptBuilder:
         return (
             f"{self._template}\n\n{self._taxonomy_section()}\n{self._schema_section()}\n{context}"
         )
+
+
+def resolve_manifest_dates(
+    records: list[ImageRecord],
+    calendar: SessionCalendar | None = None,
+) -> tuple[dict[str, datetime.date | None], dict[str, list[datetime.date]], list[str]]:
+    """Collapse the duplicate manifest dates of one image content.
+
+    Decision 2026-12-19 (option (a) of `docs/CHECKPOINT_E2.md` §4.1,
+    user-approved): the same image content is sometimes listed under two
+    filename dates. Candidates that are not trading sessions are dropped, so a
+    weekend/holiday filename can never become the label date. Remaining ties
+    keep the first record order and are reported for later anchor-based
+    disambiguation (ADR-018 candidate, not implemented).
+
+    Returns ``(canonical_date_by_image_id, tie_candidates, warnings)``.
+    """
+    cal = calendar or SessionCalendar()
+    candidates: dict[str, list[datetime.date]] = {}
+    for record in records:
+        dates = candidates.setdefault(record.image_id, [])
+        if record.date is not None and record.date not in dates:
+            dates.append(record.date)
+
+    canonical: dict[str, datetime.date | None] = {}
+    ties: dict[str, list[datetime.date]] = {}
+    warnings: list[str] = []
+    for image_id, dates in candidates.items():
+        if not dates:
+            canonical[image_id] = None
+            continue
+        trading = [d for d in dates if cal.is_trading_day(d)]
+        if len(trading) == 1:
+            canonical[image_id] = trading[0]
+            dropped = [d for d in dates if d != trading[0]]
+            if dropped:
+                warnings.append(
+                    f"{image_id}: dropped non-trading manifest date(s) "
+                    f"{', '.join(d.isoformat() for d in dropped)}; "
+                    f"using {trading[0].isoformat()}"
+                )
+        elif trading:
+            canonical[image_id] = trading[0]
+            ties[image_id] = trading
+        else:
+            canonical[image_id] = dates[0]
+            warnings.append(
+                f"{image_id}: no trading-day manifest date; keeping {dates[0].isoformat()}"
+            )
+    return canonical, ties, warnings
 
 
 class ExtractionReport(BaseModel):
@@ -293,14 +344,25 @@ class ExtractionService:
         records = sorted(self.manifest.records, key=lambda r: r.filename)
         if limit is not None:
             records = records[:limit]
+        canonical_dates, ties, date_warnings = resolve_manifest_dates(list(self.manifest.records))
         labeled = skipped = pending = out_of_scope = 0
-        warnings: list[str] = []
+        warnings: list[str] = list(date_warnings)
+        for image_id, dates in ties.items():
+            warnings.append(
+                f"{image_id}: ambiguous manifest dates "
+                f"{', '.join(d.isoformat() for d in dates)} (first kept)"
+            )
         gold_ids = self._gold_ids()
         day_confs: list[float] = []
         event_confs: list[float] = []
         day_counts: Counter[str] = Counter()
         event_counts: Counter[str] = Counter()
+        seen_ids: set[str] = set()
         for record in records:
+            if record.image_id in seen_ids:
+                continue  # duplicate manifest record for the same image content
+            seen_ids.add(record.image_id)
+            record_date = canonical_dates.get(record.image_id, record.date)
             existing = self._existing_label(record.image_id) if resume else None
             if existing is not None and (
                 existing.extraction_meta.prompt_version == self.prompt_builder.prompt_version
@@ -334,9 +396,9 @@ class ExtractionService:
                     existing, day_confs, event_confs, day_counts, event_counts
                 )
                 continue
-            date_iso = record.date.isoformat() if record.date else "unknown"
+            date_iso = record_date.isoformat() if record_date else "unknown"
             try:
-                label = self._extract_one(record.image_id, record.filename, date_iso, record.date)
+                label = self._extract_one(record.image_id, record.filename, date_iso, record_date)
             except OSError as exc:
                 self._quarantine(record.image_id, f"unreadable image file: {exc}", None)
                 continue
@@ -344,9 +406,9 @@ class ExtractionService:
                 if record.image_id not in self.quarantine_reasons:
                     pending += 1
                 continue
-            if record.date is not None and label.date != record.date:
+            if record_date is not None and label.date != record_date:
                 warnings.append(
-                    f"{record.image_id}: label date {label.date} != manifest {record.date}"
+                    f"{record.image_id}: label date {label.date} != manifest {record_date}"
                 )
             self._label_path(record.image_id).write_text(
                 json.dumps(label.model_dump(mode="json"), indent=2, sort_keys=True) + "\n",
@@ -361,7 +423,7 @@ class ExtractionService:
         return ExtractionReport(
             prompt_version=self.prompt_builder.prompt_version,
             taxonomy_version=self.taxonomy_version,
-            scanned=len(records),
+            scanned=len(seen_ids),
             labeled=labeled,
             skipped=skipped,
             pending=pending,
@@ -461,6 +523,7 @@ class BatchService:
     def candidates(self) -> list[BatchRequest]:
         """All charts that still need a response, in wave order."""
         records = {r.image_id: r for r in self.manifest.records}
+        canonical_dates, _, _ = resolve_manifest_dates(list(self.manifest.records))
         order = self._sample_order()
         ordered_ids: list[str] = []
         if order is not None:
@@ -478,14 +541,15 @@ class BatchService:
             response_path = self.queue_dir / f"{image_id}.response.json"
             if response_path.is_file():
                 continue  # filled; conversion is `brooks extract`'s job
-            date_iso = record.date.isoformat() if record.date else "unknown"
+            date_iso = canonical_dates.get(image_id)
+            date_iso_str = date_iso.isoformat() if date_iso else "unknown"
             requests.append(
                 BatchRequest(
                     image_id=image_id,
                     filename=record.filename,
-                    date_iso=date_iso,
+                    date_iso=date_iso_str,
                     prompt=self.prompt_builder.build(
-                        image_id, date_iso, self.provider, self.model_id
+                        image_id, date_iso_str, self.provider, self.model_id
                     ),
                 )
             )
