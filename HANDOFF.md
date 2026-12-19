@@ -1,12 +1,12 @@
 # HANDOFF
-_Last updated: 2026-12-15 by DeepSeek V4.1 Flash (opencode) - S4 RTH-window fix + Option A date-override input ACCEPTED (ADR-017, user-approved 2026-12-15); artifacts regenerated (date_inventory 263 labels/245 resolved, 0 date changes; label_attachment 245 eligible / 105 attached / 109 candidate / 31 unresolved; probe 2026-07-16 now bar_count=78, indices 0..77, ET 09:30..15:55). 10401c705b30 marked GOLD by user decision (review-apply rev7; gold set 33, 0 open). Block 1 (25/25 charts) committed (cbd2dad); block 2 (charts 26-50) authorized next. S4 fix committed (ceda436). Gate green (ruff/format/mypy/pytest, coverage 87.67%, plan-compliance). MQL5 ExportSymbols invalid property already fixed in commit 63f5b94 (recompile the repo copy).
-<!-- previous: 2026-11-14 S5 documentation reconciliation after the CHECKPOINT E #1 review -->
+_Last updated: 2026-12-19 by DeepSeek V4.1 Flash (opencode) - CHECKPOINT E #2 closed (user review 2026-12-19): block 2 (charts 26-50, 18 new labels) APPROVED and committed; the 4 low-confidence day types approved as written. Date duplication decision = **option (a)**: `resolve_manifest_dates()` drops non-trading manifest date candidates deterministically (bug fix, no ADR; R-DATE added to AGENTS.md); no existing label rewritten; remaining two-valid-day ties and the two CHECKPOINT D ambiguous labels stay open. Tests: new `tests/unit/test_manifest_dates.py`; `test_date_align_pipeline.py` now asserts invariants instead of pinned snapshots. Gate green (ruff/format/mypy/pytest, coverage 87.67%, plan-compliance). Next: block 3 (charts 51-75).
+<!-- previous: 2026-12-15 S4 RTH-window fix (ADR-017 accepted) + block 1 committed + gold set 33/0 open -->
 <!-- previous: 2026-10-19 wave-2 fill-out complete (extraction_queue 244/244, 162 labels) -->
 
 <!-- STATUS:BEGIN (generated from docs/STATUS.yaml; do not edit) -->
 
 Plan of record: docs/PLAN_V2.md (sha256 fd3cd030dd71…, method vv2.6)
-Current step: S5; STATUS.yaml updated: 2026-12-15
+Current step: S5; STATUS.yaml updated: 2026-12-19
 Last gate: green - ruff ok / format ok / mypy --strict ok / pytest green (date-align integration counts updated 244->250 after +6 gold labels) / coverage 87.56% / plan-compliance ok
 Counts: queue pairs 263/263, labels 263, quarantined 0, gold 33, gold open items 0, calibration sample 38
 

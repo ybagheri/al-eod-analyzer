@@ -299,3 +299,37 @@
   cross-instrument per ADR-015) must be recomputed after approval before S7
   treats them as validated.
 
+
+## Decision 2026-12-19 - duplicate manifest dates resolved by the trading calendar (option (a) of CHECKPOINT E #2 §4.1, user-approved)
+
+- Context: `artifacts/manifest_batch1.json` lists the **same image content** (same
+  `image_id`) under two different filename dates for 26 of the 95 frozen
+  Gold-Test charts. `ExtractionService.run` walked records sorted by filename, so
+  the alphabetically-first record's date won; `BatchService.candidates` used the
+  last record instead - the prompt date and the label date could disagree.
+- User decision (2026-12-19): **option (a)** - a deterministic filter, treated
+  as a bug fix, not an ADR. `resolve_manifest_dates()` in
+  `src/brooks_lab/application/extraction.py` now collapses duplicate dates per
+  `image_id`: candidates that are not trading sessions (`SessionCalendar`) are
+  dropped, so a weekend/holiday filename can never become the label date.
+  Remaining ties (both candidates are sessions) keep record order and are
+  reported as `ambiguous manifest dates` warnings; anchor-based disambiguation
+  (option (b), ADR-018 candidate) is **not** implemented; option (c) manual
+  override list is **not** used.
+- Both `run()` and `candidates()` use the canonical date; duplicate records for
+  the same `image_id` are processed once (`scanned` counts unique ids).
+- Tests: `tests/unit/test_manifest_dates.py` (single date unchanged, weekend
+  candidate dropped, tie reported + first kept, missing date stays None, prompt
+  and label use the canonical date).
+- Effect on existing labels: none of the 281 committed/working-tree labels is
+  rewritten by this change. 28 manifest duplicates with a non-trading candidate
+  are dropped, including `7b897fb9eae8` (2026-06-07 Sunday -> 2026-06-05) whose
+  label already carries the valid date.
+- Two CHECKPOINT D "ambiguous" labels (`74b07ffbe6c9` 2026-03-22, `eb744a59b92e`
+  2024-11-10) are the same weekend-filename defect; the manifest carries a
+  trading-day record for both (2026-03-20 and 2024-11-11). They are **left
+  untouched** until the user explicitly confirms closing the CHECKPOINT D
+  non_attachable decision; the rule is recorded here so it is not lost.
+- Still open (unchanged): the remaining ties (two valid trading days) need
+  ADR-018 anchor matching or a manual list before gold dates can be trusted for
+  the 16 mismatching charts.

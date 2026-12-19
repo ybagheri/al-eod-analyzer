@@ -1,0 +1,138 @@
+{
+  "anchors": {
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 30,
+    "low_of_day_bar_index_hint": 2,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "up"
+  },
+  "axis": {
+    "first_label": "22:00",
+    "last_label": "04:00",
+    "style": "other"
+  },
+  "day_type": "bull_trend_resumption",
+  "day_type_conf": 0.75,
+  "events": [
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Yesterday's all-time high (level marker)",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.7,
+      "direction": "bull",
+      "end_bar_index_hint": 30,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Small pullback bull trend / Tight bull channel / Buy for any reason - Do not sell",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 30,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "Measured move",
+      "start_bar_index_hint": 8
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 24,
+      "kind": "climax",
+      "outcome": "success",
+      "raw_label": "Potential buy climax",
+      "start_bar_index_hint": 20
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 30,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Parabolic wedge",
+      "start_bar_index_hint": 18
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 31,
+      "kind": "climax",
+      "outcome": "success",
+      "raw_label": "Buy climax",
+      "start_bar_index_hint": 29
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 31,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "New all-time high (7,540.00)",
+      "start_bar_index_hint": 30
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 48,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Two legs down Minor reversal",
+      "start_bar_index_hint": 36
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 48,
+      "kind": "pullback_50pct",
+      "outcome": "success",
+      "raw_label": "50% pullback",
+      "start_bar_index_hint": 40
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 62,
+      "kind": "double_top",
+      "outcome": "partial",
+      "raw_label": "Double top",
+      "start_bar_index_hint": 50
+    },
+    {
+      "conf": 0.6,
+      "direction": "neutral",
+      "end_bar_index_hint": 72,
+      "kind": "triangle",
+      "outcome": "success",
+      "raw_label": "Contracting triangle",
+      "start_bar_index_hint": 60
+    },
+    {
+      "conf": 0.6,
+      "direction": "neutral",
+      "end_bar_index_hint": 77,
+      "kind": "tight_trading_range",
+      "outcome": "success",
+      "raw_label": "Limit order trading / Tight trading ranges / Breakout mode",
+      "start_bar_index_hint": 62
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Daily inset - Yet another all-time high / Continued Rally to New All-time High",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "57c8f535f34b",
+  "scope_note": "",
+  "scope_ok": true
+}

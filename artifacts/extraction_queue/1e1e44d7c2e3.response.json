@@ -1,0 +1,219 @@
+{
+  "anchors": {
+    "day_close_vs_open": "below",
+    "high_of_day_bar_index_hint": 18,
+    "low_of_day_bar_index_hint": 77,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "up"
+  },
+  "axis": {
+    "first_label": "09:00",
+    "last_label": "16:00",
+    "style": "et_style_0900_1500"
+  },
+  "day_type": "trend_reversal_to_bear",
+  "day_type_conf": 0.6,
+  "events": [
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 1,
+      "kind": "gap",
+      "outcome": "success",
+      "raw_label": "Small gap down at the open Bar 1 ends 3rd leg of Wedge starting bar 71 yesterday...",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.7,
+      "direction": "bull",
+      "end_bar_index_hint": 5,
+      "kind": "spike",
+      "outcome": "success",
+      "raw_label": "Spike & Channel Bull Trend from the Open",
+      "start_bar_index_hint": 1
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 6,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double Bottom with yesterday's Bar 53",
+      "start_bar_index_hint": 2
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 8,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 3
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 12,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Nested Wedge",
+      "start_bar_index_hint": 8
+    },
+    {
+      "conf": 0.4,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Yesterday's Double Top becomes Wedge Top = Higher High",
+      "start_bar_index_hint": 4
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 18,
+      "kind": "wedge",
+      "outcome": "partial",
+      "raw_label": "Wedge Top = Higher High",
+      "start_bar_index_hint": 16
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 19,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Failed High 3 - bears will sell for poss MM",
+      "start_bar_index_hint": 17
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 30,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Tight Bear Channel",
+      "start_bar_index_hint": 18
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 21,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Breakout & Follow through of Opening Range",
+      "start_bar_index_hint": 20
+    },
+    {
+      "conf": 0.6,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_begin",
+      "outcome": "success",
+      "raw_label": "Opening Range",
+      "start_bar_index_hint": 22
+    },
+    {
+      "conf": 0.6,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_end",
+      "outcome": "success",
+      "raw_label": "Opening Range",
+      "start_bar_index_hint": 34
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 30,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Bulls fail Breakout Test x4",
+      "start_bar_index_hint": 24
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 36,
+      "kind": "double_top",
+      "outcome": "success",
+      "raw_label": "Double Top",
+      "start_bar_index_hint": 32
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 40,
+      "kind": "failed_breakout",
+      "outcome": "partial",
+      "raw_label": "Bears fail Trading Range Breakout x4",
+      "start_bar_index_hint": 30
+    },
+    {
+      "conf": 0.4,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Overnight Low",
+      "start_bar_index_hint": 30
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 38,
+      "kind": "failed_breakout",
+      "outcome": "partial",
+      "raw_label": "Weak Bear Breakout vacuum test of Overnight Low",
+      "start_bar_index_hint": 34
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 41,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Failed High 3 - bears will sell for poss MM",
+      "start_bar_index_hint": 38
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 70,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Tight Bear Channel",
+      "start_bar_index_hint": 44
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 60,
+      "kind": "wedge",
+      "outcome": "partial",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 44
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 70,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "MM Opening Range & Failed Wedge Breakout",
+      "start_bar_index_hint": 45
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 52,
+      "kind": "failed_breakout",
+      "outcome": "partial",
+      "raw_label": "Failed Wedge Breakout",
+      "start_bar_index_hint": 44
+    }
+  ],
+  "image_id": "1e1e44d7c2e3",
+  "scope_note": "",
+  "scope_ok": true
+}

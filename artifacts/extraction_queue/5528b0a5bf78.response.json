@@ -1,0 +1,192 @@
+{
+  "anchors": {
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 60,
+    "low_of_day_bar_index_hint": 2,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "down"
+  },
+  "axis": {
+    "first_label": "22:00",
+    "last_label": "04:00",
+    "style": "other"
+  },
+  "day_type": "trading_range_bull_breakout",
+  "day_type_conf": 0.7,
+  "events": [
+    {
+      "conf": 0.4,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Overnight low (level marker)",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.4,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Wait on breakout to sell",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.6,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_begin",
+      "outcome": "success",
+      "raw_label": "Lower Trading Range",
+      "start_bar_index_hint": 5
+    },
+    {
+      "conf": 0.6,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_end",
+      "outcome": "success",
+      "raw_label": "Lower Trading Range",
+      "start_bar_index_hint": 45
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 18,
+      "kind": "double_top",
+      "outcome": "partial",
+      "raw_label": "Double top with yesterday's close",
+      "start_bar_index_hint": 12
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 36,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Multiple double bottoms",
+      "start_bar_index_hint": 12
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 38,
+      "kind": "wedge",
+      "outcome": "partial",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 19
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 38,
+      "kind": "double_top",
+      "outcome": "partial",
+      "raw_label": "Double top, Wedge",
+      "start_bar_index_hint": 30
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 45,
+      "kind": "wedge",
+      "outcome": "partial",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 33
+    },
+    {
+      "conf": 0.7,
+      "direction": "bull",
+      "end_bar_index_hint": 50,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Breakouts to upper trading range",
+      "start_bar_index_hint": 45
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 52,
+      "kind": "spike",
+      "outcome": "success",
+      "raw_label": "Bull spike out of lower trading range",
+      "start_bar_index_hint": 47
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 60,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "Lower range measured move",
+      "start_bar_index_hint": 47
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 65,
+      "kind": "double_top",
+      "outcome": "success",
+      "raw_label": "Double top with Friday May 15 broad trading range high",
+      "start_bar_index_hint": 55
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 62,
+      "kind": "wedge",
+      "outcome": "partial",
+      "raw_label": "Wedge top",
+      "start_bar_index_hint": 58
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Yesterday's high (level marker)",
+      "start_bar_index_hint": 58
+    },
+    {
+      "conf": 0.6,
+      "direction": "neutral",
+      "end_bar_index_hint": 72,
+      "kind": "tight_trading_range",
+      "outcome": "success",
+      "raw_label": "Buying pressure reducing into tight trading range",
+      "start_bar_index_hint": 62
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 67,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Breakout test at support",
+      "start_bar_index_hint": 63
+    },
+    {
+      "conf": 0.6,
+      "direction": "neutral",
+      "end_bar_index_hint": 77,
+      "kind": "tight_trading_range",
+      "outcome": "success",
+      "raw_label": "Upper trading range into close",
+      "start_bar_index_hint": 68
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Daily inset - All-time high / Continued Rally in Broad Trading Range",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "5528b0a5bf78",
+  "scope_note": "",
+  "scope_ok": true
+}

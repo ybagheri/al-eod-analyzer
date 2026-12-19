@@ -1,0 +1,129 @@
+{
+  "anchors": {
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 73,
+    "low_of_day_bar_index_hint": 8,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "down"
+  },
+  "axis": {
+    "first_label": "22:00",
+    "last_label": "04:00",
+    "style": "other"
+  },
+  "day_type": "small_pullback_bull_trend",
+  "day_type_conf": 0.75,
+  "events": [
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Yesterday's all-time high (level marker)",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 6,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "2nd leg down from yesterday's end of day pullback",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 8,
+      "kind": "h2",
+      "outcome": "success",
+      "raw_label": "High 2",
+      "start_bar_index_hint": 5
+    },
+    {
+      "conf": 0.7,
+      "direction": "bull",
+      "end_bar_index_hint": 40,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "strong (small pullback) bull trend/channel",
+      "start_bar_index_hint": 8
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 30,
+      "kind": "wedge",
+      "outcome": "partial",
+      "raw_label": "Consecutive wedges but strong (small pullback) bull trend/channel Do not sell",
+      "start_bar_index_hint": 6
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 16,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Aggressive but reasonable buys here with market always in long Not marked due to resistance",
+      "start_bar_index_hint": 6
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 45,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Small pullback bull trend / Buy for any reason given bullish sentiment / Bears unable to make money for most of day",
+      "start_bar_index_hint": 20
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 72,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Breakout to new all-time high",
+      "start_bar_index_hint": 60
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 74,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Consecutive all-time high (7,483.75)",
+      "start_bar_index_hint": 72
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 62,
+      "kind": "failed_breakout",
+      "outcome": "partial",
+      "raw_label": "2nd entry sell but in strong bull channel and tight trading range. Wait for reversal",
+      "start_bar_index_hint": 55
+    },
+    {
+      "conf": 0.6,
+      "direction": "neutral",
+      "end_bar_index_hint": 77,
+      "kind": "tight_trading_range",
+      "outcome": "success",
+      "raw_label": "Limit order trading into end of day / With trading range reversal setups",
+      "start_bar_index_hint": 62
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Daily inset - New all-time high / Relentless Bull Trend Resumption to New All-time High",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "756e789bb499",
+  "scope_note": "",
+  "scope_ok": true
+}

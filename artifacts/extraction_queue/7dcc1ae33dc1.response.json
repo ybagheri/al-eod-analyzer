@@ -1,0 +1,210 @@
+{
+  "anchors": {
+    "day_close_vs_open": "below",
+    "high_of_day_bar_index_hint": 13,
+    "low_of_day_bar_index_hint": 48,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "up"
+  },
+  "axis": {
+    "first_label": "09:00",
+    "last_label": "16:00",
+    "style": "et_style_0900_1500"
+  },
+  "day_type": "trend_reversal_to_bull",
+  "day_type_conf": 0.55,
+  "events": [
+    {
+      "conf": 0.7,
+      "direction": "bull",
+      "end_bar_index_hint": 1,
+      "kind": "gap",
+      "outcome": "success",
+      "raw_label": "Large gap up at the open",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 13,
+      "kind": "climax",
+      "outcome": "success",
+      "raw_label": "Buy Climax = Leg 3 of MM",
+      "start_bar_index_hint": 10
+    },
+    {
+      "conf": 0.4,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Yesterday's High",
+      "start_bar_index_hint": 4
+    },
+    {
+      "conf": 0.7,
+      "direction": "bull",
+      "end_bar_index_hint": 5,
+      "kind": "spike",
+      "outcome": "success",
+      "raw_label": "Bull Trend from the Open",
+      "start_bar_index_hint": 1
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 18,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Tight Bear Channel 1st reversal will be minor",
+      "start_bar_index_hint": 12
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 10,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Breakout & Follow through of Opening Range",
+      "start_bar_index_hint": 8
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 22,
+      "kind": "triangle",
+      "outcome": "success",
+      "raw_label": "Triangle Bear Flag",
+      "start_bar_index_hint": 18
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 20,
+      "kind": "spike",
+      "outcome": "success",
+      "raw_label": "Bear Spike",
+      "start_bar_index_hint": 15
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 30,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "MM Yesterday's Lower Range (B61High to B72 Low)",
+      "start_bar_index_hint": 15
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 22,
+      "kind": "micro_double_bottom",
+      "outcome": "partial",
+      "raw_label": "Micro Double Bottom",
+      "start_bar_index_hint": 20
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 26,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge Bear Flag",
+      "start_bar_index_hint": 22
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 30,
+      "kind": "bear_flag",
+      "outcome": "success",
+      "raw_label": "Bear Flag",
+      "start_bar_index_hint": 27
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 40,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "MM Bear Spike",
+      "start_bar_index_hint": 28
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 48,
+      "kind": "spike",
+      "outcome": "success",
+      "raw_label": "2R Bear Spike",
+      "start_bar_index_hint": 30
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 56,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "Friday 5th June 0.5R MM",
+      "start_bar_index_hint": 48
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": 55,
+      "kind": "tight_trading_range",
+      "outcome": "partial",
+      "raw_label": "Lower Range",
+      "start_bar_index_hint": 48
+    },
+    {
+      "conf": 0.7,
+      "direction": "bull",
+      "end_bar_index_hint": 60,
+      "kind": "spike",
+      "outcome": "success",
+      "raw_label": "Spike & Channel Bull Reversal",
+      "start_bar_index_hint": 48
+    },
+    {
+      "conf": 0.7,
+      "direction": "bull",
+      "end_bar_index_hint": 54,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double Bottom",
+      "start_bar_index_hint": 50
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 70,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "0.5R Lower Range",
+      "start_bar_index_hint": 55
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 77,
+      "kind": "double_top",
+      "outcome": "partial",
+      "raw_label": "Double Top",
+      "start_bar_index_hint": 77
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Daily ETH Chart inset - Friday 5th June 0.5R MM",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "7dcc1ae33dc1",
+  "scope_note": "",
+  "scope_ok": true
+}

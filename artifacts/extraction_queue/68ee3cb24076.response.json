@@ -1,0 +1,228 @@
+{
+  "anchors": {
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 77,
+    "low_of_day_bar_index_hint": 3,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "up"
+  },
+  "axis": {
+    "first_label": "9:30",
+    "last_label": "16:00",
+    "style": "et_style_0900_1500"
+  },
+  "day_type": "bull_trend_resumption",
+  "day_type_conf": 0.65,
+  "events": [
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 1,
+      "kind": "gap",
+      "outcome": "success",
+      "raw_label": "Small gap down at open",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 3,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "B3 low completes MM / MM yesterday's closing flag",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.7,
+      "direction": "bull",
+      "end_bar_index_hint": 6,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Failed bear BO B4 bulls buy for poss MM of Opening Range",
+      "start_bar_index_hint": 4
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 6,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Triple Bottom with yesterday's bar 49 & 52",
+      "start_bar_index_hint": 3
+    },
+    {
+      "conf": 0.8,
+      "direction": "bull",
+      "end_bar_index_hint": 10,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Big bull BO bar 9 Always in Long",
+      "start_bar_index_hint": 9
+    },
+    {
+      "conf": 0.7,
+      "direction": "bull",
+      "end_bar_index_hint": 10,
+      "kind": "major_bull_surprise",
+      "outcome": "success",
+      "raw_label": "Major Bull Surprise",
+      "start_bar_index_hint": 9
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 11,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "next bar no body doji confirmed the bull BO",
+      "start_bar_index_hint": 10
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 68,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "When bull bar is exceptionally big 70% chance of MM up",
+      "start_bar_index_hint": 9
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Prior ATH / Overnight High / High of yesterday (level markers)",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 24,
+      "kind": "climax",
+      "outcome": "success",
+      "raw_label": "Buy climax (wait to buy) then minor reversal",
+      "start_bar_index_hint": 18
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 21,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge bull flag to 50%",
+      "start_bar_index_hint": 13
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 24,
+      "kind": "double_top",
+      "outcome": "partial",
+      "raw_label": "Double Top",
+      "start_bar_index_hint": 18
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 25,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 21
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 24,
+      "kind": "pullback_50pct",
+      "outcome": "success",
+      "raw_label": "Limit order bulls bought 50% pullback",
+      "start_bar_index_hint": 20
+    },
+    {
+      "conf": 0.6,
+      "direction": "neutral",
+      "end_bar_index_hint": 45,
+      "kind": "triangle",
+      "outcome": "success",
+      "raw_label": "Expanding triangle to tight trading range at BO bar high",
+      "start_bar_index_hint": 26
+    },
+    {
+      "conf": 0.6,
+      "direction": "neutral",
+      "end_bar_index_hint": 60,
+      "kind": "tight_trading_range",
+      "outcome": "success",
+      "raw_label": "Limit order trading",
+      "start_bar_index_hint": 45
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 56,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double Bottom",
+      "start_bar_index_hint": 49
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 46,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Bull trend resumes after test of high produces shallow pullback",
+      "start_bar_index_hint": 24
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 66,
+      "kind": "double_top",
+      "outcome": "partial",
+      "raw_label": "Double Top",
+      "start_bar_index_hint": 60
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 67,
+      "kind": "wedge",
+      "outcome": "partial",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 62
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 70,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "New ATH",
+      "start_bar_index_hint": 68
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 77,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Tight bull channel TR BO will seek 2nd leg",
+      "start_bar_index_hint": 72
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 77,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double Bottom",
+      "start_bar_index_hint": 74
+    }
+  ],
+  "image_id": "68ee3cb24076",
+  "scope_note": "",
+  "scope_ok": true
+}

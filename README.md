@@ -74,7 +74,7 @@ Git hooks (plan-compliance) activate with `git config core.hooksPath .githooks`
 - **Last gate:** green (2026-11-10): ruff ok / format ok / mypy --strict ok / pytest green (date-align integration counts updated 244->250 after +6 gold labels) / coverage 87.56% / plan-compliance ok
 - **Data:** 1678 unique batch-1 charts; 263 filled queue pairs (0 pending); 263 labels; gold 33
 - **Market-data coverage:** US500 CFD M5 CSV, 2020-07-22 to 2026-10-23, 394817 rows, 1619 days
-- Updated: 2026-12-15
+- Updated: 2026-12-19
 
 <!-- STATUS:END -->
 

@@ -1,0 +1,246 @@
+{
+  "anchors": {
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 25,
+    "low_of_day_bar_index_hint": 3,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "up"
+  },
+  "axis": {
+    "first_label": "9:45",
+    "last_label": "16:00",
+    "style": "et_style_0900_1500"
+  },
+  "day_type": "bull_trend_from_open",
+  "day_type_conf": 0.55,
+  "events": [
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 2,
+      "kind": "gap",
+      "outcome": "success",
+      "raw_label": "Small gap down at the open tend to close early",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.6,
+      "direction": "neutral",
+      "end_bar_index_hint": 3,
+      "kind": "tight_trading_range",
+      "outcome": "success",
+      "raw_label": "Tight Trading Open / Bar 1 & 2 OO BO Mode",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 6,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 8,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double Bottom",
+      "start_bar_index_hint": 3
+    },
+    {
+      "conf": 0.7,
+      "direction": "bull",
+      "end_bar_index_hint": 4,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Bar 3 Bull Reversal at Wedge Bottom / Bears trapped",
+      "start_bar_index_hint": 1
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 8,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge bottom from yesterday's Tight Trading Range",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 8,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "2.5R MM tight trading range (see yesterday's chart)",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 13,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Breakout + Follow through but into resistance",
+      "start_bar_index_hint": 8
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 14,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Bull BO bar B13 market is AIL",
+      "start_bar_index_hint": 13
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 18,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Wedge Reversal fails bulls buy for poss MM",
+      "start_bar_index_hint": 15
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 28,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Opening Bull Wedge",
+      "start_bar_index_hint": 20
+    },
+    {
+      "conf": 0.7,
+      "direction": "bull",
+      "end_bar_index_hint": 29,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Climactic Tight Bull Channel",
+      "start_bar_index_hint": 20
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 25,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "MM Opening Bull Wedge",
+      "start_bar_index_hint": 14
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 35,
+      "kind": "wedge",
+      "outcome": "partial",
+      "raw_label": "Bear Micro Wedge",
+      "start_bar_index_hint": 24
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 26,
+      "kind": "climax",
+      "outcome": "success",
+      "raw_label": "Climactic Bull Trend to Endless Pullback",
+      "start_bar_index_hint": 22
+    },
+    {
+      "conf": 0.4,
+      "direction": "bull",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Bar 38 no body doji weak buy signal expect to be tested",
+      "start_bar_index_hint": 38
+    },
+    {
+      "conf": 0.7,
+      "direction": "bear",
+      "end_bar_index_hint": 44,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Double Bottom bull reversal fails - endless pullback",
+      "start_bar_index_hint": 38
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 40,
+      "kind": "double_bottom",
+      "outcome": "partial",
+      "raw_label": "Double Bottom",
+      "start_bar_index_hint": 33
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 45,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Triple Top",
+      "start_bar_index_hint": 40
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 48,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Bear Micro Wedge",
+      "start_bar_index_hint": 28
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 60,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "MM Bear Micro Wedge",
+      "start_bar_index_hint": 47
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 58,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Lower low Triple Bottom at Channel Trendline",
+      "start_bar_index_hint": 57
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 60,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Bears trapped",
+      "start_bar_index_hint": 57
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 72,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 66
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 77,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Late resumption after endless pullback",
+      "start_bar_index_hint": 60
+    }
+  ],
+  "image_id": "85a3ea59533c",
+  "scope_note": "",
+  "scope_ok": true
+}

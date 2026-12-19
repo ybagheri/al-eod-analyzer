@@ -2,7 +2,7 @@
 # Rendered into README.md, ROADMAP.md and HANDOFF.md by scripts/sync_status.py;
 # a test (tests/test_status_sync.py) fails if the rendered blocks drift.
 schema_version: 1
-updated_at: "2026-12-15"
+updated_at: "2026-12-19"
 plan:
   file: docs/PLAN_V2.md
   sha256: fd3cd030dd717d4c36cad41dd54181c1ed4de0092fa57ca89f61546eceebee74
@@ -73,6 +73,9 @@ s5_progress:
   s4_fix_commit: ceda436  # RTH-window fix + Option A overrides (ADR-017 user-approved)
   gold_sample: "frozen 95 charts (newest block 2026-03-05..2026-07-22), SHA-256 0dd7b2d4...; artifacts/sample_gold_test.json + gold_test_manifest.json, frozen=true (decision: docs/DECISIONS.md, S5 2026-11-05)"
   gold_labeled: "25/25 of block 1 (first 25 sample charts, 2026-06-16..2026-07-22) labeled: 21 fresh vision labels (this + previous session) + 4 pre-existing R-FINISH labels (46a4b17701fd, 024bb28c12d8, a88d9bebe37c, fa898e2e9764). 46/95 sample charts labeled overall. All responses via brooks write-response (263/263 queue pairs, 0 quarantines). Labels pending 100% user review (CHECKPOINT E #1, docs/CHECKPOINT_E1.md)"
+  block2_status: "25/25 of block 2 (sample charts 26-50) approved at CHECKPOINT E #2 (2026-12-19, docs/CHECKPOINT_E2.md §8): 18 fresh vision labels + 7 pre-existing (61527045af90, 7b897fb9eae8, dc392f6aaeb1, e85595c17242, f7e64373be98, 6fdc669c3c58, cfadf38b6cae). The 4 low-confidence day types were approved as written. 64/95 sample charts labeled overall"
+  date_decision: "CHECKPOINT E #2 §4.1 option (a) user-approved 2026-12-19: non-trading manifest date candidates dropped by trading calendar (resolve_manifest_dates, bug fix, no ADR). Option (b) anchor matching / ADR-018 NOT adopted. Remaining two-valid-day ties stay open. Effect on existing labels: none rewritten"
+  open_issue: "date duplication remainder: two-valid-day ties across the frozen sample (two candidates both trading days) still unresolved; and the two CHECKPOINT D ambiguous labels (74b07ffbe6c9, eb744a59b92e) are the same weekend-filename defect - the manifest has a trading-day candidate for both but they stay untouched pending an explicit CHECKPOINT D revision"
   silver_dev_sample: "pending (older covered blocks, newest-first)"
   notes:
     - "extract --fill-only requires --data-dir data/raw_batch1 (batch-1 images moved there; default data/ quarantines 'unreadable image file')"

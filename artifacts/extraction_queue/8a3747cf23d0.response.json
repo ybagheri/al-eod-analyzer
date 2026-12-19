@@ -1,0 +1,246 @@
+{
+  "anchors": {
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 14,
+    "low_of_day_bar_index_hint": 28,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "up"
+  },
+  "axis": {
+    "first_label": "9:30",
+    "last_label": "16:00",
+    "style": "et_style_0900_1500"
+  },
+  "day_type": "broad_bear_channel",
+  "day_type_conf": 0.5,
+  "events": [
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 1,
+      "kind": "gap",
+      "outcome": "success",
+      "raw_label": "Gap down and follow through selling B1 - bears will seek 2nd leg",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.7,
+      "direction": "bull",
+      "end_bar_index_hint": 3,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Bull reversal at overnight low > 3 bar bull micro channel > Breakout and follow through of opening range - buy for poss MM",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 12,
+      "kind": "wedge",
+      "outcome": "partial",
+      "raw_label": "Wedge bear flag into Yesterday's low",
+      "start_bar_index_hint": 1
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 7,
+      "kind": "wedge",
+      "outcome": "partial",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 4
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 12,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Tight bull channel",
+      "start_bar_index_hint": 7
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 14,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double Bottom",
+      "start_bar_index_hint": 8
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 20,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "MM Opening Range",
+      "start_bar_index_hint": 8
+    },
+    {
+      "conf": 0.4,
+      "direction": "bear",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Overnight low / High of day Friday May 22nd (level markers)",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.7,
+      "direction": "bear",
+      "end_bar_index_hint": 29,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Tight bear channel - 2nd leg after gap down and follow through Do not buy",
+      "start_bar_index_hint": 20
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 20,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 17
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 24,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "MM failed Double Bottom",
+      "start_bar_index_hint": 17
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 30,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Failed Double Bottom at breakout test of opening range - sell for poss MM after strong bear channel",
+      "start_bar_index_hint": 23
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 45,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Bears fail to break below overnight low and Fri HOD",
+      "start_bar_index_hint": 30
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 45,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Bulls manage a sideways break of bear channel trend line expect TR not immediate bull reversal",
+      "start_bar_index_hint": 30
+    },
+    {
+      "conf": 0.7,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_begin",
+      "outcome": "success",
+      "raw_label": "Trading Range",
+      "start_bar_index_hint": 30
+    },
+    {
+      "conf": 0.6,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_end",
+      "outcome": "success",
+      "raw_label": "Trading Range",
+      "start_bar_index_hint": 77
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 41,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double Bottoms",
+      "start_bar_index_hint": 36
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 49,
+      "kind": "double_top",
+      "outcome": "success",
+      "raw_label": "Multiple Double Tops",
+      "start_bar_index_hint": 41
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 57,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Breakout of Trading Range 80% fail",
+      "start_bar_index_hint": 44
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 52,
+      "kind": "wedge",
+      "outcome": "partial",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 47
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": 66,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Ledge - magnet",
+      "start_bar_index_hint": 60
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 60,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double Bottoms",
+      "start_bar_index_hint": 54
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 68,
+      "kind": "higher_low_double_bottom",
+      "outcome": "success",
+      "raw_label": "Higher low",
+      "start_bar_index_hint": 64
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 69,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "0.5 R Trading Range Measured Move",
+      "start_bar_index_hint": 56
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 73,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Trapped bulls at double bottom failure exit longs",
+      "start_bar_index_hint": 62
+    }
+  ],
+  "image_id": "8a3747cf23d0",
+  "scope_note": "",
+  "scope_ok": true
+}

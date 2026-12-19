@@ -24,5 +24,8 @@ B MT5 M5 export (symbol, coverage, CSV) · C similarity gate STOP outcome · D a
 ## If you notice you deviated
 Say so immediately in Persian, revert, and record it in the evidence file.
 
+## Data rules (added by user decision)
+- **R-DATE (2026-12-19, option (a) of CHECKPOINT E #2):** one image content can appear in the manifest under several filename dates. Non-trading candidates are always dropped (`resolve_manifest_dates()` in `src/brooks_lab/application/extraction.py`); two-valid-day ties are reported, never guessed. Do not hand-edit a label date without a reviewer decision; the sanctioned path is `brooks review-apply`.
+
 ## Environment (details in `docs/PLAN_V2.md` §0A; real paths only in git-ignored `config/local.yaml`)
 Windows + Alpari MT5. Symbols: `US500` (CFD), `SP500Z6` (futures, expires ~Dec 2026 — export early, archive raw CSVs). MT5 access is **read-only export only**: never trade, never change terminal/account settings, never delete or edit other files in the MT5 folders.

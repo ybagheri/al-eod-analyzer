@@ -1,0 +1,165 @@
+{
+  "anchors": {
+    "day_close_vs_open": "near",
+    "high_of_day_bar_index_hint": 50,
+    "low_of_day_bar_index_hint": 17,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "down"
+  },
+  "axis": {
+    "first_label": "22:00",
+    "last_label": "04:00",
+    "style": "other"
+  },
+  "day_type": "trading_range",
+  "day_type_conf": 0.65,
+  "events": [
+    {
+      "conf": 0.6,
+      "direction": "neutral",
+      "end_bar_index_hint": 8,
+      "kind": "triangle",
+      "outcome": "success",
+      "raw_label": "Opening expanding triangle, Breakout mode",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 8,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Bull trap at 50% pullback to yesterday's close",
+      "start_bar_index_hint": 2
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 24,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Market in bear channel for third day",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 14,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Minor reversal / Wait to buy",
+      "start_bar_index_hint": 10
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Overnight low / Yest. low (level markers)",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 24,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double bottoms in broad bull channel & trading range",
+      "start_bar_index_hint": 16
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 28,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Double top failed",
+      "start_bar_index_hint": 20
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 32,
+      "kind": "unmapped",
+      "outcome": "partial",
+      "raw_label": "Triple top",
+      "start_bar_index_hint": 26
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 40,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Broad channel breakout",
+      "start_bar_index_hint": 32
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 48,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Then tight bull channel Do not sell",
+      "start_bar_index_hint": 40
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 46,
+      "kind": "h2",
+      "outcome": "success",
+      "raw_label": "High 2 for 2nd leg up",
+      "start_bar_index_hint": 44
+    },
+    {
+      "conf": 0.7,
+      "direction": "bear",
+      "end_bar_index_hint": 56,
+      "kind": "double_top",
+      "outcome": "success",
+      "raw_label": "Double top then major trend reversal",
+      "start_bar_index_hint": 48
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 66,
+      "kind": "major_trend_reversal",
+      "outcome": "success",
+      "raw_label": "Double top then major trend reversal",
+      "start_bar_index_hint": 50
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": 77,
+      "kind": "tight_trading_range",
+      "outcome": "success",
+      "raw_label": "Trading range into close",
+      "start_bar_index_hint": 66
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 77,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double bottom at end of day",
+      "start_bar_index_hint": 72
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Daily inset - Broad Trading Range Testing Support (Tues Wed Thurs Fri Mon Tues)",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "0530de2852c0",
+  "scope_note": "",
+  "scope_ok": true
+}

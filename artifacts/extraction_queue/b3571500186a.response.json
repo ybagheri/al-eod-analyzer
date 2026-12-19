@@ -1,0 +1,264 @@
+{
+  "anchors": {
+    "day_close_vs_open": "near",
+    "high_of_day_bar_index_hint": 12,
+    "low_of_day_bar_index_hint": 17,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "up"
+  },
+  "axis": {
+    "first_label": "9:30",
+    "last_label": "16:00",
+    "style": "et_style_0900_1500"
+  },
+  "day_type": "trading_range",
+  "day_type_conf": 0.75,
+  "events": [
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 1,
+      "kind": "gap",
+      "outcome": "success",
+      "raw_label": "gap up at the open",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 3,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 5,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge Bottom at Overnight low",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 4,
+      "kind": "wedge",
+      "outcome": "partial",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 2
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 4,
+      "kind": "double_top",
+      "outcome": "partial",
+      "raw_label": "Double Tops",
+      "start_bar_index_hint": 1
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 9,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double Bottom",
+      "start_bar_index_hint": 5
+    },
+    {
+      "conf": 0.6,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_begin",
+      "outcome": "success",
+      "raw_label": "Opening Range",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.6,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_end",
+      "outcome": "success",
+      "raw_label": "Opening Range",
+      "start_bar_index_hint": 13
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 13,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Opening range breakout no bear follow through poss bear trap at TR low",
+      "start_bar_index_hint": 7
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 12,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge Top",
+      "start_bar_index_hint": 9
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 20,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Strong Bear breakout bar 2ES at Wedge Top but large bar - big risk wait for reversal and retest of highs for poss 2nd entry at trading upper third",
+      "start_bar_index_hint": 10
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 20,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Spike and channel bear trend / tight bear channel 1st reversal will be minor",
+      "start_bar_index_hint": 15
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 17,
+      "kind": "double_top",
+      "outcome": "partial",
+      "raw_label": "Double Top at EMA",
+      "start_bar_index_hint": 12
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 13,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 11
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 21,
+      "kind": "wedge",
+      "outcome": "partial",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 19
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 24,
+      "kind": "double_top",
+      "outcome": "success",
+      "raw_label": "Double Top",
+      "start_bar_index_hint": 21
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 31,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "MM lower TR",
+      "start_bar_index_hint": 24
+    },
+    {
+      "conf": 0.7,
+      "direction": "bull",
+      "end_bar_index_hint": 24,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Bulls trap bears at yesterday's low low bulls get 3 consecutive bull bars > Oi BO mode > higher low B31 > bulls will buy for MM of trading range",
+      "start_bar_index_hint": 17
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 27,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "0.5 R Opening Range MM",
+      "start_bar_index_hint": 21
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 30,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Lower High 3rd bear vacuum leg to break even trapped bears at TR low",
+      "start_bar_index_hint": 25
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": 23,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Ledge - magnet",
+      "start_bar_index_hint": 18
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 42,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Bull spike and channel trading range retrace trend",
+      "start_bar_index_hint": 27
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 28,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "2EL Bull swing entry",
+      "start_bar_index_hint": 27
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 39,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Lower low Double Bottom with B28",
+      "start_bar_index_hint": 30
+    },
+    {
+      "conf": 0.6,
+      "direction": "neutral",
+      "end_bar_index_hint": 47,
+      "kind": "triangle",
+      "outcome": "success",
+      "raw_label": "Weakening bull momentum approaching high of day. Sideways channel trend line break. Then expanding triangle bull flag at High of Day",
+      "start_bar_index_hint": 33
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 41,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Tight bull channel bulls will seek 2nd leg",
+      "start_bar_index_hint": 36
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 46,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double Bottom",
+      "start_bar_index_hint": 42
+    }
+  ],
+  "image_id": "b3571500186a",
+  "scope_note": "",
+  "scope_ok": true
+}
