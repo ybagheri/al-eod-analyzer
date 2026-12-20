@@ -1,0 +1,174 @@
+{
+  "anchors": {
+    "day_close_vs_open": "below",
+    "high_of_day_bar_index_hint": 23,
+    "low_of_day_bar_index_hint": 44,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "flat"
+  },
+  "axis": {
+    "first_label": "22:00",
+    "last_label": "04:00",
+    "style": "other"
+  },
+  "day_type": "trading_range",
+  "day_type_conf": 0.55,
+  "events": [
+    {
+      "conf": 0.45,
+      "direction": "bear",
+      "end_bar_index_hint": 3,
+      "kind": "double_top",
+      "outcome": "partial",
+      "raw_label": "Double top with yesterday's high",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Yest. high",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Yest. close",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 23,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Buying pressure",
+      "start_bar_index_hint": 4
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 23,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge top",
+      "start_bar_index_hint": 6
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 23,
+      "kind": "double_top",
+      "outcome": "success",
+      "raw_label": "Consecutive double tops, Wedge top",
+      "start_bar_index_hint": 13
+    },
+    {
+      "conf": 0.45,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_begin",
+      "outcome": "success",
+      "raw_label": "Upper trading range",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.45,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_end",
+      "outcome": "success",
+      "raw_label": "Upper trading range",
+      "start_bar_index_hint": 23
+    },
+    {
+      "conf": 0.55,
+      "direction": "bear",
+      "end_bar_index_hint": 55,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Tight bear channel – Do not buy",
+      "start_bar_index_hint": 24
+    },
+    {
+      "conf": 0.4,
+      "direction": "bear",
+      "end_bar_index_hint": 44,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Two legs down but minor reversal",
+      "start_bar_index_hint": 23
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 50,
+      "kind": "double_bottom",
+      "outcome": "partial",
+      "raw_label": "Double bottoms",
+      "start_bar_index_hint": 43
+    },
+    {
+      "conf": 0.45,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_begin",
+      "outcome": "success",
+      "raw_label": "Lower trading range",
+      "start_bar_index_hint": 36
+    },
+    {
+      "conf": 0.45,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_end",
+      "outcome": "success",
+      "raw_label": "Lower trading range",
+      "start_bar_index_hint": 77
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 61,
+      "kind": "major_trend_reversal",
+      "outcome": "partial",
+      "raw_label": "Potential major trend reversal but trading range continued",
+      "start_bar_index_hint": 55
+    },
+    {
+      "conf": 0.45,
+      "direction": "bear",
+      "end_bar_index_hint": 68,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Double top, Wedge",
+      "start_bar_index_hint": 52
+    },
+    {
+      "conf": 0.45,
+      "direction": "bear",
+      "end_bar_index_hint": 69,
+      "kind": "double_top",
+      "outcome": "success",
+      "raw_label": "Double top, Wedge",
+      "start_bar_index_hint": 66
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Daily inset - Trading Ranges Stepping Up",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "6b8bc4e2c757",
+  "scope_note": "",
+  "scope_ok": true
+}

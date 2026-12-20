@@ -1,0 +1,147 @@
+{
+  "anchors": {
+    "day_close_vs_open": "below",
+    "high_of_day_bar_index_hint": 18,
+    "low_of_day_bar_index_hint": 31,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "up"
+  },
+  "axis": {
+    "first_label": "22:00",
+    "last_label": "04:00",
+    "style": "other"
+  },
+  "day_type": "trend_reversal_to_bear",
+  "day_type_conf": 0.6,
+  "events": [
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Friday's close",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 6,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Failed breakout below Friday's bear channel lower trendline",
+      "start_bar_index_hint": 4
+    },
+    {
+      "conf": 0.55,
+      "direction": "bear",
+      "end_bar_index_hint": 18,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 6
+    },
+    {
+      "conf": 0.55,
+      "direction": "bear",
+      "end_bar_index_hint": 21,
+      "kind": "major_trend_reversal",
+      "outcome": "success",
+      "raw_label": "Bear channel/trend reversal at Friday's upper trendline Selling pressure as trendline approached",
+      "start_bar_index_hint": 16
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 31,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "Opening range measured move",
+      "start_bar_index_hint": 10
+    },
+    {
+      "conf": 0.6,
+      "direction": "neutral",
+      "end_bar_index_hint": 30,
+      "kind": "tight_trading_range",
+      "outcome": "success",
+      "raw_label": "Tight trading range Limit order trading Wait for breakout",
+      "start_bar_index_hint": 23
+    },
+    {
+      "conf": 0.55,
+      "direction": "bear",
+      "end_bar_index_hint": 32,
+      "kind": "climax",
+      "outcome": "success",
+      "raw_label": "Sell climax 3 legs down (Wedge)",
+      "start_bar_index_hint": 29
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": 41,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge pullback",
+      "start_bar_index_hint": 35
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": 49,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Tight bull channel Do not sell",
+      "start_bar_index_hint": 41
+    },
+    {
+      "conf": 0.6,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_begin",
+      "outcome": "success",
+      "raw_label": "Trading range into close Limit order trading mainly with some swing setups",
+      "start_bar_index_hint": 43
+    },
+    {
+      "conf": 0.6,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_end",
+      "outcome": "success",
+      "raw_label": "Trading range into close Limit order trading mainly with some swing setups",
+      "start_bar_index_hint": 77
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 64,
+      "kind": "failed_signal",
+      "outcome": "success",
+      "raw_label": "Reasonable 2nd leg down sell with bear channel and bearish sentiment but did not work",
+      "start_bar_index_hint": 59
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Overnight low",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Daily inset - Bear Channel Down from All-time High",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "f7b35d220c1d",
+  "scope_note": "",
+  "scope_ok": true
+}

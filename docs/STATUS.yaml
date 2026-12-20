@@ -2,7 +2,7 @@
 # Rendered into README.md, ROADMAP.md and HANDOFF.md by scripts/sync_status.py;
 # a test (tests/test_status_sync.py) fails if the rendered blocks drift.
 schema_version: 1
-updated_at: "2026-12-19"
+updated_at: "2026-12-20"
 plan:
   file: docs/PLAN_V2.md
   sha256: fd3cd030dd717d4c36cad41dd54181c1ed4de0092fa57ca89f61546eceebee74
@@ -33,16 +33,16 @@ legacy_phases:
   phase5a: {status: superseded_by_S2_S5, commit: 2300fe7}
 last_gate:
   result: green
-  when: "2026-11-10"
-  details: "ruff ok / format ok / mypy --strict ok / pytest green (date-align integration counts updated 244->250 after +6 gold labels) / coverage 87.56% / plan-compliance ok"
+  when: "2026-12-20"
+  details: "ruff ok / format ok / mypy --strict ok / pytest green / coverage 87.66% / plan-compliance ok / public-safety ok"
 counts:
   batch1_received: 2044
   batch1_usable: 2042
   batch1_unique_ok: 1678
   batch1_hash_duplicates: 364
-  extraction_queue_pairs: 263
-  extraction_queue_request_only: 0  # bb12359b02fb fresh response re-authored and converted (2026-11-10); R-FINISH conversion complete (extract --fill-only scanned=274 labeled=254 skipped=20 quarantined=0)
-  labels_active: 263
+  extraction_queue_pairs: 298
+  extraction_queue_request_only: 0  # bb12359b02fb fresh response re-authored and converted (2026-11-10); R-FINISH conversion complete; 298 pairs after gold-test blocks 1-3
+  labels_active: 298
   labels_quarantined: 0
   gold_set: 33
   gold_open_items: 0  # 10401c705b30 marked gold on 2026-12-15 (user decision, review-apply rev7)
@@ -76,9 +76,10 @@ s5_progress:
   gold_sample: "frozen 95 charts (newest block 2026-03-05..2026-07-22), SHA-256 0dd7b2d4...; artifacts/sample_gold_test.json + gold_test_manifest.json, frozen=true (decision: docs/DECISIONS.md, S5 2026-11-05)"
   gold_labeled: "25/25 of block 1 (first 25 sample charts, 2026-06-16..2026-07-22) labeled: 21 fresh vision labels (this + previous session) + 4 pre-existing R-FINISH labels (46a4b17701fd, 024bb28c12d8, a88d9bebe37c, fa898e2e9764). 46/95 sample charts labeled overall. All responses via brooks write-response (263/263 queue pairs, 0 quarantines). Labels pending 100% user review (CHECKPOINT E #1, docs/CHECKPOINT_E1.md)"
   block2_status: "25/25 of block 2 (sample charts 26-50) approved at CHECKPOINT E #2 (2026-12-19, docs/CHECKPOINT_E2.md §8): 18 fresh vision labels + 7 pre-existing (61527045af90, 7b897fb9eae8, dc392f6aaeb1, e85595c17242, f7e64373be98, 6fdc669c3c58, cfadf38b6cae). The 4 low-confidence day types were approved as written. 64/95 sample charts labeled overall"
-  date_decision: "CHECKPOINT E #2 §4.1 option (a) user-approved 2026-12-19: non-trading manifest date candidates dropped by trading calendar (resolve_manifest_dates, bug fix, no ADR). Option (b) anchor matching / ADR-018 NOT adopted. Remaining two-valid-day ties stay open. Effect on existing labels: none rewritten"
-  open_issue: "date duplication remainder: two-valid-day ties across the frozen sample (two candidates both trading days) still unresolved; and the two CHECKPOINT D ambiguous labels (74b07ffbe6c9, eb744a59b92e) are the same weekend-filename defect - the manifest has a trading-day candidate for both but they stay untouched pending an explicit CHECKPOINT D revision"
-  silver_dev_sample: "pending (older covered blocks, newest-first)"
+  block3_status: "25/25 of block 3 (sample charts 51-75) approved at CHECKPOINT E #3 (2026-12-20, docs/CHECKPOINT_E3.md §8): 17 fresh v3 labels + 8 pre-existing v2 labels. The 7 low-confidence day types were approved as written; the 8 two-valid-day date ties accepted as-extracted. 81/95 sample charts labeled overall (all 3 blocks approved)"
+  date_decision: "CHECKPOINT E #2 §4.1 option (a) user-approved 2026-12-19: non-trading manifest date candidates dropped by trading calendar (resolve_manifest_dates, bug fix, no ADR). Option (b) anchor matching / ADR-018 NOT adopted. CHECKPOINT E #3 (2026-12-20): 8 block-3 two-valid-day ties accepted as-extracted (ok-record date kept, no override). Effect on existing labels: none rewritten"
+  open_issue: "date duplication remainder outside block 3: two-valid-day ties across the frozen sample and other labels stay as-extracted/reported; the two CHECKPOINT D ambiguous labels (74b07ffbe6c9, eb744a59b92e) are the same weekend-filename defect - the manifest has a trading-day candidate for both but they stay untouched pending an explicit CHECKPOINT D revision"
+  silver_dev_sample: "next: build artifacts/sample_silver_dev.json (older covered blocks, newest-first) after block-3 commit"
   notes:
     - "extract --fill-only requires --data-dir data/raw_batch1 (batch-1 images moved there; default data/ quarantines 'unreadable image file')"
     - "run extract with --prompt-file config/prompts/extract_v3.md so request rewrites keep the v3 prompt (2026-11-10 incident: 199 v3 requests rewritten to v2 by a prompt-less convert run; reverted via git checkout, no responses harmed)"
@@ -90,4 +91,5 @@ s5_progress:
     - "2026-11-11 reviewer decisions (ADR-015/ADR-016): the exported CSV is a different instrument (Dow Jones CFD) than the charted ES futures -> every chart<->CSV comparison is not_comparable, chart-derived labels are authoritative, the CSV is contextual evidence only; the earlier 15:55-bar removal suggestion is WITHDRAWN (MT timestamps are candle OPEN times, the 15:55 bar is a valid RTH bar) and the outlier prints stay an unresolved data-quality finding"
     - "2026-11-11 date decisions: 181fcdcbaae8 filename date 2026-07-06 confirmed correct (no change); 07c8c16ebfa4 recorded as a human-confirmed date-override candidate (chart shows 2026-06-26, filename says 2026-06-29) in artifacts/date_decisions.json - NOT applied, procedure in docs/CHECKPOINT_E1.md 8.5"
     - "2026-11-11 open defect (reported, not fixed): LabelAttacher._bars_for_et_date returns the whole ET day (276 bars) instead of the 78-bar RTH window, so every BarRef in artifacts/label_attachment.json carries a constant +114-bar offset (probe 2026-07-16) and the bar_index_hint range check is too permissive; counts unaffected, referenced OHLC/timestamps wrong - needs ADR + approval"
+    - "2026-12-20 CHECKPOINT E #3 closed: block-3 labels approved as written; 8 two-valid-day ties accepted as-extracted (ok-record date kept, no override); 7 low-confidence day types approved. Block-3 grid note: responses 52/55/56 drafted on old +1 grid overlay kept as written (within +/-2 tolerance); other 14 new labels on true 0-based grid"
     - "2026-12-15 RTH-window fix + Option A date-override input implemented in the tree, regression-tested, artifacts regenerated (date_inventory 263/245; label_attachment 245 eligible / 105 attached / 109 candidate / 31 unresolved; probe 2026-07-16 bar_count=78, indices 0..77). ADR-017 ACCEPTED (user-approved 2026-12-15); 07c8c16ebfa4 override stays a candidate (not applied); 10401c705b30 marked gold (user decision 2026-12-15)"

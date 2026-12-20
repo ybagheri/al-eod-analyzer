@@ -1,0 +1,174 @@
+{
+  "anchors": {
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 74,
+    "low_of_day_bar_index_hint": 3,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "up"
+  },
+  "axis": {
+    "first_label": "22:00",
+    "last_label": "04:00",
+    "style": "other"
+  },
+  "day_type": "bull_trend_from_open",
+  "day_type_conf": 0.7,
+  "events": [
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 75,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Market continuing push up to all-time highs at 7,080.75 (RTH) and 7,092.75 (ETH)",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.45,
+      "direction": "bear",
+      "end_bar_index_hint": 3,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Weak bulls trap",
+      "start_bar_index_hint": 1
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 26,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Tight bull channel so wait to sell",
+      "start_bar_index_hint": 4
+    },
+    {
+      "conf": 0.45,
+      "direction": "bear",
+      "end_bar_index_hint": 22,
+      "kind": "wedge",
+      "outcome": "partial",
+      "raw_label": "Concurrent & nested wedges",
+      "start_bar_index_hint": 10
+    },
+    {
+      "conf": 0.55,
+      "direction": "bear",
+      "end_bar_index_hint": 31,
+      "kind": "double_top",
+      "outcome": "success",
+      "raw_label": "Double top then trendline break",
+      "start_bar_index_hint": 26
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 35,
+      "kind": "trend_line_break",
+      "outcome": "success",
+      "raw_label": "Double top then trendline break",
+      "start_bar_index_hint": 31
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 46,
+      "kind": "major_trend_reversal",
+      "outcome": "fail",
+      "raw_label": "Major trend reversal failed",
+      "start_bar_index_hint": 30
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": 46,
+      "kind": "pullback_50pct",
+      "outcome": "success",
+      "raw_label": "Near 50% pullback, Bull trend resumes",
+      "start_bar_index_hint": 30
+    },
+    {
+      "conf": 0.45,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_begin",
+      "outcome": "success",
+      "raw_label": "Opening range",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.45,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_end",
+      "outcome": "success",
+      "raw_label": "Opening range",
+      "start_bar_index_hint": 11
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 74,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "Opening range breakout measured move",
+      "start_bar_index_hint": 26
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Support at yesterday's high",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Yesterday's close",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": 74,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Small pullback bull trend",
+      "start_bar_index_hint": 46
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 74,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Weak selling pressure All-time high magnet above",
+      "start_bar_index_hint": 46
+    },
+    {
+      "conf": 0.55,
+      "direction": "neutral",
+      "end_bar_index_hint": 77,
+      "kind": "tight_trading_range",
+      "outcome": "success",
+      "raw_label": "Sideways into close",
+      "start_bar_index_hint": 64
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Daily inset - Strong Bull Trend",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "53dd08148ef8",
+  "scope_note": "",
+  "scope_ok": true
+}

@@ -1,0 +1,111 @@
+{
+  "anchors": {
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 74,
+    "low_of_day_bar_index_hint": 24,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "down"
+  },
+  "axis": {
+    "first_label": "22:00",
+    "last_label": "04:00",
+    "style": "other"
+  },
+  "day_type": "trading_range",
+  "day_type_conf": 0.55,
+  "events": [
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Friday's RTH all-time high (7,200.50)",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.45,
+      "direction": "bear",
+      "end_bar_index_hint": 41,
+      "kind": "double_top",
+      "outcome": "partial",
+      "raw_label": "Double top, Minor reversal Then breakout",
+      "start_bar_index_hint": 35
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": 48,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Then breakout",
+      "start_bar_index_hint": 45
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 35,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Small pullback bull trend leg",
+      "start_bar_index_hint": 24
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": 46,
+      "kind": "tight_trading_range",
+      "outcome": "success",
+      "raw_label": "Tight trading range",
+      "start_bar_index_hint": 34
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 49,
+      "kind": "climax",
+      "outcome": "success",
+      "raw_label": "Buy climax, wait to buy",
+      "start_bar_index_hint": 46
+    },
+    {
+      "conf": 0.55,
+      "direction": "neutral",
+      "end_bar_index_hint": 74,
+      "kind": "tight_trading_range",
+      "outcome": "success",
+      "raw_label": "Tight trading range Limit order trading",
+      "start_bar_index_hint": 48
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": 74,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Overnight all-time high",
+      "start_bar_index_hint": 46
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 75,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "New RTH all-time high (7,211.25)",
+      "start_bar_index_hint": 73
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Daily inset - Breakout to New All-time High",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "429c4b00f762",
+  "scope_note": "",
+  "scope_ok": true
+}

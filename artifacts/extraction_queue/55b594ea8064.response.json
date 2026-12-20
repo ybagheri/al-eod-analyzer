@@ -1,0 +1,111 @@
+{
+  "anchors": {
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 74,
+    "low_of_day_bar_index_hint": 6,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "down"
+  },
+  "axis": {
+    "first_label": "22:00",
+    "last_label": "04:00",
+    "style": "other"
+  },
+  "day_type": "small_pullback_bull_trend",
+  "day_type_conf": 0.6,
+  "events": [
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "All-time high (Globex) / Overnight high (tested RTH all-time high) / All-time high (RTH) / Yesterday's high",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": 60,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "Opening range measured move - Potential buy climax",
+      "start_bar_index_hint": 29
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 37,
+      "kind": "double_top",
+      "outcome": "partial",
+      "raw_label": "Double tops",
+      "start_bar_index_hint": 24
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 40,
+      "kind": "failed_signal",
+      "outcome": "partial",
+      "raw_label": "Several reasonable sells but against persistent buying pressure and support Low probability but also low risk swing setups",
+      "start_bar_index_hint": 25
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 74,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Small pullback bull trend",
+      "start_bar_index_hint": 17
+    },
+    {
+      "conf": 0.45,
+      "direction": "bear",
+      "end_bar_index_hint": 73,
+      "kind": "wedge",
+      "outcome": "partial",
+      "raw_label": "Small pullback bull trend with consecutive wedges Do not sell",
+      "start_bar_index_hint": 40
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 74,
+      "kind": "buy_the_close",
+      "outcome": "success",
+      "raw_label": "Setups 1 tick above signal bars but Buy the Close also good in strong trend",
+      "start_bar_index_hint": 54
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 75,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "New all-time high (7,251.75)",
+      "start_bar_index_hint": 72
+    },
+    {
+      "conf": 0.45,
+      "direction": "neutral",
+      "end_bar_index_hint": 77,
+      "kind": "triangle",
+      "outcome": "success",
+      "raw_label": "Expanding triangle",
+      "start_bar_index_hint": 68
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Daily inset - Trading Range Breakout to New All-time High",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "55b594ea8064",
+  "scope_note": "",
+  "scope_ok": true
+}

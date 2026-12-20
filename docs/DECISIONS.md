@@ -333,3 +333,19 @@
 - Still open (unchanged): the remaining ties (two valid trading days) need
   ADR-018 anchor matching or a manual list before gold dates can be trusted for
   the 16 mismatching charts.
+
+## Decision 2026-12-20 - CHECKPOINT E #3 reviewer decisions (S5, user-approved)
+
+- Context: CHECKPOINT E #3 (`docs/CHECKPOINT_E3.md`) covered the third 25
+  Gold-Test charts (sample indices 51-75): 17 new v3 labels + 8 pre-existing v2
+  labels, 25/25 covered, frozen sample 81/95 labeled.
+- Decision 1: block-3 labels approved as written; the 7 low-confidence day types
+  (charts 61, 62, 63, 66, 70, 71, 74) approved.
+- Decision 2: the 8 two-valid-day date ties in block 3 (charts 51, 54, 55, 60,
+  63, 65, 70, 75) are handled **like CHECKPOINT E #2 (option a)**: the manifest
+  `ok`-record date stays as extracted, no override is applied, no new date rule
+  or ADR is introduced. The ties stay recorded in `docs/CHECKPOINT_E3.md` §4.1
+  and are not reopened.
+- Decision 3: after commit + push, stop iterating on the Gold-Test `image_id`
+  list; the next step is `artifacts/sample_silver_dev.json` (older covered
+  blocks, newest-first).

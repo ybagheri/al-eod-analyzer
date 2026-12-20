@@ -1,0 +1,138 @@
+{
+  "anchors": {
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 51,
+    "low_of_day_bar_index_hint": 12,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "down"
+  },
+  "axis": {
+    "first_label": "22:00",
+    "last_label": "04:00",
+    "style": "other"
+  },
+  "day_type": "bull_trending_trading_range",
+  "day_type_conf": 0.65,
+  "events": [
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 77,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Market working higher in steps towards all-time high despite US-Iran war uncertainties",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Yesterday's high",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 31,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Yesterday's high became support",
+      "start_bar_index_hint": 28
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Yesterday's close",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_begin",
+      "outcome": "success",
+      "raw_label": "Tight trading range open Limit order market",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_end",
+      "outcome": "success",
+      "raw_label": "Tight trading range open Limit order market",
+      "start_bar_index_hint": 27
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": 31,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Strong bull breakout after opening range breakout pullback (minor reversal)",
+      "start_bar_index_hint": 28
+    },
+    {
+      "conf": 0.45,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_begin",
+      "outcome": "success",
+      "raw_label": "Upper range",
+      "start_bar_index_hint": 28
+    },
+    {
+      "conf": 0.45,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_end",
+      "outcome": "success",
+      "raw_label": "Upper range",
+      "start_bar_index_hint": 77
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 52,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 37
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 60,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 52
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 62,
+      "kind": "signal_bar",
+      "outcome": "unclear",
+      "raw_label": "Reasonable buy but did not trigger",
+      "start_bar_index_hint": 60
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Daily inset - Overnight Gap Up / Trending Trading Ranges",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "a1665785d3aa",
+  "scope_note": "",
+  "scope_ok": true
+}

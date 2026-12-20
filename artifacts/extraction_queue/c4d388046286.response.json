@@ -1,0 +1,147 @@
+{
+  "anchors": {
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 76,
+    "low_of_day_bar_index_hint": 18,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "down"
+  },
+  "axis": {
+    "first_label": "22:00",
+    "last_label": "04:00",
+    "style": "other"
+  },
+  "day_type": "trading_range_bull_breakout",
+  "day_type_conf": 0.55,
+  "events": [
+    {
+      "conf": 0.45,
+      "direction": "neutral",
+      "end_bar_index_hint": 77,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Volatile trading due to US-Iran war Cease fire after close led to strong rally",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.4,
+      "direction": "bear",
+      "end_bar_index_hint": 8,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "2nd leg down",
+      "start_bar_index_hint": 1
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 10,
+      "kind": "climax",
+      "outcome": "success",
+      "raw_label": "Sell climax",
+      "start_bar_index_hint": 7
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 19,
+      "kind": "truncated_wedge",
+      "outcome": "success",
+      "raw_label": "Truncated wedge",
+      "start_bar_index_hint": 3
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 19,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double bottom",
+      "start_bar_index_hint": 8
+    },
+    {
+      "conf": 0.45,
+      "direction": "bear",
+      "end_bar_index_hint": 38,
+      "kind": "double_top",
+      "outcome": "partial",
+      "raw_label": "Double tops",
+      "start_bar_index_hint": 29
+    },
+    {
+      "conf": 0.45,
+      "direction": "bear",
+      "end_bar_index_hint": 46,
+      "kind": "wedge",
+      "outcome": "partial",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 33
+    },
+    {
+      "conf": 0.4,
+      "direction": "bear",
+      "end_bar_index_hint": 70,
+      "kind": "double_top",
+      "outcome": "fail",
+      "raw_label": "Double top",
+      "start_bar_index_hint": 49
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 58,
+      "kind": "h2",
+      "outcome": "fail",
+      "raw_label": "High 2 but in trading range Bull trap",
+      "start_bar_index_hint": 56
+    },
+    {
+      "conf": 0.45,
+      "direction": "bear",
+      "end_bar_index_hint": 68,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "2nd leg down",
+      "start_bar_index_hint": 62
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 68,
+      "kind": "climax",
+      "outcome": "success",
+      "raw_label": "Sell climax",
+      "start_bar_index_hint": 62
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": 73,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Trading range breakout pullback then end of day rally",
+      "start_bar_index_hint": 69
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 73,
+      "kind": "signal_bar",
+      "outcome": "success",
+      "raw_label": "Breakout pullback buy",
+      "start_bar_index_hint": 71
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Daily inset - Trading Range Breakout Followed by Overnight Rally",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "c4d388046286",
+  "scope_note": "",
+  "scope_ok": true
+}

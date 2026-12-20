@@ -1,0 +1,147 @@
+{
+  "anchors": {
+    "day_close_vs_open": "near",
+    "high_of_day_bar_index_hint": 77,
+    "low_of_day_bar_index_hint": 18,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "down"
+  },
+  "axis": {
+    "first_label": "22:00",
+    "last_label": "04:00",
+    "style": "other"
+  },
+  "day_type": "trading_range",
+  "day_type_conf": 0.7,
+  "events": [
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Yesterday's low / Overnight low",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.55,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_begin",
+      "outcome": "success",
+      "raw_label": "Opening range",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.55,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_end",
+      "outcome": "success",
+      "raw_label": "Opening range",
+      "start_bar_index_hint": 13
+    },
+    {
+      "conf": 0.55,
+      "direction": "bear",
+      "end_bar_index_hint": 18,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Double bottom failed Bear breakout and 2nd leg down",
+      "start_bar_index_hint": 12
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 21,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double bottom",
+      "start_bar_index_hint": 18
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_begin",
+      "outcome": "success",
+      "raw_label": "Limit order market",
+      "start_bar_index_hint": 15
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_end",
+      "outcome": "success",
+      "raw_label": "Limit order market",
+      "start_bar_index_hint": 55
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": 77,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Many doji/trading range bars or large tails throughout day Several reasonable buy/sell setups but low probability trading",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": 47,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double bottoms then Major trend reversal (MTR)",
+      "start_bar_index_hint": 38
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": 50,
+      "kind": "major_trend_reversal",
+      "outcome": "success",
+      "raw_label": "Double bottoms then Major trend reversal (MTR)",
+      "start_bar_index_hint": 40
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": 65,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Small pullback bull trend after MTR and midday reversal",
+      "start_bar_index_hint": 48
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 57,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge Minor reversal",
+      "start_bar_index_hint": 48
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": 77,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Close near open Doji day",
+      "start_bar_index_hint": 70
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Daily inset - Market Going Sideways on Daily Chart",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "110e4e0eb532",
+  "scope_note": "",
+  "scope_ok": true
+}

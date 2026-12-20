@@ -1,0 +1,129 @@
+{
+  "anchors": {
+    "day_close_vs_open": "below",
+    "high_of_day_bar_index_hint": 11,
+    "low_of_day_bar_index_hint": 77,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "up"
+  },
+  "axis": {
+    "first_label": "22:00",
+    "last_label": "04:00",
+    "style": "other"
+  },
+  "day_type": "broad_bear_channel",
+  "day_type_conf": 0.65,
+  "events": [
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": 5,
+      "kind": "triangle",
+      "outcome": "success",
+      "raw_label": "Triangle Breakout mode",
+      "start_bar_index_hint": 1
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 7,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Triangle breakout",
+      "start_bar_index_hint": 5
+    },
+    {
+      "conf": 0.55,
+      "direction": "bear",
+      "end_bar_index_hint": 11,
+      "kind": "climax",
+      "outcome": "success",
+      "raw_label": "2nd leg up, potential buy climax, wait",
+      "start_bar_index_hint": 6
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 11,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "New all-time high (7,300.75 @ Big round number)",
+      "start_bar_index_hint": 11
+    },
+    {
+      "conf": 0.55,
+      "direction": "bear",
+      "end_bar_index_hint": 30,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "2nd leg up Bull trap?",
+      "start_bar_index_hint": 17
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 36,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge then",
+      "start_bar_index_hint": 30
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": 41,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double bottom at trendline",
+      "start_bar_index_hint": 36
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 77,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Broad bear channel and trending trading range to end of day",
+      "start_bar_index_hint": 11
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 62,
+      "kind": "failed_signal",
+      "outcome": "partial",
+      "raw_label": "Reasonable buy but minor reversal",
+      "start_bar_index_hint": 59
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 77,
+      "kind": "double_bottom",
+      "outcome": "unclear",
+      "raw_label": "2nd leg down to trendline Double bottom",
+      "start_bar_index_hint": 66
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": 77,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Yesterday's all-time high",
+      "start_bar_index_hint": 63
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Daily inset - Gap Up and Rally to Yet Another New All-time High",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "11b8d24f5481",
+  "scope_note": "",
+  "scope_ok": true
+}

@@ -1,0 +1,138 @@
+{
+  "anchors": {
+    "day_close_vs_open": "below",
+    "high_of_day_bar_index_hint": 26,
+    "low_of_day_bar_index_hint": 54,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "up"
+  },
+  "axis": {
+    "first_label": "22:00",
+    "last_label": "04:00",
+    "style": "other"
+  },
+  "day_type": "trading_range",
+  "day_type_conf": 0.5,
+  "events": [
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Yesterday's high",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Yesterday's low",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 17,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Tight bull channel",
+      "start_bar_index_hint": 8
+    },
+    {
+      "conf": 0.55,
+      "direction": "neutral",
+      "end_bar_index_hint": 42,
+      "kind": "tight_trading_range",
+      "outcome": "success",
+      "raw_label": "Tight trading range",
+      "start_bar_index_hint": 19
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 46,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Bear breakout from tight trading range",
+      "start_bar_index_hint": 43
+    },
+    {
+      "conf": 0.55,
+      "direction": "bear",
+      "end_bar_index_hint": 44,
+      "kind": "major_trend_reversal",
+      "outcome": "success",
+      "raw_label": "Major trend reversal",
+      "start_bar_index_hint": 25
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 51,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "Opening range measured move",
+      "start_bar_index_hint": 43
+    },
+    {
+      "conf": 0.55,
+      "direction": "bear",
+      "end_bar_index_hint": 56,
+      "kind": "climax",
+      "outcome": "success",
+      "raw_label": "Sell climax",
+      "start_bar_index_hint": 52
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 56,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Two legs down to support at Tuesday's low",
+      "start_bar_index_hint": 52
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": 65,
+      "kind": "pullback_50pct",
+      "outcome": "success",
+      "raw_label": "50% pullback",
+      "start_bar_index_hint": 55
+    },
+    {
+      "conf": 0.55,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_begin",
+      "outcome": "success",
+      "raw_label": "Trading range into close with close in mid range for day",
+      "start_bar_index_hint": 57
+    },
+    {
+      "conf": 0.55,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_end",
+      "outcome": "success",
+      "raw_label": "Trading range into close with close in mid range for day",
+      "start_bar_index_hint": 77
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Daily inset - Broad Trading Range Below All-time High Continues",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "68ca18b4045b",
+  "scope_note": "",
+  "scope_ok": true
+}

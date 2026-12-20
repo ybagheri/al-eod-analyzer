@@ -1,0 +1,129 @@
+{
+  "anchors": {
+    "day_close_vs_open": "below",
+    "high_of_day_bar_index_hint": 19,
+    "low_of_day_bar_index_hint": 72,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "down"
+  },
+  "axis": {
+    "first_label": "22:00",
+    "last_label": "04:00",
+    "style": "other"
+  },
+  "day_type": "trading_range",
+  "day_type_conf": 0.6,
+  "events": [
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Yesterday's all-time high (RTH)",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 19,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Parabolic wedge 2nd leg up",
+      "start_bar_index_hint": 14
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 19,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "New all-time high (RTH)",
+      "start_bar_index_hint": 18
+    },
+    {
+      "conf": 0.55,
+      "direction": "bear",
+      "end_bar_index_hint": 36,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Testing support, wait to sell more Wait for opening range breakout",
+      "start_bar_index_hint": 31
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 47,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Tight bear channel Wait for breakout to buy",
+      "start_bar_index_hint": 24
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 35,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge but tight bear channel",
+      "start_bar_index_hint": 25
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 47,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "Opening range measured move",
+      "start_bar_index_hint": 35
+    },
+    {
+      "conf": 0.55,
+      "direction": "bear",
+      "end_bar_index_hint": 48,
+      "kind": "climax",
+      "outcome": "success",
+      "raw_label": "Sell climax",
+      "start_bar_index_hint": 46
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 54,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Buying pressure (buying back shorts)",
+      "start_bar_index_hint": 48
+    },
+    {
+      "conf": 0.65,
+      "direction": "neutral",
+      "end_bar_index_hint": 77,
+      "kind": "tight_trading_range",
+      "outcome": "success",
+      "raw_label": "Trading range into close",
+      "start_bar_index_hint": 47
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 72,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double bottoms",
+      "start_bar_index_hint": 63
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Daily inset - New all-time high / Continued Rally to New All-time High",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "2a6116048c82",
+  "scope_note": "",
+  "scope_ok": true
+}

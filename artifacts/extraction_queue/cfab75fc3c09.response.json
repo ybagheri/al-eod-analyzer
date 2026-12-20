@@ -1,0 +1,138 @@
+{
+  "anchors": {
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 76,
+    "low_of_day_bar_index_hint": 4,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "up"
+  },
+  "axis": {
+    "first_label": "22:00",
+    "last_label": "04:00",
+    "style": "other"
+  },
+  "day_type": "bull_trend_resumption",
+  "day_type_conf": 0.55,
+  "events": [
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 77,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "Big outside up day with strong bull trend into close All potential swing trade sell setups failed",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Friday's close",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": 5,
+      "kind": "micro_double_bottom",
+      "outcome": "success",
+      "raw_label": "Micro double bottom",
+      "start_bar_index_hint": 2
+    },
+    {
+      "conf": 0.45,
+      "direction": "bear",
+      "end_bar_index_hint": 25,
+      "kind": "double_top",
+      "outcome": "fail",
+      "raw_label": "Friday's high double top failed",
+      "start_bar_index_hint": 19
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 18,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Friday's low resistance then support",
+      "start_bar_index_hint": 9
+    },
+    {
+      "conf": 0.45,
+      "direction": "bear",
+      "end_bar_index_hint": 21,
+      "kind": "failed_signal",
+      "outcome": "fail",
+      "raw_label": "Reasonable sell but major trend reversal failed",
+      "start_bar_index_hint": 19
+    },
+    {
+      "conf": 0.45,
+      "direction": "bear",
+      "end_bar_index_hint": 24,
+      "kind": "major_trend_reversal",
+      "outcome": "fail",
+      "raw_label": "Reasonable sell but major trend reversal failed",
+      "start_bar_index_hint": 19
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": 52,
+      "kind": "tight_trading_range",
+      "outcome": "success",
+      "raw_label": "Tight trading ranges market consolidation",
+      "start_bar_index_hint": 41
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": 71,
+      "kind": "tight_trading_range",
+      "outcome": "success",
+      "raw_label": "Tight trading ranges market consolidation",
+      "start_bar_index_hint": 63
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": 75,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Bull micro/tight channels",
+      "start_bar_index_hint": 36
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 74,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Minor reversals led to trend resumption",
+      "start_bar_index_hint": 40
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 77,
+      "kind": "climax",
+      "outcome": "success",
+      "raw_label": "Buy climax at end of day",
+      "start_bar_index_hint": 72
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Daily inset - Bull Trend after Earlier Breakout Continuing",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "cfab75fc3c09",
+  "scope_note": "",
+  "scope_ok": true
+}

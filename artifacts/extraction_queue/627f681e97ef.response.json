@@ -1,0 +1,111 @@
+{
+  "anchors": {
+    "day_close_vs_open": "near",
+    "high_of_day_bar_index_hint": 6,
+    "low_of_day_bar_index_hint": 20,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "down"
+  },
+  "axis": {
+    "first_label": "22:00",
+    "last_label": "04:00",
+    "style": "other"
+  },
+  "day_type": "trend_reversal_to_bull",
+  "day_type_conf": 0.5,
+  "events": [
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 12,
+      "kind": "double_bottom",
+      "outcome": "partial",
+      "raw_label": "Double bottom but weak buy in opening trading range",
+      "start_bar_index_hint": 3
+    },
+    {
+      "conf": 0.55,
+      "direction": "bear",
+      "end_bar_index_hint": 20,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "Opening range measured move",
+      "start_bar_index_hint": 16
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 30,
+      "kind": "h2",
+      "outcome": "partial",
+      "raw_label": "High 2 buy but in bear channel pullback",
+      "start_bar_index_hint": 28
+    },
+    {
+      "conf": 0.55,
+      "direction": "neutral",
+      "end_bar_index_hint": 43,
+      "kind": "tight_trading_range",
+      "outcome": "success",
+      "raw_label": "Tight trading range breakout mode",
+      "start_bar_index_hint": 24
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": 77,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Many potential swing setups failed Difficult limit order trading throughout day",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.55,
+      "direction": "bear",
+      "end_bar_index_hint": 47,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Bull breakout failed",
+      "start_bar_index_hint": 43
+    },
+    {
+      "conf": 0.45,
+      "direction": "bear",
+      "end_bar_index_hint": 48,
+      "kind": "double_top",
+      "outcome": "fail",
+      "raw_label": "Double top also failed",
+      "start_bar_index_hint": 44
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": 73,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Tight bull channel",
+      "start_bar_index_hint": 26
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 77,
+      "kind": "unmapped",
+      "outcome": "success",
+      "raw_label": "End of day rally to open",
+      "start_bar_index_hint": 73
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Daily inset - Trading Range Price Action Below All-time High",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "627f681e97ef",
+  "scope_note": "",
+  "scope_ok": true
+}
