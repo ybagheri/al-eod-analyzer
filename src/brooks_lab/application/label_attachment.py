@@ -298,6 +298,33 @@ class LabelAttacher:
 
     # -- helpers ------------------------------------------------------------
 
+    def rth_bars_by_et_date(self) -> dict[date, list[Bar]]:
+        """Return every US500 RTH session as ``ET date -> sorted bars``.
+
+        Bulk equivalent of :meth:`_bars_for_et_date` (same broker-time rule
+        ``ET = server - 7 h`` and same ``SessionCalendar`` RTH window).  Used
+        by the S4.3/S5 bronze sanity report to avoid re-scanning the CSV per
+        session date.
+        """
+        self.repository._load()
+        all_bars = self.repository._by_symbol.get("US500", [])
+        offset = timedelta(hours=7)  # server = ET + 7 h
+        by_date: dict[date, list[Bar]] = {}
+        for bar in all_bars:
+            et_dt = bar.timestamp_server - offset
+            day = et_dt.date()
+            if self.calendar.session_kind(day) == "closed":
+                continue
+            open_time = self.calendar.session_open_et(day).time()
+            close_time = self.calendar.session_close_et(day).time()
+            et_time = et_dt.time()
+            if et_time < open_time or et_time >= close_time:
+                continue
+            by_date.setdefault(day, []).append(bar)
+        for bars in by_date.values():
+            bars.sort(key=lambda b: b.timestamp_server)
+        return by_date
+
     def _bars_for_et_date(self, session_date: date) -> list[Bar]:
         """Return real M5 bars whose ET timestamp falls on ``session_date``.
 

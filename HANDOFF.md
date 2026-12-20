@@ -1,5 +1,5 @@
 # HANDOFF
-_Last updated: 2026-12-20 by DeepSeek V4.1 Flash (opencode) - CHECKPOINT E #3 closed (user review 2026-12-20): block 3 (charts 51-75, 17 new labels) APPROVED and committed; 7 low-confidence day types approved as written; 8 two-valid-day date ties accepted as-extracted (ok-record date kept, no override, same as block 2 option a). Gold-Test labeling complete: 3/3 blocks approved, 81/95 frozen sample charts labeled (25/25 each block), 298 queue pairs / 298 labels, 0 quarantined. HANDOFF/README/AGENTS/STATUS/DECISIONS synced; gate green (coverage 87.66%). Commits: block 3 `308c413`. Next: build `artifacts/sample_silver_dev.json` (older covered blocks, newest-first) and continue Silver-Dev.
+_Last updated: 2026-12-20 by DeepSeek V4.1 Flash (opencode) - S4.3 bronze sanity + S5.1 Silver-Dev sample built: `artifacts/bronze_sanity.json` (1370 covered charts, 611 unresolved `not_comparable` flags per ADR-015, clean stats exclude flags) and `artifacts/sample_silver_dev.json` (300 charts = 106 existing + 194 new, 21 three-month blocks newest-first, SHA-256 677fb840...; index `artifacts/samples/silver-dev.json`). `splits.test_start_date=2026-03-05` recorded; sample excludes 582 unresolved bronze flags, 3 date-conflict labels, 2 needs_review labels, 1 gold-date alias. Gold-Test unchanged (81/95 labeled, 3/3 blocks approved). No labels added this session (298 queue pairs / 298 labels, 0 quarantined). Gate green. Next: Silver-Dev labeling block B01 first, 4-6 charts per turn via `brooks extract-batch silver-dev --manifest artifacts/manifest_batch1.json` -> `brooks write-response` -> `brooks extract --fill-only`.
 <!-- previous: 2026-12-19 CHECKPOINT E #2 closed: block 2 approved; option (a) date fix (resolve_manifest_dates)/-->
 <!-- previous: 2026-12-15 S4 RTH-window fix (ADR-017 accepted) + block 1 committed + gold set 33/0 open -->
 <!-- previous: 2026-10-19 wave-2 fill-out complete (extraction_queue 244/244, 162 labels) -->
@@ -8,7 +8,7 @@ _Last updated: 2026-12-20 by DeepSeek V4.1 Flash (opencode) - CHECKPOINT E #3 cl
 
 Plan of record: docs/PLAN_V2.md (sha256 fd3cd030dd71…, method vv2.6)
 Current step: S5; STATUS.yaml updated: 2026-12-20
-Last gate: green - ruff ok / format ok / mypy --strict ok / pytest green / coverage 87.66% / plan-compliance ok / public-safety ok
+Last gate: green - ruff ok / format ok / mypy --strict ok / pytest green / coverage 87.83% / plan-compliance ok / public-safety ok
 Counts: queue pairs 298/298, labels 298, quarantined 0, gold 33, gold open items 0, calibration sample 38
 
 <!-- STATUS:END -->

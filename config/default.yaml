@@ -14,6 +14,24 @@ eval:
   # events with tolerance ±5 bars and "present within window" logic only.
   tolerance_bars: 5
 
+splits:
+  # Chronological split boundary frozen with the Gold-Test sample (plan v2.6 §3):
+  # test = covered charts dated on/after this date, dev/silver = everything older.
+  # The boundary never moves even if older data is added later.
+  test_start_date: "2026-03-05"
+
+bronze:
+  # S4.3 bronze sanity thresholds, evaluated on real US500 M5 bars.
+  # ADR-015: the CSV is the US500 CFD, not the charted ES futures contract, so
+  # every comparison is `not_comparable` / contextual only (never rejects or
+  # corrects a chart-derived label).
+  atr_period: 14
+  first_hour_bars: 12
+  range_to_atr_high: 2.0
+  range_to_atr_low: 0.5
+  min_trend_fraction: 0.45
+  max_pullback_depth: 0.75
+
 engine:
   ema_period: 20
   swing_confirm_bars: 2

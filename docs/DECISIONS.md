@@ -349,3 +349,66 @@
 - Decision 3: after commit + push, stop iterating on the Gold-Test `image_id`
   list; the next step is `artifacts/sample_silver_dev.json` (older covered
   blocks, newest-first).
+
+## Decision 2026-12-20 - S4.3 bronze sanity + S5.1 Silver-Dev sample (S5)
+
+- Context: S4.3 bronze sanity report was deferred to S5 (open risk in
+  `docs/evidence/S4.md`); S5.1 requires deterministic seeded sample files from
+  covered charts only, excluding `scope_ok=false` and unresolved
+  bronze-flagged charts. `splits.test_start_date` was still missing from
+  `config/default.yaml` (plan §3 requires it once the test block is frozen).
+- `splits.test_start_date: "2026-03-05"` recorded in `config/default.yaml`.
+  It equals the frozen Gold-Test sample `date_range.start`; the boundary never
+  moves (older data joins dev only).
+- S4.3 bronze sanity implemented in
+  `src/brooks_lab/application/bronze_sanity.py` + `scripts/bronze_sanity.py`;
+  thresholds in `config/default.yaml` under `bronze.*`:
+  `atr_period=14`, `first_hour_bars=12`, `range_to_atr_high=2.0`,
+  `range_to_atr_low=0.5`, `min_trend_fraction=0.45`,
+  `max_pullback_depth=0.75`. Metrics per RTH session from real US500 CFD M5
+  bars: open-to-close direction, first-hour direction, session range vs prior
+  14-complete-session ATR, bull/bear bar fraction (trend-ness), and
+  adverse running-extreme pullback depth / session range.
+- Bronze flags (all `review_status: "unresolved"`, `comparison_status:
+  "not_comparable"` per ADR-015 - contextual sanity notes only, never label
+  corrections): `session_incomplete`, `close_direction_mismatch`,
+  `first_hour_direction_mismatch`, `range_too_large_vs_atr`,
+  `range_too_small_vs_atr`, `low_trend_fraction`, `deep_pullback`.
+  Report `artifacts/bronze_sanity.json`: 1370 covered dated charts, 1054
+  complete / 316 incomplete sessions, 611 flagged (316 data quality, 295
+  contradictions), 759 unflagged. `mismatch_rates_by_day_type` carries the
+  detection pass plus `clean_statistics_excluding_unresolved_flags` (only
+  unflagged complete sessions enter bronze statistics until reviewed, plan
+  S4.3).
+- S5.1 sample implemented in `src/brooks_lab/application/silver_sample.py` +
+  `scripts/build_silver_sample.py`. Scope: covered canonical dates in
+  `[2020-07-22, 2026-10-23]` strictly before `splits.test_start_date`
+  (1275 older charts after excluding the 95 frozen Gold-Test ids). Exclusions:
+  582 unresolved bronze flags, 3 existing-label date conflicts
+  (`06908b946c78`, `1f04748b215d`, `eb744a59b92e`), 2 existing-label
+  `needs_review=true` (`c56472557dcd`, `ebd6728cac60`), 1 gold-date-group
+  alias (`2c2f1bbb00b8`: its canonical date 2026-03-04 is also the canonical
+  date of Gold-Test chart `c687a6d8722f`, whose sample item date is
+  2026-03-05 - date groups never cross the split). Eligible pool: 687.
+- Selection (seed `20261220`, target 300): day-type family from title-map
+  `day_type` mapped to the same 10 families as Gold-Test; quotas proportional
+  to eligible older covered population with existing valid labels locked as a
+  floor (Hamilton largest remainder, family-name tie-break); remaining slots
+  filled by ascending `SHA-256(f"{seed}|{image_id}")`; items ordered
+  newest-first and grouped in 21 three-calendar-month blocks B01..B21
+  anchored at the test boundary. Result: 300 charts = 106 existing labels +
+  194 new, dates 2026-03-03 .. 2021-02-01. Artifacts
+  `artifacts/sample_silver_dev.json` and CLI index
+  `artifacts/samples/silver-dev.json` (BatchService reports 194 pending new
+  charts in block order).
+- SHA-256 method (same canonical method as Gold-Test): SHA-256 of UTF-8 bytes
+  of `json.dumps(payload_without_sha256, indent=2, sort_keys=True,
+  ensure_ascii=False) + "\n"`. Silver-Dev sample SHA-256:
+  `677fb840ce2a1a0f29510ff8c2e30fac997d0bc22f6b99ee6288eaf2570e5573`.
+- Sample membership is fixed by the built file; do not rebuild it while
+  labeling (the `existing_label` annotations reflect the 2026-12-20 build
+  state). Existing labels remain untouched; no label was re-extracted or
+  edited.
+- Rules: `AGENTS.md` adds R-SAMPLE; `docs/evidence/S5.md` records commands,
+  metrics and open risks. Tests: `tests/unit/test_bronze_sanity.py` (8 tests)
+  and `tests/unit/test_silver_sample.py` (9 tests).
