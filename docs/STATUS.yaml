@@ -72,7 +72,7 @@ metrics:
   parity: NOT RUN
 s5_progress:
   block3_commit: 308c413  # gold-test block 3 (25/25 charts, 17 new labels) + CHECKPOINT E #3 decisions
-  silver_sample_commit: pending  # 2026-12-20 S4.3 bronze sanity + S5.1 silver-dev sample (built, commit pending)
+  silver_sample_commit: 5ee4ed0  # 2026-12-20 S4.3 bronze sanity + S5.1 silver-dev sample (300 charts + index)
   block2_commit: 21fe05c  # gold-test block 2 (25/25 charts) + CHECKPOINT E #2 decisions
   date_fix_commit: 08ae2b6  # option (a): drop non-trading manifest date candidates
   block1_commit: cbd2dad  # gold-test block 1 (25/25 charts) + CHECKPOINT E #1 decisions
