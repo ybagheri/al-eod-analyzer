@@ -33,9 +33,54 @@ bronze:
   max_pullback_depth: 0.75
 
 engine:
+  # S6 v0 streaming engine parameters (docs/PATTERN_SPEC.md); all thresholds
+  # live here, engine code has no hidden tunables.
   ema_period: 20
+  atr_period: 14
+  atr_floor: 0.0001
   swing_confirm_bars: 2
+  trend_slope_bars: 6
+  checkpoint_bars: [6, 12, 24, 36]
+  session_bars: 78
+  first_hour_bars: 12
   spike_min_bars: 3
+  strong_body_ratio: 0.6
+  spike_range_mult: 1.5
+  channel_min_bars: 5
+  channel_min_overlap_pct: 50.0
+  channel_pullback_max_bars: 2
+  channel_cooldown_bars: 5
+  range_lookback_bars: 12
+  range_overlap_pct: 60.0
+  range_max_atr: 4.0
+  ema_flat_slope_atr: 0.5
+  range_cooldown_bars: 3
+  breakout_lookback_bars: 12
+  breakout_buffer_atr: 0.1
+  breakout_follow_bars: 1
+  fail_window_bars: 3
+  breakout_cooldown_bars: 3
+  wedge_push_retrace_pct: 76.4
+  trunc_push_pct: 50.0
+  pattern_timeout_bars: 12
+  double_top_tolerance_atr: 0.25
+  double_top_max_span_bars: 30
+  double_reverse_min_atr: 0.5
+  measured_move_min_leg_atr: 0.5
+  measured_move_max_bars: 20
+  mm_tolerance_pct: 10.0
+  line_break_atr: 0.25
+  surprise_range_mult: 2.0
+  stall_range_max_atr: 1.0
+  surprise_invalidate_retrace_pct: 50.0
+  mtr_min_leg_atr: 1.0
+  min_trend_fraction: 0.45
+  trend_close_zone_pct: 25.0
+  small_pullback_depth_pct: 33.0
+  broad_pullback_depth_pct: 50.0
+  reversal_leg_min_atr: 1.5
+  reversal_retrace_pct: 61.8
+  other_day_type_score: 0.05
 
 ingestion:
   # Images smaller than this are flagged `tiny` (real charts are 1280x720).

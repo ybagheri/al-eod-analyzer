@@ -14,7 +14,7 @@ history. Status legend: ⬜ not started · 🟨 in progress · ✅ done · ⛔ b
 | S3 | Phase 5b: market data layer + session calendar + axis resolution | ✅ done | `b87a7c5` |
 | S4 | Phase 5c: date alignment and label->bar attachment | ✅ done | `704dcac` |
 | S5 | Phase 5a-reduced: Silver-Dev and Gold-Test labeling | 🟨 in_progress | `—` |
-| S6 | Phase 6: Python streaming engine v0 | ⬜ pending | `—` |
+| S6 | Phase 6: Python streaming engine v0 | ✅ done | `—` |
 | S7 | Phase 7: evaluation framework + first baseline report | ⬜ pending | `—` |
 | S8 | Active-learning Hard set + engine iteration | ⬜ pending | `—` |
 | S9 | Phase 8: playbook (stats with n and CIs) | ⬜ pending | `—` |

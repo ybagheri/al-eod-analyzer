@@ -68,10 +68,10 @@ Git hooks (plan-compliance) activate with `git config core.hooksPath .githooks`
 
 ### Status (auto-generated from docs/STATUS.yaml)
 
-- **Current step:** S5 - Phase 5a-reduced: Silver-Dev and Gold-Test labeling (in_progress)
-- **Steps done:** S0, S1, S2, S3, S4
+- **Current step:** S6 - Phase 6: Python streaming engine v0 (done)
+- **Steps done:** S0, S1, S2, S3, S4, S6
 - **Steps in progress:** S5
-- **Last gate:** green (2026-12-21): ruff ok / format ok / mypy --strict ok / pytest green / coverage 87.72% / plan-compliance ok / public-safety ok
+- **Last gate:** green (2026-12-21): ruff ok / format ok / mypy --strict ok / pytest green / coverage 89.11% / plan-compliance ok / public-safety ok
 - **Data:** 1678 unique batch-1 charts; 306 filled queue pairs (0 pending); 306 labels; gold 33
 - **Market-data coverage:** US500 CFD M5 CSV, 2020-07-22 to 2026-10-23, 394817 rows, 1619 days
 - Updated: 2026-12-21
@@ -104,6 +104,8 @@ reference; on conflicts `docs/PLAN_V2.md` wins (ADR-012).
 
 - `config/default.yaml` — engine thresholds, session times, paths (single source
   for named parameters; no magic constants in code).
+- `docs/PATTERN_SPEC.md` — numeric bar-based definitions for engine v0 core
+  patterns, lifecycle and day-type checkpoints (taxonomy v1.3 ids only).
 - `config/taxonomy.yaml` — label vocabulary, frozen v1.3 for bulk labeling
   (future ids only through ADR + `config/taxonomy_migrations.yaml`).
 - `.env` (git-ignored; see `.env.example`) — optional API keys. Core flow works

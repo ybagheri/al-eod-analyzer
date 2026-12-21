@@ -437,3 +437,39 @@
 - Consequences: R-DATE 2026-12-21 and R-PIVOT recorded in `AGENTS.md`; S5
   stays in_progress in `docs/STATUS.yaml`; Gold-Test untouched and frozen;
   eight new Silver-Dev labels remain pending the plan's human review steps.
+
+## Decision 2026-12-21 - S6 engine v0 (PATTERN_SPEC + deterministic streaming engine)
+
+- Scope: PLAN_V2 S6 core set only: `trading_range_begin/end`, `spike`/`channel`
+  phases, `wedge`, `double_top`/`double_bottom`, `major_trend_reversal`,
+  `failed_breakout`, `measured_move`, `trend_line_break`,
+  `major_bull_surprise`/`major_bear_surprise`, `h1`/`h2`/`l1`/`l2`, plus
+  rule-based day-type classification at provisional checkpoints (bars 6/12/24/36)
+  and final EOD. No new taxonomy ids: all emitted ids exist in taxonomy v1.3;
+  broad/tight channel wording maps to existing day types
+  (`broad_bull_channel`/`broad_bear_channel`, `small_pullback_*_trend`) plus the
+  generic `channel` event. The remaining v1.3 ids stay out of scope for v0 and
+  are listed in `docs/PATTERN_SPEC.md` §8.
+- Engine architecture: pure stdlib modules under `src/brooks_lab/engine/`
+  (`bar`, `config`, `indicators`, `swings`, `lifecycle`, `daytype`, `patterns`,
+  `engine`, `golden`, `util`); YAML loading isolated in
+  `infrastructure/engine_config.py`. All tunables live under `engine.*` in
+  `config/default.yaml` (including `atr_floor`, `stall_range_max_atr`,
+  `surprise_invalidate_retrace_pct`); only 0/1 normalization bounds and a
+  documented 0.5 neutral ratio are numeric literals.
+- Lifecycle: every label opens `PROVISIONAL` with stable id `<kind>-<sequence>`,
+  then moves to `CONFIRMED` or `INVALIDATED` (rule or timeout) with
+  `first_seen_bar`, `confirmed_bar`, `invalidated_bar`, `end_bar`, `score`,
+  `flip_count`, and numeric `detail`. Deterministic per-bar output order is
+  documented in `docs/PATTERN_SPEC.md` §1.
+- Day-type scores are heuristic, normalized rule scores (not calibrated
+  probabilities); evaluation/calibration is S7. No tuning on Gold-Test; Gold-Test
+  remains frozen and untouched.
+- Golden vectors: `tests/golden/engine_v0.json` holds 13 synthetic bar scenarios
+  with exact serialized outputs; `scripts/generate_golden_vectors.py [--check]`
+  regenerates/verifies. No-look-ahead is tested exhaustively on every prefix of
+  every golden vector plus a hypothesis random-walk property test.
+- Consequences: S6 marked done in `docs/STATUS.yaml` (evidence `docs/evidence/S6.md`);
+  S5 remains `in_progress`/paused at 114/300 Silver-Dev labels (parallel clause in
+  PLAN_V2, no charts queued); next forward step is S7. `docs/PATTERN_SPEC.md` is
+  the source for the later MQL5 port (S10).

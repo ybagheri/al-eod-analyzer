@@ -7,7 +7,7 @@ plan:
   file: docs/PLAN_V2.md
   sha256: fd3cd030dd717d4c36cad41dd54181c1ed4de0092fa57ca89f61546eceebee74
   method_version: "v2.6"
-current_step: S5
+current_step: S6
 steps:
   S0: {name: "Re-plan, doc sync, safety rails, privacy", status: done, commit: 0dc902f}  # 0dc902f..5ef5d9e, tag S0-done
   S1: {name: "Dependency and environment repair", status: done, commit: 3fd83a8}  # 3fd83a8 + 0c776a4 + step-final; wheelhouse workflow offline-install demonstrated
@@ -15,7 +15,7 @@ steps:
   S3: {name: "Phase 5b: market data layer + session calendar + axis resolution", status: done, commit: b87a7c5}  # tag S3-done
   S4: {name: "Phase 5c: date alignment and label->bar attachment", status: done, commit: 704dcac}  # tag S4-done
   S5: {name: "Phase 5a-reduced: Silver-Dev and Gold-Test labeling", status: in_progress, commit: null}
-  S6: {name: "Phase 6: Python streaming engine v0", status: pending, commit: null}
+  S6: {name: "Phase 6: Python streaming engine v0", status: done, commit: null}
   S7: {name: "Phase 7: evaluation framework + first baseline report", status: pending, commit: null}
   S8: {name: "Active-learning Hard set + engine iteration", status: pending, commit: null}
   S9: {name: "Phase 8: playbook (stats with n and CIs)", status: pending, commit: null}
@@ -34,7 +34,7 @@ legacy_phases:
 last_gate:
   result: green
   when: "2026-12-21"
-  details: "ruff ok / format ok / mypy --strict ok / pytest green / coverage 87.72% / plan-compliance ok / public-safety ok"
+  details: "ruff ok / format ok / mypy --strict ok / pytest green / coverage 89.11% / plan-compliance ok / public-safety ok"
 counts:
   batch1_received: 2044
   batch1_usable: 2042
@@ -68,8 +68,18 @@ coverage:
   test_start_date: "2026-03-05"  # config/default.yaml splits.test_start_date, frozen with Gold-Test
 metrics:
   extraction: "day_type agreement 0.706 (34 comparable)"
-  engine: NOT RUN
+  engine: NOT RUN  # S6 engine v0 implemented (golden vectors only); evaluation vs labels is S7
   parity: NOT RUN
+s6_progress:
+  branch: step/S6-engine-v0
+  spec: docs/PATTERN_SPEC.md  # core set v0, numeric bar-based definitions, taxonomy v1.3 only
+  engine: "src/brooks_lab/engine/{bar,config,indicators,swings,lifecycle,daytype,patterns,engine,golden,util}.py + infrastructure/engine_config.py; all thresholds under engine.* in config/default.yaml; stdlib-only"
+  core_events: "trading_range_begin/end, spike/channel, wedge, double_top/double_bottom, major_trend_reversal, failed_breakout, measured_move, trend_line_break, major_bull/bear_surprise, h1/h2/l1/l2"
+  day_types: "rule-based 17-way heuristic scores (not calibrated) at provisional checkpoints bar_6/12/24/36 and final EOD; top-class flip_count"
+  lifecycle: "PROVISIONAL -> CONFIRMED | INVALIDATED with first_seen_bar, confirmed_bar, invalidated_bar, end_bar, score, flip_count, detail; timeout invalidation"
+  golden: "tests/golden/engine_v0.json (13 synthetic scenarios, SHA-256 bc0ed4b099f66e88b445d0203dc383238f32d78364ed49b8685a275fb6e54ccf), generator scripts/generate_golden_vectors.py [--check]"
+  tests: "tests/unit/test_engine_core.py (12) + tests/test_engine_golden.py (5): exact round-trip, exhaustive prefix no-look-ahead, hypothesis random-walk property; engine coverage 92.6%, overall 89.11%"
+  commit: null
 s5_progress:
   block3_commit: 308c413  # gold-test block 3 (25/25 charts, 17 new labels) + CHECKPOINT E #3 decisions
   silver_sample_commit: 5ee4ed0  # 2026-12-20 S4.3 bronze sanity + S5.1 silver-dev sample (300 charts + index)
