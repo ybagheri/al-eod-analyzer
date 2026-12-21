@@ -79,7 +79,7 @@ s6_progress:
   lifecycle: "PROVISIONAL -> CONFIRMED | INVALIDATED with first_seen_bar, confirmed_bar, invalidated_bar, end_bar, score, flip_count, detail; timeout invalidation"
   golden: "tests/golden/engine_v0.json (13 synthetic scenarios, SHA-256 bc0ed4b099f66e88b445d0203dc383238f32d78364ed49b8685a275fb6e54ccf), generator scripts/generate_golden_vectors.py [--check]"
   tests: "tests/unit/test_engine_core.py (12) + tests/test_engine_golden.py (5): exact round-trip, exhaustive prefix no-look-ahead, hypothesis random-walk property; engine coverage 92.6%, overall 89.11%"
-  commit: null
+  commit: a95abbc
 s5_progress:
   block3_commit: 308c413  # gold-test block 3 (25/25 charts, 17 new labels) + CHECKPOINT E #3 decisions
   silver_sample_commit: 5ee4ed0  # 2026-12-20 S4.3 bronze sanity + S5.1 silver-dev sample (300 charts + index)

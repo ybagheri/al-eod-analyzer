@@ -107,7 +107,7 @@ def _bars_from_deltas(deltas: list[int]) -> list[Bar]:
     return bars_from_closes(closes, wick=0.08)
 
 
-@settings(max_examples=25, deadline=None)
+@settings(max_examples=25, deadline=None, derandomize=True)
 @given(
     deltas=st.lists(st.integers(min_value=-25, max_value=25), min_size=1, max_size=30),
     cut=st.integers(min_value=0, max_value=30),
