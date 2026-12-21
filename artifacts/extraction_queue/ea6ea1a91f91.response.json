@@ -1,0 +1,138 @@
+{
+  "anchors": {
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 39,
+    "low_of_day_bar_index_hint": 6,
+    "n_bars_visible": 81,
+    "open_dir_first_hour": "up"
+  },
+  "axis": {
+    "first_label": "23:00",
+    "last_label": "05:00",
+    "style": "other"
+  },
+  "day_type": "trading_range",
+  "day_type_conf": 0.5,
+  "events": [
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": 11,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Gap up followed by similar price action today as for yesterday",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 10,
+      "kind": "double_top",
+      "outcome": "fail",
+      "raw_label": "Double top failed",
+      "start_bar_index_hint": 2
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": 10,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double bottoms",
+      "start_bar_index_hint": 5
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": 10,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Bear breakouts failed",
+      "start_bar_index_hint": 5
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": 26,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Bull breakout and trend resumption",
+      "start_bar_index_hint": 12
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 26,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 14
+    },
+    {
+      "conf": 0.55,
+      "direction": "bear",
+      "end_bar_index_hint": 39,
+      "kind": "double_top",
+      "outcome": "success",
+      "raw_label": "Double top",
+      "start_bar_index_hint": 26
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 48,
+      "kind": "h2",
+      "outcome": "success",
+      "raw_label": "High 2",
+      "start_bar_index_hint": 44
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_begin",
+      "outcome": "unclear",
+      "raw_label": "Minor reversal with broad trading ranges into close",
+      "start_bar_index_hint": 35
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_end",
+      "outcome": "unclear",
+      "raw_label": "Minor reversal with broad trading ranges into close",
+      "start_bar_index_hint": 80
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 70,
+      "kind": "double_top",
+      "outcome": "success",
+      "raw_label": "Double top",
+      "start_bar_index_hint": 53
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 80,
+      "kind": "double_bottom",
+      "outcome": "partial",
+      "raw_label": "Double bottom at New York market close",
+      "start_bar_index_hint": 77
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Daily inset - Double Top Breakout Bull Trend Continues",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "ea6ea1a91f91",
+  "scope_note": "",
+  "scope_ok": true
+}

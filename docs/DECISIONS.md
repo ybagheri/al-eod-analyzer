@@ -412,3 +412,28 @@
 - Rules: `AGENTS.md` adds R-SAMPLE; `docs/evidence/S5.md` records commands,
   metrics and open risks. Tests: `tests/unit/test_bronze_sanity.py` (8 tests)
   and `tests/unit/test_silver_sample.py` (9 tests).
+
+## Decision 2026-12-21 - Silver-Dev labeling batch, date ties, pivot to S6 (user-approved)
+
+- Context: the last four request-only queue items (`20bb4b24c46f`,
+  `ea6ea1a91f91`, `0f994438f6a1`, `eb944e1e20fe`) were completed alongside
+  four earlier B01 Silver-Dev labels (`a428c5af45e0`, `394315b6efcc`,
+  `e570d7e4e201`, `f646d3efe661`), bringing the queue to 306/306 pairs and
+  306 labels (0 pending, 0 quarantined). All eight charts belong to the fixed
+  Silver-Dev sample (114/300 labeled; 186 new charts pending).
+- Date ties: two new two-valid-day ties appeared in the manifest:
+  `ea6ea1a91f91` (`2025-11-26` `ok` record vs `2025-12-01` duplicate) and
+  `394315b6efcc` (`2026-01-02` `ok` record vs `2026-01-05` duplicate). Per the
+  user's instruction they are handled like earlier ties (R-DATE option (a) and
+  block 2/3 handling): keep the manifest `ok`-record date as extracted, report
+  the duplicate, no override, no new date rule/ADR.
+- User directive: after updating `HANDOFF.md`, `README.md` and `AGENTS.md`
+  and committing/pushing this batch, stop working through the Silver-Dev
+  `image_id` list and do not queue additional charts automatically. Move to
+  forward tangible work; S6 (Python streaming engine v0 / `PATTERN_SPEC.md`)
+  is parallel with S5 in PLAN_V2 and is next. Silver-Dev labeling remains
+  paused/partially complete (S5 in_progress, 114/300) and can resume only on
+  explicit user request.
+- Consequences: R-DATE 2026-12-21 and R-PIVOT recorded in `AGENTS.md`; S5
+  stays in_progress in `docs/STATUS.yaml`; Gold-Test untouched and frozen;
+  eight new Silver-Dev labels remain pending the plan's human review steps.

@@ -1,0 +1,129 @@
+{
+  "anchors": {
+    "day_close_vs_open": "below",
+    "high_of_day_bar_index_hint": 1,
+    "low_of_day_bar_index_hint": 27,
+    "n_bars_visible": 81,
+    "open_dir_first_hour": "down"
+  },
+  "axis": {
+    "first_label": "23:00",
+    "last_label": "05:00",
+    "style": "other"
+  },
+  "day_type": "trading_range",
+  "day_type_conf": 0.65,
+  "events": [
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Daily inset - Upper Range",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 2,
+      "kind": "micro_double_top",
+      "outcome": "success",
+      "raw_label": "Micro double top",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.55,
+      "direction": "bear",
+      "end_bar_index_hint": 21,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Tight bear channel",
+      "start_bar_index_hint": 2
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 20,
+      "kind": "wedge",
+      "outcome": "partial",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 3
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 27,
+      "kind": "lower_low_double_bottom",
+      "outcome": "partial",
+      "raw_label": "Lower low double bottom Major trend reversal (failed)",
+      "start_bar_index_hint": 20
+    },
+    {
+      "conf": 0.45,
+      "direction": "bear",
+      "end_bar_index_hint": 26,
+      "kind": "double_top",
+      "outcome": "success",
+      "raw_label": "Double top",
+      "start_bar_index_hint": 12
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 40,
+      "kind": "major_trend_reversal",
+      "outcome": "partial",
+      "raw_label": "Reasonable buys following major trend reversal but transitions to trading range",
+      "start_bar_index_hint": 27
+    },
+    {
+      "conf": 0.5,
+      "direction": "bear",
+      "end_bar_index_hint": 51,
+      "kind": "truncated_wedge",
+      "outcome": "success",
+      "raw_label": "Truncated wedge",
+      "start_bar_index_hint": 38
+    },
+    {
+      "conf": 0.45,
+      "direction": "bear",
+      "end_bar_index_hint": 51,
+      "kind": "double_top",
+      "outcome": "success",
+      "raw_label": "Double top",
+      "start_bar_index_hint": 38
+    },
+    {
+      "conf": 0.45,
+      "direction": "bear",
+      "end_bar_index_hint": 66,
+      "kind": "l2",
+      "outcome": "fail",
+      "raw_label": "Low 2",
+      "start_bar_index_hint": 58
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 67,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 55
+    },
+    {
+      "conf": 0.4,
+      "direction": "bear",
+      "end_bar_index_hint": 73,
+      "kind": "double_top",
+      "outcome": "partial",
+      "raw_label": "Double top",
+      "start_bar_index_hint": 51
+    }
+  ],
+  "image_id": "eb944e1e20fe",
+  "scope_note": "",
+  "scope_ok": true
+}

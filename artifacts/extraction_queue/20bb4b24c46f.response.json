@@ -1,0 +1,93 @@
+{
+  "anchors": {
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 72,
+    "low_of_day_bar_index_hint": 1,
+    "n_bars_visible": 81,
+    "open_dir_first_hour": "up"
+  },
+  "axis": {
+    "first_label": "23:00",
+    "last_label": "05:00",
+    "style": "other"
+  },
+  "day_type": "trading_range_bull_breakout",
+  "day_type_conf": 0.6,
+  "events": [
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": 53,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Opening selloff to double bottom with Monday's low then bull trending trading range until FOMC breakout",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.65,
+      "direction": "bull",
+      "end_bar_index_hint": 18,
+      "kind": "double_bottom",
+      "outcome": "success",
+      "raw_label": "Double bottom",
+      "start_bar_index_hint": 1
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_begin",
+      "outcome": "unclear",
+      "raw_label": "Limit order scalping",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "trading_range_end",
+      "outcome": "unclear",
+      "raw_label": "Limit order scalping",
+      "start_bar_index_hint": 53
+    },
+    {
+      "conf": 0.6,
+      "direction": "bull",
+      "end_bar_index_hint": 56,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "FOMC statement bull breakout then trend resumption",
+      "start_bar_index_hint": 54
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": 80,
+      "kind": "measured_move",
+      "outcome": "success",
+      "raw_label": "Measured move breakout & pullback to close of day",
+      "start_bar_index_hint": 54
+    },
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": 74,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Friday December 5 high",
+      "start_bar_index_hint": 72
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": null,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Daily inset - Trading Range Continues",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "20bb4b24c46f",
+  "scope_note": "",
+  "scope_ok": true
+}

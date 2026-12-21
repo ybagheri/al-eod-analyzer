@@ -1,0 +1,102 @@
+{
+  "anchors": {
+    "day_close_vs_open": "below",
+    "high_of_day_bar_index_hint": 0,
+    "low_of_day_bar_index_hint": 11,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "down"
+  },
+  "axis": {
+    "first_label": "23:00",
+    "last_label": "05:00",
+    "style": "other"
+  },
+  "day_type": "trading_range",
+  "day_type_conf": 0.6,
+  "events": [
+    {
+      "conf": 0.5,
+      "direction": "neutral",
+      "end_bar_index_hint": 0,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Yesterday's low",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.6,
+      "direction": "bear",
+      "end_bar_index_hint": 11,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Bear trend from open",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 12,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 2
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 16,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Bear channel breakout transitioned into trading range",
+      "start_bar_index_hint": 14
+    },
+    {
+      "conf": 0.45,
+      "direction": "bear",
+      "end_bar_index_hint": 24,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge",
+      "start_bar_index_hint": 12
+    },
+    {
+      "conf": 0.45,
+      "direction": "bear",
+      "end_bar_index_hint": 56,
+      "kind": "double_top",
+      "outcome": "partial",
+      "raw_label": "Double tops",
+      "start_bar_index_hint": 26
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 49,
+      "kind": "double_bottom",
+      "outcome": "partial",
+      "raw_label": "Double bottoms",
+      "start_bar_index_hint": 29
+    },
+    {
+      "conf": 0.6,
+      "direction": "neutral",
+      "end_bar_index_hint": 77,
+      "kind": "tight_trading_range",
+      "outcome": "success",
+      "raw_label": "Trading range into close (no swing trades)",
+      "start_bar_index_hint": 24
+    },
+    {
+      "conf": 0.35,
+      "direction": "neutral",
+      "end_bar_index_hint": 0,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Bear Channel Contr. Triangle",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "f646d3efe661",
+  "scope_note": "",
+  "scope_ok": true
+}

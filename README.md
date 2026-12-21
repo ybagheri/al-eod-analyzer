@@ -68,13 +68,13 @@ Git hooks (plan-compliance) activate with `git config core.hooksPath .githooks`
 
 ### Status (auto-generated from docs/STATUS.yaml)
 
-- **Current step:** S5 - Phase 5a-reduced: Silver-Dev and Gold-Test labeling (pending)
+- **Current step:** S5 - Phase 5a-reduced: Silver-Dev and Gold-Test labeling (in_progress)
 - **Steps done:** S0, S1, S2, S3, S4
-- **Steps in progress:** none
-- **Last gate:** green (2026-12-20): ruff ok / format ok / mypy --strict ok / pytest green / coverage 87.83% / plan-compliance ok / public-safety ok
-- **Data:** 1678 unique batch-1 charts; 298 filled queue pairs (0 pending); 298 labels; gold 33
+- **Steps in progress:** S5
+- **Last gate:** green (2026-12-21): ruff ok / format ok / mypy --strict ok / pytest green / coverage 87.72% / plan-compliance ok / public-safety ok
+- **Data:** 1678 unique batch-1 charts; 306 filled queue pairs (0 pending); 306 labels; gold 33
 - **Market-data coverage:** US500 CFD M5 CSV, 2020-07-22 to 2026-10-23, 394817 rows, 1619 days
-- Updated: 2026-12-20
+- Updated: 2026-12-21
 
 <!-- STATUS:END -->
 

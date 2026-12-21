@@ -1,5 +1,7 @@
 # HANDOFF
-_Last updated: 2026-12-20 by DeepSeek V4.1 Flash (opencode) - S4.3 bronze sanity + S5.1 Silver-Dev sample built: `artifacts/bronze_sanity.json` (1370 covered charts, 611 unresolved `not_comparable` flags per ADR-015, clean stats exclude flags) and `artifacts/sample_silver_dev.json` (300 charts = 106 existing + 194 new, 21 three-month blocks newest-first, SHA-256 677fb840...; index `artifacts/samples/silver-dev.json`). `splits.test_start_date=2026-03-05` recorded; sample excludes 582 unresolved bronze flags, 3 date-conflict labels, 2 needs_review labels, 1 gold-date alias. Gold-Test unchanged (81/95 labeled, 3/3 blocks approved). No labels added this session (298 queue pairs / 298 labels, 0 quarantined). Commits: bronze sanity + silver sample `5ee4ed0` (gate green, coverage 87.83%). Next: Silver-Dev labeling block B01 first, 4-6 charts per turn via `brooks extract-batch silver-dev --manifest artifacts/manifest_batch1.json` -> `brooks write-response` -> `brooks extract --fill-only`.
+_Last updated: 2026-12-21 by DeepSeek V4.1 Flash (opencode) - Silver-Dev labeling batch + pivot: 4 pre-existing Silver-Dev B01 labels (a428c5af45e0, 394315b6efcc, e570d7e4e201, f646d3efe661) plus 4 queued responses converted (20bb4b24c46f, ea6ea1a91f91, 0f994438f6a1, eb944e1e20fe) via `brooks write-response` + `brooks extract --fill-only`; queue is now 306/306 pairs, 306 labels, 0 pending/quarantined. Silver-Dev sample now 114/300 labeled (106 existing + 8 new; 186 new pending). Two-valid-day date ties kept as-extracted (ok date, duplicate reported, no override): `ea6ea1a91f91` 2025-11-26 vs 2025-12-01 and `394315b6efcc` 2026-01-02 vs 2026-01-05. Gold-Test unchanged (81/95 labeled, 3/3 blocks approved, frozen). Per user directive 2026-12-21: stop image_id-list labeling (no more charts queued automatically); pivot to S6 engine v0 / `docs/PATTERN_SPEC.md` (parallel with S5). Gate green.
+
+Previous (2026-12-20): S4.3 bronze sanity + S5.1 Silver-Dev sample built: `artifacts/bronze_sanity.json` and `artifacts/sample_silver_dev.json` (300 charts = 106 existing + 194 new); commits `5ee4ed0` + `3596350`.
 <!-- previous: 2026-12-19 CHECKPOINT E #2 closed: block 2 approved; option (a) date fix (resolve_manifest_dates)/-->
 <!-- previous: 2026-12-15 S4 RTH-window fix (ADR-017 accepted) + block 1 committed + gold set 33/0 open -->
 <!-- previous: 2026-10-19 wave-2 fill-out complete (extraction_queue 244/244, 162 labels) -->
@@ -7,9 +9,9 @@ _Last updated: 2026-12-20 by DeepSeek V4.1 Flash (opencode) - S4.3 bronze sanity
 <!-- STATUS:BEGIN (generated from docs/STATUS.yaml; do not edit) -->
 
 Plan of record: docs/PLAN_V2.md (sha256 fd3cd030dd71…, method vv2.6)
-Current step: S5; STATUS.yaml updated: 2026-12-20
-Last gate: green - ruff ok / format ok / mypy --strict ok / pytest green / coverage 87.83% / plan-compliance ok / public-safety ok
-Counts: queue pairs 298/298, labels 298, quarantined 0, gold 33, gold open items 0, calibration sample 38
+Current step: S5; STATUS.yaml updated: 2026-12-21
+Last gate: green - ruff ok / format ok / mypy --strict ok / pytest green / coverage 87.72% / plan-compliance ok / public-safety ok
+Counts: queue pairs 306/306, labels 306, quarantined 0, gold 33, gold open items 0, calibration sample 38
 
 <!-- STATUS:END -->
 
@@ -24,10 +26,10 @@ deterministic streaming engine (Python reference + MQL5 port). Plan of record:
 
 ## 2. Current status
 
-- Current step: S5 (Gold-Test then Silver-Dev labeling, parallel with S6) — see `docs/STATUS.yaml`; S0/S1/S2/S3/S4 done
+- Current step: S5 (Gold-Test done/approved; Silver-Dev labeling paused at 114/300 per user directive) — see `docs/STATUS.yaml`; S0/S1/S2/S3/S4 done; next forward work is S6 engine v0 (parallel with S5)
 - Plan of record: docs/PLAN_V2.md (sha256 fd3cd030dd717d4c…, method v2.6, ADR-012); `docs/MASTER_PROMPT.md` superseded for phase order/sizing/process
 - Phase status: predecessor phases 0-4 done; S0 done; S1 done; S2 done (commit 30c2ab1, tag S2-done); S3 done (commit b87a7c5, tag S3-done); S4 done (date alignment + label→bar attachment)
-- Last green quality gate: 2026-11-04 (ruff ✓ / format ✓ / mypy --strict ✓ / pytest green, coverage 87.68% ≥85)
+- Last green quality gate: 2026-12-21 (ruff ✓ / format ✓ / mypy --strict ✓ / pytest green, coverage 87.72% ≥85; plan-compliance + public-safety ✓)
 - S3 infrastructure complete: `session_calendar.py` (DST/half-day/78-bar RTH), `market_bars.py` (CSV adapter + coverage), `axis_calibration.py` (placeholder), MQL5 export scripts (`ExportSymbols.mq5`, `ExportRatesM5.mq5`, `ParityExport.mq5`), `docs/MT5_EXPORT.md`, `scripts/resolve_axis.py`, `scripts/market_validate.py`, CLI `coverage` + `data-check`, config files (`broker_time.yaml`, `calendar_us.yaml`, `default.yaml`)
 - S3 tests: `test_session_calendar.py`, `test_market_bars.py`, `test_market_validate.py` — all passing
 - CHECKPOINT B resolved: US500 M5 CSV in `data/market/raw/` (394,817 rows, 2020-07-22 .. 2026-10-23, n_cov=1209 complete RTH sessions). Coverage probe (`coverage.json`) and data-check (`data_check.json`) already run against real data.
@@ -254,19 +256,18 @@ deterministic streaming engine (Python reference + MQL5 port). Plan of record:
 
 ## 5. Next actions (ordered, the very next step first)
 
-1. AGENT: bulk wave 2 — extraction_queue is now FULLY filled (244/244
-   request/response pairs, 0 pending, 162 batch-1 labels converted, 0
-   quarantines, gates GREEN 2026-10-19). Next step is broadening conversion:
-   raise `--limit N` on `brooks extract` in chunks (or loop waves) to convert
-   responses beyond the current 120-image scan window; keep the paired-batch
-   workflow for any NEW requests the extract run creates.
-2. USER: on gold registry — only open human-review item left is
-   `10401c705b30` (mark gold yes/no); everything else approved through
-   round-5 (2026-10-17).
-3. Phase 5b (market data + session calendar) after bulk extraction is
-   underway - includes resolving the PT-vs-ET axis question (BOTH styles
-   exist: authored ET+12/ET+13 offset charts vs plain PT; wave-1
-   4e96fb6e09ac prints ET+12 hrs) before any label->bar attach.
+1. **S6 engine v0 (parallel with S5, per user directive 2026-12-21):** write
+   `docs/PATTERN_SPEC.md` for the core event set, then implement the pure
+   Python deterministic streaming engine with no-look-ahead tests, day-type
+   checkpoints, label lifecycle and golden vectors. Do not tune on Gold-Test.
+   Silver-Dev labeling is paused at 114/300; do not queue additional charts
+   automatically unless the user asks to resume.
+2. USER (when resumed): Silver-Dev review per plan — random 20% spot-check + all
+   low-confidence items (8 new labels pending review; 186 new sample charts
+   pending). Gold-Test remains frozen at 81/95 labeled (all 3 approved blocks
+   complete; 14 unlabeled Gold-Test charts are not to be revisited).
+3. Remaining legacy note (historical, pre-re-plan): old wave-2/calibration items
+   are superseded by S2/S5 and no longer the active queue.
 
 ## 6. Open questions / blockers
 

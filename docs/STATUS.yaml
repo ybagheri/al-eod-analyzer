@@ -2,7 +2,7 @@
 # Rendered into README.md, ROADMAP.md and HANDOFF.md by scripts/sync_status.py;
 # a test (tests/test_status_sync.py) fails if the rendered blocks drift.
 schema_version: 1
-updated_at: "2026-12-20"
+updated_at: "2026-12-21"
 plan:
   file: docs/PLAN_V2.md
   sha256: fd3cd030dd717d4c36cad41dd54181c1ed4de0092fa57ca89f61546eceebee74
@@ -14,7 +14,7 @@ steps:
   S2: {name: "Extraction v3: compact schema, validator-gated writes, anchors", status: done, commit: 30c2ab1}  # ..63ddbc6 + b5f62ab + 3ff9a14; tag S2-done 3ff9a14
   S3: {name: "Phase 5b: market data layer + session calendar + axis resolution", status: done, commit: b87a7c5}  # tag S3-done
   S4: {name: "Phase 5c: date alignment and label->bar attachment", status: done, commit: 704dcac}  # tag S4-done
-  S5: {name: "Phase 5a-reduced: Silver-Dev and Gold-Test labeling", status: pending, commit: null}
+  S5: {name: "Phase 5a-reduced: Silver-Dev and Gold-Test labeling", status: in_progress, commit: null}
   S6: {name: "Phase 6: Python streaming engine v0", status: pending, commit: null}
   S7: {name: "Phase 7: evaluation framework + first baseline report", status: pending, commit: null}
   S8: {name: "Active-learning Hard set + engine iteration", status: pending, commit: null}
@@ -33,16 +33,16 @@ legacy_phases:
   phase5a: {status: superseded_by_S2_S5, commit: 2300fe7}
 last_gate:
   result: green
-  when: "2026-12-20"
-  details: "ruff ok / format ok / mypy --strict ok / pytest green / coverage 87.83% / plan-compliance ok / public-safety ok"
+  when: "2026-12-21"
+  details: "ruff ok / format ok / mypy --strict ok / pytest green / coverage 87.72% / plan-compliance ok / public-safety ok"
 counts:
   batch1_received: 2044
   batch1_usable: 2042
   batch1_unique_ok: 1678
   batch1_hash_duplicates: 364
-  extraction_queue_pairs: 298
-  extraction_queue_request_only: 0  # bb12359b02fb fresh response re-authored and converted (2026-11-10); R-FINISH conversion complete; 298 pairs after gold-test blocks 1-3
-  labels_active: 298
+  extraction_queue_pairs: 306
+  extraction_queue_request_only: 0  # all 306 queue pairs filled/converted (2026-12-21); 0 pending; 0 quarantined
+  labels_active: 306
   labels_quarantined: 0
   gold_set: 33
   gold_open_items: 0  # 10401c705b30 marked gold on 2026-12-15 (user decision, review-apply rev7)
@@ -84,7 +84,9 @@ s5_progress:
   date_decision: "CHECKPOINT E #2 §4.1 option (a) user-approved 2026-12-19: non-trading manifest date candidates dropped by trading calendar (resolve_manifest_dates, bug fix, no ADR). Option (b) anchor matching / ADR-018 NOT adopted. CHECKPOINT E #3 (2026-12-20): 8 block-3 two-valid-day ties accepted as-extracted (ok-record date kept, no override). Effect on existing labels: none rewritten"
   open_issue: "date duplication remainder outside block 3: two-valid-day ties across the frozen sample and other labels stay as-extracted/reported; the two CHECKPOINT D ambiguous labels (74b07ffbe6c9, eb744a59b92e) are the same weekend-filename defect - the manifest has a trading-day candidate for both but they stay untouched pending an explicit CHECKPOINT D revision"
   silver_dev_sample: "built 2026-12-20: artifacts/sample_silver_dev.json (300 charts = 106 existing + 194 new, SHA-256 677fb840ce2a1a0f29510ff8c2e30fac997d0bc22f6b99ee6288eaf2570e5573), 21 three-month blocks B01..B21 newest-first (2026-03-03 .. 2021-02-01); eligible older covered pool 687 of 1275; exclusions: 582 bronze-flagged-unresolved, 3 existing-label date conflicts, 2 existing-label needs_review, 1 gold-date-group alias (2c2f1bbb00b8); index artifacts/samples/silver-dev.json (194 pending new charts, CLI BatchService verified); frozen gold 95 ids excluded but 14 gold charts remain unlabeled (unchanged)"
-  silver_dev_labeled: "106/300 existing labels in sample (194 new pending); Silver-Dev labeling not yet started"
+  silver_dev_labeled: "114/300 labels in sample (106 existing + 8 new: 5 in B01, 3 in B02); 186 of 194 new charts pending; Silver-Dev labeling paused 2026-12-21 by user directive to move to forward work (S6 parallel with S5), 0 queued"
+  labeling_2026_12_21: "8 new Silver-Dev labels added (B01: a428c5af45e0, 394315b6efcc, e570d7e4e201, f646d3efe661, 20bb4b24c46f; B02: ea6ea1a91f91, 0f994438f6a1, eb944e1e20fe); all via brooks write-response + brooks extract --fill-only --data-dir data/raw_batch1 --manifest artifacts/manifest_batch1.json --prompt-file config/prompts/extract_v3.md --allow-dirty; queue 306/306 pairs, labels 306, 0 quarantined. Silver-Dev labels pending human review (20% random + low confidence per plan)."
+  date_ties_2026_12_21: "two-valid-day ties handled as-extracted (manifest ok-record date kept, no override): ea6ea1a91f91 2025-11-26 vs duplicate 2025-12-01; 394315b6efcc 2026-01-02 vs duplicate 2026-01-05"
   s4_bronze_sanity: "closed 2026-12-20 (plan S4.3 DoD): scripts/bronze_sanity.py + application/bronze_sanity.py, thresholds in config/default.yaml (bronze.*), report artifacts/bronze_sanity.json; ADR-015 all comparisons not_comparable, flags unresolved and contextual only"
   notes:
     - "extract --fill-only requires --data-dir data/raw_batch1 (batch-1 images moved there; default data/ quarantines 'unreadable image file')"
@@ -99,4 +101,5 @@ s5_progress:
     - "2026-11-11 open defect (reported, not fixed): LabelAttacher._bars_for_et_date returns the whole ET day (276 bars) instead of the 78-bar RTH window, so every BarRef in artifacts/label_attachment.json carries a constant +114-bar offset (probe 2026-07-16) and the bar_index_hint range check is too permissive; counts unaffected, referenced OHLC/timestamps wrong - needs ADR + approval"
     - "2026-12-20 CHECKPOINT E #3 closed: block-3 labels approved as written; 8 two-valid-day ties accepted as-extracted (ok-record date kept, no override); 7 low-confidence day types approved. Block-3 grid note: responses 52/55/56 drafted on old +1 grid overlay kept as written (within +/-2 tolerance); other 14 new labels on true 0-based grid"
     - "2026-12-15 RTH-window fix + Option A date-override input implemented in the tree, regression-tested, artifacts regenerated (date_inventory 263/245; label_attachment 245 eligible / 105 attached / 109 candidate / 31 unresolved; probe 2026-07-16 bar_count=78, indices 0..77). ADR-017 ACCEPTED (user-approved 2026-12-15); 07c8c16ebfa4 override stays a candidate (not applied); 10401c705b30 marked gold (user decision 2026-12-15)"
+    - "2026-12-21 Silver-Dev labeling batch + pivot: all 306 queue pairs converted to 306 labels (0 pending/quarantined); 8 new Silver-Dev labels (114/300 sample labeled; 186 new pending). Two date ties kept as-extracted with ok dates (ea6ea1a91f91 2025-11-26 / dup 2025-12-01; 394315b6efcc 2026-01-02 / dup 2026-01-05), reported, no override. User directive 2026-12-21: stop iterating the image_id list and do not queue more charts automatically; pivot to forward tangible work. S6 engine v0 is parallel with S5 in PLAN_V2; S5 remains in_progress (partially labeled)."
     - "2026-12-20 S4.3 bronze sanity + S5.1 Silver-Dev sample: bronze flag thresholds live in config/default.yaml (atr_period 14, first_hour_bars 12, range_to_atr 0.5..2.0, min_trend_fraction 0.45, max_pullback_depth 0.75); flags are unresolved contextual checks (ADR-015 not_comparable) and exclude charts from the silver pool until reviewed. Silver-Dev selection is deterministic (seed 20261220; family quotas proportional to eligible older covered pool with existing valid labels as floor; SHA-256(f'{seed}|{image_id}') rank). Membership is fixed by the built sample: do not rebuild mid-labeling (existing_label annotations are from build time). Excluded existing labels: date conflicts 06908b946c78, 1f04748b215d, eb744a59b92e; needs_review=true c56472557dcd, ebd6728cac60; gold canonical date group alias 2c2f1bbb00b8 (gold chart c687a6d8722f sample date 2026-03-05 resolves canonically to 2026-03-04)."

@@ -1,0 +1,93 @@
+{
+  "anchors": {
+    "day_close_vs_open": "above",
+    "high_of_day_bar_index_hint": 2,
+    "low_of_day_bar_index_hint": 35,
+    "n_bars_visible": 78,
+    "open_dir_first_hour": "down"
+  },
+  "axis": {
+    "first_label": "23:00",
+    "last_label": "05:00",
+    "style": "other"
+  },
+  "day_type": "trading_range",
+  "day_type_conf": 0.65,
+  "events": [
+    {
+      "conf": 0.55,
+      "direction": "bear",
+      "end_bar_index_hint": 2,
+      "kind": "l2",
+      "outcome": "success",
+      "raw_label": "Low 2 with gap down",
+      "start_bar_index_hint": 1
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 1,
+      "kind": "gap",
+      "outcome": "success",
+      "raw_label": "Reasonable buy for gap fill and rally resumption",
+      "start_bar_index_hint": 0
+    },
+    {
+      "conf": 0.4,
+      "direction": "bull",
+      "end_bar_index_hint": 35,
+      "kind": "truncated_wedge",
+      "outcome": "success",
+      "raw_label": "Truncated and nested wedges",
+      "start_bar_index_hint": 2
+    },
+    {
+      "conf": 0.45,
+      "direction": "bull",
+      "end_bar_index_hint": 46,
+      "kind": "wedge",
+      "outcome": "success",
+      "raw_label": "Wedge and 2 legs up",
+      "start_bar_index_hint": 30
+    },
+    {
+      "conf": 0.55,
+      "direction": "bull",
+      "end_bar_index_hint": 41,
+      "kind": "breakout",
+      "outcome": "success",
+      "raw_label": "Bear channel breakout",
+      "start_bar_index_hint": 38
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 52,
+      "kind": "failed_breakout",
+      "outcome": "success",
+      "raw_label": "Double top failed",
+      "start_bar_index_hint": 46
+    },
+    {
+      "conf": 0.5,
+      "direction": "bull",
+      "end_bar_index_hint": 65,
+      "kind": "channel",
+      "outcome": "success",
+      "raw_label": "Bull micro channel",
+      "start_bar_index_hint": 53
+    },
+    {
+      "conf": 0.4,
+      "direction": "neutral",
+      "end_bar_index_hint": 0,
+      "kind": "unmapped",
+      "outcome": "unclear",
+      "raw_label": "Santa Claus Rally into End of Year Trading Range",
+      "start_bar_index_hint": 0
+    }
+  ],
+  "image_id": "e570d7e4e201",
+  "scope_note": "",
+  "scope_ok": true
+}
