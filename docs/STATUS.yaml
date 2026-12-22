@@ -15,8 +15,8 @@ steps:
   S3: {name: "Phase 5b: market data layer + session calendar + axis resolution", status: done, commit: b87a7c5}  # tag S3-done
   S4: {name: "Phase 5c: date alignment and label->bar attachment", status: done, commit: 704dcac}  # tag S4-done
   S5: {name: "Phase 5a-reduced: Silver-Dev and Gold-Test labeling", status: in_progress, commit: null}
-  S6: {name: "Phase 6: Python streaming engine v0", status: done, commit: null}
-  S7: {name: "Phase 7: evaluation framework + first baseline report", status: done, commit: null}
+  S6: {name: "Phase 6: Python streaming engine v0", status: done, commit: a95abbc}
+  S7: {name: "Phase 7: evaluation framework + first baseline report", status: done, commit: ca6ebe0}
   S8: {name: "Active-learning Hard set + engine iteration", status: pending, commit: null}
   S9: {name: "Phase 8: playbook (stats with n and CIs)", status: pending, commit: null}
   S10: {name: "Phase 9: MQL5 indicator with parity >= 98%", status: pending, commit: null}
@@ -94,7 +94,7 @@ s7_progress:
   test_guard: "brooks evaluate --split test checks artifacts/eval_runs.jsonl before loading any Gold-Test label/bar and refuses a second run for the same ENGINE_VERSION; S6-engine-v0 test run consumed 2026-12-22T07:17:41+00:00"
   tuning: "brooks tune has no --split option, loads dev only, date-blocked CV, logs every trial to artifacts/tune_trials.jsonl, writes advisory artifacts/tune_best.json only; eval.tune_max_trials=10 matches the 10 grid entries"
   metrics_definitions: "day-type accuracy + macro-F1 (macro over classes present in truth) at bar_12/24/36/eod; event one-to-one match by kind within +/-1/3/5 bars on CONFIRMED engine labels, precision/recall/F1 per kind, direction agreement, detection latency, provisional->confirmed rate, flip rate, FP/day; baselines majority, title-prior (contextual per ADR-015), oracle-kind-and-direction random-timing; Wilson CIs for proportions, day-block bootstrap for F1"
-  commit: null
+  commit: ca6ebe0
 s5_progress:
   block3_commit: 308c413  # gold-test block 3 (25/25 charts, 17 new labels) + CHECKPOINT E #3 decisions
   silver_sample_commit: 5ee4ed0  # 2026-12-20 S4.3 bronze sanity + S5.1 silver-dev sample (300 charts + index)
