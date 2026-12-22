@@ -473,3 +473,44 @@
   S5 remains `in_progress`/paused at 114/300 Silver-Dev labels (parallel clause in
   PLAN_V2, no charts queued); next forward step is S7. `docs/PATTERN_SPEC.md` is
   the source for the later MQL5 port (S10).
+
+## Decision 2026-12-22 - S7 evaluation framework and first baseline
+
+- Split definition: `dev` = resolved covered labels dated strictly before
+  `splits.test_start_date` (`2026-03-05`), excluding every frozen Gold-Test
+  sample id; `test` = the frozen Gold-Test sample ids only
+  (`artifacts/sample_gold_test.json`, 95 ids). Gold-Test charts keep their
+  frozen sample dates (one chart resolves to 2026-03-04), so the test date range
+  starts 2026-03-04. Incomplete sessions and unresolved dates are excluded and
+  counted in `load.excluded`.
+- Test-run guard: `brooks evaluate --split test` checks
+  `artifacts/eval_runs.jsonl` before loading any Gold-Test label or bar and
+  refuses a second test run for the same `ENGINE_VERSION`. Every run logs
+  timestamp, engine version, engine config hash, taxonomy version, artifact
+  path and summary. `S6-engine-v0` consumed its single test run on
+  2026-12-22T07:17:41+00:00.
+- Metrics and CIs: day-type accuracy with Wilson CI and macro-F1 (over classes
+  present in truth) with day-block bootstrap CI at checkpoints bar_12/24/36/eod;
+  event one-to-one matching by kind within +/-1/3/5 bars on CONFIRMED engine
+  labels with overall/per-kind P/R/F1, direction agreement, detection latency,
+  provisional->confirmed rate, label flip rate and false positives/day; small
+  samples (n < 15) flagged insufficient. Baselines: majority (for test taken
+  from the dev artifact, never from test labels), title-prior (contextual per
+  ADR-015 with the stated bronze noise ceiling), and oracle-kind-and-direction
+  random-timing with fixed seed; lifts reported.
+- Tuning: `brooks tune` is dev-only (no `--split` option), date-blocked CV
+  (`eval.tune_folds=3`), logs all trials to `artifacts/tune_trials.jsonl` and
+  writes an advisory `artifacts/tune_best.json`; it never edits
+  `config/default.yaml` and never reads the test split. `eval.tune_max_trials`
+  matches the 10 grid entries; the best advisory trial
+  (`breakout_buffer_atr: 0.05`) is not applied.
+- Result: first honest baseline for `S6-engine-v0` is far below all baselines:
+  dev (n=176) EOD accuracy 0.142 [0.098, 0.201], macro-F1 0.046, event F1 0.039
+  [0.032, 0.046] vs random-timing F1 0.207; test (n=80) EOD accuracy 0.138
+  [0.079, 0.230], macro-F1 0.061, event F1 0.069 [0.056, 0.081] vs random
+  0.205. No profitability claims; numbers with CIs are in
+  `docs/EVAL_REPORT.md`, `artifacts/eval_dev.json`, `artifacts/eval_test.json`.
+- Consequences: S7 marked done in `docs/STATUS.yaml` (evidence
+  `docs/evidence/S7.md`); S5 remains `in_progress`/paused; next forward step is
+  S8 (active-learning Hard set + engine iteration) on dev only, with Gold-Test
+  reserved for tagged candidate versions.

@@ -813,6 +813,273 @@ def data_check(
     typer.echo(f"symbols={len(report['symbols'])} ok={report['ok']} -> {output}")
 
 
+@app.command()
+def evaluate(
+    split: str = typer.Option(
+        "dev",
+        "--split",
+        help="Split: 'dev' or 'test' (frozen Gold-Test; logged once per engine version).",
+    ),
+    config_file: Path = typer.Option(
+        Path("config/default.yaml"), "--config", help="YAML with engine/eval/splits sections."
+    ),
+    calendar_file: Path = typer.Option(
+        Path("config/calendar_us.yaml"), "--calendar", help="US session holiday calendar."
+    ),
+    taxonomy_file: Path = typer.Option(
+        Path("config/taxonomy.yaml"), "--taxonomy", help="Frozen taxonomy YAML."
+    ),
+    labels_dir: Path = typer.Option(
+        Path("artifacts/labels"), "--labels-dir", help="Directory with label JSON files."
+    ),
+    inventory: Path = typer.Option(
+        Path("artifacts/date_inventory.json"),
+        "--inventory",
+        help="Resolved date inventory JSON.",
+    ),
+    gold_sample: Path = typer.Option(
+        Path("artifacts/sample_gold_test.json"),
+        "--gold-sample",
+        help="Frozen Gold-Test sample id list.",
+    ),
+    title_map: Path = typer.Option(
+        Path("artifacts/title_map_batch1.json"),
+        "--title-map",
+        help="Title-prior baseline source.",
+    ),
+    raw_dir: Path = typer.Option(
+        Path("data/market/raw"), "--raw-dir", help="Folder with rates_*_M5.csv exports."
+    ),
+    migrations_file: Path = typer.Option(
+        Path("config/taxonomy_migrations.yaml"),
+        "--migrations-file",
+        help="Legacy id migration table.",
+    ),
+    runs_path: Path = typer.Option(
+        Path("artifacts/eval_runs.jsonl"),
+        "--runs",
+        help="Evaluation run log (JSONL).",
+    ),
+    output: Path | None = typer.Option(
+        None, "--output", help="Result JSON path (default: artifacts/eval_<split>.json)."
+    ),
+    report_path: Path = typer.Option(
+        Path("docs/EVAL_REPORT.md"), "--report", help="Auto-generated Markdown report path."
+    ),
+    dev_artifact: Path = typer.Option(
+        Path("artifacts/eval_dev.json"),
+        "--dev-artifact",
+        help="Dev result JSON used as majority-class baseline source for the test split.",
+    ),
+    test_artifact: Path = typer.Option(
+        Path("artifacts/eval_test.json"),
+        "--test-artifact",
+        help="Test result JSON included in the report.",
+    ),
+) -> None:
+    """Evaluate engine v0 on the dev split or the single logged test run (S7)."""
+    from brooks_lab.application.eval_report import render_eval_report, summarize_for_log
+    from brooks_lab.application.evaluation import (
+        EvalPaths,
+        evaluate_sessions,
+        load_eval_sessions,
+        read_eval_artifact,
+    )
+    from brooks_lab.application.evaluation import (
+        taxonomy_version as read_taxonomy_version,
+    )
+    from brooks_lab.engine import ENGINE_VERSION
+    from brooks_lab.infrastructure.engine_config import load_engine_config
+    from brooks_lab.infrastructure.eval_config import load_calendar, load_eval_config, load_splits
+    from brooks_lab.infrastructure.eval_store import (
+        append_eval_run,
+        ensure_test_run_allowed,
+        read_jsonl,
+        write_json_artifact,
+    )
+
+    if split not in {"dev", "test"}:
+        raise typer.BadParameter("split must be 'dev' or 'test'")
+    if split == "test":
+        # Guard BEFORE touching any Gold-Test label/bar data.
+        try:
+            ensure_test_run_allowed(runs_path, ENGINE_VERSION)
+        except RuntimeError as exc:
+            typer.echo(f"Refusing test run: {exc}")
+            raise typer.Exit(code=1) from exc
+
+    engine_config = load_engine_config(config_file)
+    eval_config = load_eval_config(config_file)
+    calendar = load_calendar(calendar_file)
+    splits = load_splits(config_file)
+    test_start_date = str(splits["test_start_date"])
+    paths = EvalPaths(
+        labels_dir=labels_dir,
+        inventory_path=inventory,
+        gold_sample_path=gold_sample,
+        title_map_path=title_map,
+        raw_dir=raw_dir,
+        migrations_path=migrations_file,
+    )
+    loaded = load_eval_sessions(
+        paths,
+        split,
+        test_start_date=test_start_date,
+        calendar=calendar,
+        core_event_kinds=eval_config.core_event_kinds,
+    )
+    majority_day_type: str | None = None
+    if split == "test":
+        dev_result = read_eval_artifact(dev_artifact)
+        if dev_result is not None:
+            events = dev_result.get("events")
+            if isinstance(events, dict) and isinstance(
+                events.get("baseline_majority_day_type"), str
+            ):
+                majority_day_type = str(events["baseline_majority_day_type"])
+    result = evaluate_sessions(
+        engine_config,
+        eval_config,
+        loaded.sessions,
+        split=split,
+        majority_day_type=majority_day_type,
+        taxonomy_version_value=read_taxonomy_version(taxonomy_file),
+    )
+    date_range = loaded.date_range
+    result["load"] = {
+        "split": loaded.split,
+        "split_rule": (
+            "frozen Gold-Test sample ids (sample_gold_test.json)"
+            if split == "test"
+            else f"resolved covered labels dated before {test_start_date}, excluding Gold-Test ids"
+        ),
+        "n_split_ids": loaded.n_split_ids,
+        "n_labeled_resolved": loaded.n_labeled_resolved,
+        "n_gold_sample_ids": loaded.n_gold_sample_ids,
+        "excluded": loaded.excluded,
+        "date_range_start": date_range[0] if date_range else None,
+        "date_range_end": date_range[1] if date_range else None,
+        "test_start_date": test_start_date,
+        "majority_day_type_source": (
+            "dev artifact" if split == "test" and majority_day_type else "this split"
+        ),
+    }
+    artifact_path = output if output is not None else Path(f"artifacts/eval_{split}.json")
+    write_json_artifact(artifact_path, result)
+    summary = summarize_for_log(result)
+    run = append_eval_run(
+        runs_path,
+        split=split,
+        engine_version=ENGINE_VERSION,
+        config_hash=str(result["engine_config_hash"]),
+        taxonomy_version=str(result["taxonomy_version"]),
+        artifact_path=artifact_path.as_posix(),
+        summary=summary,
+    )
+
+    dev_result = read_eval_artifact(dev_artifact)
+    test_result = read_eval_artifact(test_artifact)
+    test_runs = [item for item in read_jsonl(runs_path) if item.get("split") == "test"]
+    report_path.parent.mkdir(parents=True, exist_ok=True)
+    report_path.write_text(
+        render_eval_report(dev_result, test_result, runs=test_runs),
+        encoding="utf-8",
+        newline="\n",
+    )
+    typer.echo(
+        f"split={split} sessions={summary.get('n_sessions')} "
+        f"eod_acc={summary.get('day_type_eod_accuracy')} "
+        f"event_f1={summary.get('event_f1')} -> {artifact_path}"
+    )
+    typer.echo(f"logged run at {run['timestamp']} -> {runs_path}")
+    if split == "test":
+        typer.echo("test split run consumed for engine version " + ENGINE_VERSION)
+
+
+@app.command()
+def tune(
+    config_file: Path = typer.Option(
+        Path("config/default.yaml"), "--config", help="YAML with engine/eval/splits sections."
+    ),
+    calendar_file: Path = typer.Option(
+        Path("config/calendar_us.yaml"), "--calendar", help="US session holiday calendar."
+    ),
+    labels_dir: Path = typer.Option(
+        Path("artifacts/labels"), "--labels-dir", help="Directory with label JSON files."
+    ),
+    inventory: Path = typer.Option(
+        Path("artifacts/date_inventory.json"), "--inventory", help="Resolved date inventory JSON."
+    ),
+    gold_sample: Path = typer.Option(
+        Path("artifacts/sample_gold_test.json"),
+        "--gold-sample",
+        help="Frozen Gold-Test sample id list (ids only, never labels/bars).",
+    ),
+    title_map: Path = typer.Option(
+        Path("artifacts/title_map_batch1.json"), "--title-map", help="Title-prior source."
+    ),
+    raw_dir: Path = typer.Option(
+        Path("data/market/raw"), "--raw-dir", help="Folder with rates_*_M5.csv exports."
+    ),
+    migrations_file: Path = typer.Option(
+        Path("config/taxonomy_migrations.yaml"),
+        "--migrations-file",
+        help="Legacy id migration table.",
+    ),
+    output_dir: Path = typer.Option(
+        Path("artifacts"), "--output-dir", help="Directory for tune_trials.jsonl / tune_best.json."
+    ),
+    max_trials: int | None = typer.Option(
+        None, "--max-trials", help="Override eval.tune_max_trials (all trials are logged)."
+    ),
+    folds: int | None = typer.Option(
+        None, "--folds", help="Override eval.tune_folds (date-blocked CV)."
+    ),
+) -> None:
+    """Dev-only grid tuning with date-blocked CV (never reads the test split)."""
+    from brooks_lab.application.evaluation import EvalPaths, load_eval_sessions
+    from brooks_lab.application.tuning import run_tuning
+    from brooks_lab.infrastructure.engine_config import load_engine_config
+    from brooks_lab.infrastructure.eval_config import load_calendar, load_eval_config, load_splits
+
+    engine_config = load_engine_config(config_file)
+    eval_config = load_eval_config(config_file)
+    calendar = load_calendar(calendar_file)
+    splits = load_splits(config_file)
+    paths = EvalPaths(
+        labels_dir=labels_dir,
+        inventory_path=inventory,
+        gold_sample_path=gold_sample,
+        title_map_path=title_map,
+        raw_dir=raw_dir,
+        migrations_path=migrations_file,
+    )
+    # Hard-coded dev split: the command has no --split option and never loads test.
+    loaded = load_eval_sessions(
+        paths,
+        "dev",
+        test_start_date=str(splits["test_start_date"]),
+        calendar=calendar,
+        core_event_kinds=eval_config.core_event_kinds,
+    )
+    payload = run_tuning(
+        engine_config,
+        eval_config,
+        loaded.sessions,
+        out_dir=output_dir,
+        max_trials=max_trials,
+        folds=folds,
+    )
+    best_raw = payload.get("best")
+    best = best_raw if isinstance(best_raw, dict) else {}
+    typer.echo(
+        f"trials={payload.get('n_trials')} folds={payload.get('folds')} "
+        f"best_overrides={best.get('overrides')} "
+        f"cv_event_f1={best.get('cv_mean_event_f1')} "
+        f"-> {output_dir / 'tune_best.json'}"
+    )
+
+
 def _parse_date(value: str) -> date:
     from datetime import date
 

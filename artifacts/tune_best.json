@@ -1,0 +1,67 @@
+{
+  "base_config_hash": "57ebad86736e6e4afd2f19df47ff69f9519da6a8d5789c315fdd1d9c7526086b",
+  "best": {
+    "config_hash": "e243a3d9551c1f58cba2dabbe3ae9f7e0a7d22135731e8556da3e4353a6b0b74",
+    "cv_mean_day_type_accuracy_eod": 0.14173,
+    "cv_mean_event_f1": 0.039328,
+    "folds": [
+      {
+        "day_type_accuracy_eod": 0.086207,
+        "day_type_macro_f1_eod": 0.032035,
+        "event_f1": 0.034273,
+        "event_precision": 0.019339,
+        "event_recall": 0.150485,
+        "fn": 175,
+        "fp": 1572,
+        "n_sessions": 58,
+        "tp": 31
+      },
+      {
+        "day_type_accuracy_eod": 0.186441,
+        "day_type_macro_f1_eod": 0.077467,
+        "event_f1": 0.049638,
+        "event_precision": 0.02847,
+        "event_recall": 0.193548,
+        "fn": 200,
+        "fp": 1638,
+        "n_sessions": 59,
+        "tp": 48
+      },
+      {
+        "day_type_accuracy_eod": 0.152542,
+        "day_type_macro_f1_eod": 0.049344,
+        "event_f1": 0.034073,
+        "event_precision": 0.019701,
+        "event_recall": 0.125954,
+        "fn": 229,
+        "fp": 1642,
+        "n_sessions": 59,
+        "tp": 33
+      }
+    ],
+    "full_dev": {
+      "day_type_accuracy_eod": 0.142045,
+      "day_type_macro_f1_eod": 0.045558,
+      "event_f1": 0.039437,
+      "event_precision": 0.022562,
+      "event_recall": 0.156425,
+      "fn": 604,
+      "fp": 4852,
+      "n_sessions": 176,
+      "tp": 112
+    },
+    "objective": "cv_mean_event_f1 (dev only)",
+    "overrides": {
+      "breakout_buffer_atr": 0.05
+    },
+    "run_id": "20261222T071557Z",
+    "trial": 6
+  },
+  "folds": 3,
+  "generated_at": "2026-12-22T07:16:10+00:00",
+  "n_trials": 10,
+  "note": "Best candidate is advisory only; config/default.yaml is not modified automatically. Test split was not read.",
+  "objective": "dev-only date-blocked CV mean event F1 at primary tolerance",
+  "run_id": "20261222T071557Z",
+  "schema_version": 1
+}

@@ -68,13 +68,13 @@ Git hooks (plan-compliance) activate with `git config core.hooksPath .githooks`
 
 ### Status (auto-generated from docs/STATUS.yaml)
 
-- **Current step:** S6 - Phase 6: Python streaming engine v0 (done)
-- **Steps done:** S0, S1, S2, S3, S4, S6
+- **Current step:** S7 - Phase 7: evaluation framework + first baseline report (done)
+- **Steps done:** S0, S1, S2, S3, S4, S6, S7
 - **Steps in progress:** S5
-- **Last gate:** green (2026-12-21): ruff ok / format ok / mypy --strict ok / pytest green / coverage 89.11% / plan-compliance ok / public-safety ok
+- **Last gate:** green (2026-12-22): ruff ok / format ok / mypy --strict ok / pytest green / coverage 89.36% / plan-compliance ok / public-safety ok
 - **Data:** 1678 unique batch-1 charts; 306 filled queue pairs (0 pending); 306 labels; gold 33
 - **Market-data coverage:** US500 CFD M5 CSV, 2020-07-22 to 2026-10-23, 394817 rows, 1619 days
-- Updated: 2026-12-21
+- Updated: 2026-12-22
 
 <!-- STATUS:END -->
 
@@ -88,9 +88,10 @@ Git hooks (plan-compliance) activate with `git config core.hooksPath .githooks`
 | `brooks extract` / `brooks extract-status` | File-exchange vision extraction |
 | `brooks title-map` | Map batch-1 filename titles to provisional day types |
 | `brooks review-queue` / `brooks review-apply` | Human review pages + apply corrections |
+| `brooks evaluate --split dev\|test` | Evaluate the engine (test is logged once per engine version) |
+| `brooks tune` | Dev-only date-blocked CV tuning; all trials logged, config never auto-edited |
 
-Later phases add: `data-check`, `attach-labels`, `coverage-probe`,
-`write-response`, `extract-batch`, `evaluate`, `tune`, `live`.
+Later phases add: `attach-labels`, `live`.
 
 ## Plan of record
 
@@ -106,6 +107,8 @@ reference; on conflicts `docs/PLAN_V2.md` wins (ADR-012).
   for named parameters; no magic constants in code).
 - `docs/PATTERN_SPEC.md` — numeric bar-based definitions for engine v0 core
   patterns, lifecycle and day-type checkpoints (taxonomy v1.3 ids only).
+- `docs/EVAL_REPORT.md` — auto-generated S7 evaluation report (dev baseline +
+  the single logged Gold-Test run; do not edit by hand).
 - `config/taxonomy.yaml` — label vocabulary, frozen v1.3 for bulk labeling
   (future ids only through ADR + `config/taxonomy_migrations.yaml`).
 - `.env` (git-ignored; see `.env.example`) — optional API keys. Core flow works

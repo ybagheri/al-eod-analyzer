@@ -1,0 +1,4910 @@
+{
+  "data": {
+    "human_core_events": 599,
+    "human_events_approximate_bar_hint": 556,
+    "human_events_unmapped": 48,
+    "n_bars_max": 78,
+    "n_bars_min": 78,
+    "n_complete_sessions": 80,
+    "n_sessions": 80,
+    "source_counts": {
+      "file": 80
+    }
+  },
+  "day_type": {
+    "baseline_majority": {
+      "checkpoints": {
+        "bar_12": {
+          "accuracy": {
+            "ci95": [
+              0.210644,
+              0.407684
+            ],
+            "insufficient": false,
+            "n": 80,
+            "value": 0.3
+          },
+          "macro_f1": 0.030769,
+          "n": 80
+        },
+        "bar_24": {
+          "accuracy": {
+            "ci95": [
+              0.210644,
+              0.407684
+            ],
+            "insufficient": false,
+            "n": 80,
+            "value": 0.3
+          },
+          "macro_f1": 0.030769,
+          "n": 80
+        },
+        "bar_36": {
+          "accuracy": {
+            "ci95": [
+              0.210644,
+              0.407684
+            ],
+            "insufficient": false,
+            "n": 80,
+            "value": 0.3
+          },
+          "macro_f1": 0.030769,
+          "n": 80
+        },
+        "eod": {
+          "accuracy": {
+            "ci95": [
+              0.210644,
+              0.407684
+            ],
+            "insufficient": false,
+            "n": 80,
+            "value": 0.3
+          },
+          "macro_f1": 0.030769,
+          "n": 80
+        }
+      },
+      "majority_day_type": "trading_range"
+    },
+    "bronze_title_prior": {
+      "checkpoints": {
+        "bar_12": {
+          "accuracy": {
+            "ci95": [
+              0.566074,
+              0.776745
+            ],
+            "insufficient": false,
+            "n": 72,
+            "value": 0.680556
+          },
+          "engine_accuracy_on_same_subset": {
+            "ci95": [
+              0.175936,
+              0.375761
+            ],
+            "insufficient": false,
+            "n": 72,
+            "value": 0.263889
+          },
+          "lift_vs_title_prior": -0.416667,
+          "macro_f1": 0.51752,
+          "n": 72
+        },
+        "bar_24": {
+          "accuracy": {
+            "ci95": [
+              0.566074,
+              0.776745
+            ],
+            "insufficient": false,
+            "n": 72,
+            "value": 0.680556
+          },
+          "engine_accuracy_on_same_subset": {
+            "ci95": [
+              0.087506,
+              0.253225
+            ],
+            "insufficient": false,
+            "n": 72,
+            "value": 0.152778
+          },
+          "lift_vs_title_prior": -0.527778,
+          "macro_f1": 0.51752,
+          "n": 72
+        },
+        "bar_36": {
+          "accuracy": {
+            "ci95": [
+              0.566074,
+              0.776745
+            ],
+            "insufficient": false,
+            "n": 72,
+            "value": 0.680556
+          },
+          "engine_accuracy_on_same_subset": {
+            "ci95": [
+              0.021814,
+              0.134322
+            ],
+            "insufficient": false,
+            "n": 72,
+            "value": 0.055556
+          },
+          "lift_vs_title_prior": -0.625,
+          "macro_f1": 0.51752,
+          "n": 72
+        },
+        "eod": {
+          "accuracy": {
+            "ci95": [
+              0.566074,
+              0.776745
+            ],
+            "insufficient": false,
+            "n": 72,
+            "value": 0.680556
+          },
+          "engine_accuracy_on_same_subset": {
+            "ci95": [
+              0.067177,
+              0.220813
+            ],
+            "insufficient": false,
+            "n": 72,
+            "value": 0.125
+          },
+          "lift_vs_title_prior": -0.555556,
+          "macro_f1": 0.51752,
+          "n": 72
+        }
+      },
+      "eod_engine_vs_title_agreement": {
+        "ci95": [
+          0.021814,
+          0.134322
+        ],
+        "insufficient": false,
+        "n": 72,
+        "value": 0.055556
+      },
+      "eod_title_vs_label_accuracy": {
+        "ci95": [
+          0.566074,
+          0.776745
+        ],
+        "insufficient": false,
+        "n": 72,
+        "value": 0.680556
+      },
+      "note": "~0.7-0.8 vs on-chart reading (vision-vs-title 0.706 on 34 comparable)"
+    },
+    "checkpoints": {
+      "bar_12": {
+        "accuracy": {
+          "ci95": [
+            0.189176,
+            0.381443
+          ],
+          "insufficient": false,
+          "n": 80,
+          "value": 0.275
+        },
+        "classes_present": 15,
+        "lift_vs_majority": -0.025,
+        "lift_vs_title_prior": -0.416667,
+        "macro_f1": 0.090568,
+        "macro_f1_ci95": [
+          0.035833,
+          0.144266
+        ],
+        "macro_f1_insufficient": false,
+        "most_confused": [
+          {
+            "count": 6,
+            "predicted": "trading_range",
+            "true": "broad_bear_channel"
+          },
+          {
+            "count": 5,
+            "predicted": "trading_range",
+            "true": "bull_trend_from_open"
+          },
+          {
+            "count": 5,
+            "predicted": "trading_range",
+            "true": "trend_reversal_to_bear"
+          },
+          {
+            "count": 4,
+            "predicted": "trading_range",
+            "true": "bull_trend_resumption"
+          },
+          {
+            "count": 4,
+            "predicted": "trading_range",
+            "true": "small_pullback_bull_trend"
+          },
+          {
+            "count": 4,
+            "predicted": "trading_range",
+            "true": "spike_and_channel_bear"
+          },
+          {
+            "count": 4,
+            "predicted": "bull_trend_from_open",
+            "true": "trading_range"
+          },
+          {
+            "count": 4,
+            "predicted": "trading_range",
+            "true": "trend_reversal_to_bull"
+          }
+        ],
+        "n": 80,
+        "n_correct": 22
+      },
+      "bar_24": {
+        "accuracy": {
+          "ci95": [
+            0.107205,
+            0.272577
+          ],
+          "insufficient": false,
+          "n": 80,
+          "value": 0.175
+        },
+        "classes_present": 15,
+        "lift_vs_majority": -0.125,
+        "lift_vs_title_prior": -0.527778,
+        "macro_f1": 0.08094,
+        "macro_f1_ci95": [
+          0.041215,
+          0.139664
+        ],
+        "macro_f1_insufficient": false,
+        "most_confused": [
+          {
+            "count": 4,
+            "predicted": "trading_range_bull_breakout",
+            "true": "bull_trend_from_open"
+          },
+          {
+            "count": 4,
+            "predicted": "bear_trending_trading_range",
+            "true": "trading_range"
+          },
+          {
+            "count": 3,
+            "predicted": "trading_range",
+            "true": "broad_bear_channel"
+          },
+          {
+            "count": 3,
+            "predicted": "trading_range_bear_breakout",
+            "true": "trading_range"
+          },
+          {
+            "count": 3,
+            "predicted": "trading_range_bull_breakout",
+            "true": "trading_range"
+          },
+          {
+            "count": 3,
+            "predicted": "trend_reversal_to_bull",
+            "true": "trading_range"
+          },
+          {
+            "count": 2,
+            "predicted": "trading_range_bear_breakout",
+            "true": "broad_bear_channel"
+          },
+          {
+            "count": 2,
+            "predicted": "trading_range_bull_breakout",
+            "true": "bull_trend_resumption"
+          }
+        ],
+        "n": 80,
+        "n_correct": 14
+      },
+      "bar_36": {
+        "accuracy": {
+          "ci95": [
+            0.026989,
+            0.138103
+          ],
+          "insufficient": false,
+          "n": 80,
+          "value": 0.0625
+        },
+        "classes_present": 15,
+        "lift_vs_majority": -0.2375,
+        "lift_vs_title_prior": -0.625,
+        "macro_f1": 0.020491,
+        "macro_f1_ci95": [
+          0.006985,
+          0.044958
+        ],
+        "macro_f1_insufficient": false,
+        "most_confused": [
+          {
+            "count": 11,
+            "predicted": "bull_trending_trading_range",
+            "true": "trading_range"
+          },
+          {
+            "count": 6,
+            "predicted": "bear_trending_trading_range",
+            "true": "broad_bear_channel"
+          },
+          {
+            "count": 6,
+            "predicted": "bull_trending_trading_range",
+            "true": "bull_trend_from_open"
+          },
+          {
+            "count": 6,
+            "predicted": "bear_trending_trading_range",
+            "true": "trading_range"
+          },
+          {
+            "count": 4,
+            "predicted": "bull_trending_trading_range",
+            "true": "bull_trend_resumption"
+          },
+          {
+            "count": 4,
+            "predicted": "bull_trending_trading_range",
+            "true": "spike_and_channel_bear"
+          },
+          {
+            "count": 3,
+            "predicted": "bull_trending_trading_range",
+            "true": "small_pullback_bull_trend"
+          },
+          {
+            "count": 3,
+            "predicted": "trading_range_bear_breakout",
+            "true": "trading_range"
+          }
+        ],
+        "n": 80,
+        "n_correct": 5
+      },
+      "eod": {
+        "accuracy": {
+          "ci95": [
+            0.078546,
+            0.229673
+          ],
+          "insufficient": false,
+          "n": 80,
+          "value": 0.1375
+        },
+        "classes_present": 15,
+        "lift_vs_majority": -0.1625,
+        "lift_vs_title_prior": -0.555556,
+        "macro_f1": 0.060809,
+        "macro_f1_ci95": [
+          0.029895,
+          0.102163
+        ],
+        "macro_f1_insufficient": false,
+        "most_confused": [
+          {
+            "count": 8,
+            "predicted": "bear_trending_trading_range",
+            "true": "trading_range"
+          },
+          {
+            "count": 7,
+            "predicted": "bull_trending_trading_range",
+            "true": "trading_range"
+          },
+          {
+            "count": 5,
+            "predicted": "bull_trending_trading_range",
+            "true": "bull_trend_from_open"
+          },
+          {
+            "count": 4,
+            "predicted": "bull_trending_trading_range",
+            "true": "bull_trend_resumption"
+          },
+          {
+            "count": 3,
+            "predicted": "bear_trending_trading_range",
+            "true": "broad_bear_channel"
+          },
+          {
+            "count": 3,
+            "predicted": "bull_trending_trading_range",
+            "true": "spike_and_channel_bear"
+          },
+          {
+            "count": 3,
+            "predicted": "bear_trending_trading_range",
+            "true": "trend_reversal_to_bear"
+          },
+          {
+            "count": 2,
+            "predicted": "bear_trending_trading_range",
+            "true": "bear_trend_from_open"
+          }
+        ],
+        "n": 80,
+        "n_correct": 11
+      }
+    },
+    "flip_rate": {
+      "changed_at_least_once": 1.0,
+      "fraction_engine_flips": 1.0,
+      "mean_class_changes": 1.95,
+      "mean_engine_flip_count": 2.1875,
+      "n_sessions": 80
+    }
+  },
+  "engine_config_hash": "57ebad86736e6e4afd2f19df47ff69f9519da6a8d5789c315fdd1d9c7526086b",
+  "engine_version": "S6-engine-v0",
+  "eval_config": {
+    "bootstrap_iterations": 200,
+    "bronze_noise_ceiling": "~0.7-0.8 vs on-chart reading (vision-vs-title 0.706 on 34 comparable)",
+    "checkpoints": [
+      "bar_12",
+      "bar_24",
+      "bar_36",
+      "eod"
+    ],
+    "core_event_kinds": [
+      "trading_range_begin",
+      "trading_range_end",
+      "spike",
+      "channel",
+      "wedge",
+      "double_top",
+      "double_bottom",
+      "major_trend_reversal",
+      "failed_breakout",
+      "measured_move",
+      "trend_line_break",
+      "major_bull_surprise",
+      "major_bear_surprise",
+      "h1",
+      "h2",
+      "l1",
+      "l2"
+    ],
+    "min_n": 15,
+    "seed": 20261222,
+    "tolerance_bars": 5,
+    "tolerances": [
+      1,
+      3,
+      5
+    ],
+    "tune_folds": 3,
+    "tune_grid": [
+      {
+        "swing_confirm_bars": 1
+      },
+      {
+        "swing_confirm_bars": 3
+      },
+      {
+        "channel_min_overlap_pct": 40.0
+      },
+      {
+        "channel_min_overlap_pct": 60.0
+      },
+      {
+        "range_overlap_pct": 50.0
+      },
+      {
+        "range_overlap_pct": 70.0
+      },
+      {
+        "breakout_buffer_atr": 0.05
+      },
+      {
+        "breakout_buffer_atr": 0.2
+      },
+      {
+        "pattern_timeout_bars": 8
+      },
+      {
+        "pattern_timeout_bars": 16
+      }
+    ],
+    "tune_max_trials": 10
+  },
+  "events": {
+    "baseline_majority_day_type": "trading_range",
+    "flip_rate": {
+      "confirmed_flip_rate": 0.0,
+      "flip_rate": 0.0,
+      "n_confirmed": 2255,
+      "n_invalidated": 509,
+      "n_labels": 2840,
+      "n_provisional": 76,
+      "n_with_flip": 0,
+      "provisional_to_confirmed_rate": 0.815847
+    },
+    "per_kind": {
+      "channel": {
+        "direction_agreement": {
+          "ci95": null,
+          "insufficient": true,
+          "n": 0,
+          "value": 0.0
+        },
+        "f1": 0.0,
+        "f1_ci95": [
+          0.0,
+          0.0
+        ],
+        "fn": 74,
+        "fp": 3,
+        "insufficient": false,
+        "latency": {
+          "insufficient": true,
+          "mean": null,
+          "median": null,
+          "n": 0,
+          "p25": null,
+          "p75": null
+        },
+        "precision": {
+          "ci95": [
+            0.0,
+            0.561506
+          ],
+          "insufficient": true,
+          "n": 3,
+          "value": 0.0
+        },
+        "predicted": 3,
+        "recall": {
+          "ci95": [
+            0.0,
+            0.049352
+          ],
+          "insufficient": false,
+          "n": 74,
+          "value": 0.0
+        },
+        "support": 74,
+        "tp": 0
+      },
+      "double_bottom": {
+        "direction_agreement": {
+          "ci95": [
+            0.438494,
+            1.0
+          ],
+          "insufficient": true,
+          "n": 3,
+          "value": 1.0
+        },
+        "f1": 0.04918,
+        "f1_ci95": [
+          0.0,
+          0.106195
+        ],
+        "fn": 85,
+        "fp": 31,
+        "insufficient": false,
+        "latency": {
+          "insufficient": true,
+          "mean": 1.3333,
+          "median": 1,
+          "n": 3,
+          "p25": 0.0,
+          "p75": 2.5
+        },
+        "precision": {
+          "ci95": [
+            0.030465,
+            0.229608
+          ],
+          "insufficient": false,
+          "n": 34,
+          "value": 0.088235
+        },
+        "predicted": 34,
+        "recall": {
+          "ci95": [
+            0.011661,
+            0.095498
+          ],
+          "insufficient": false,
+          "n": 88,
+          "value": 0.034091
+        },
+        "support": 88,
+        "tp": 3
+      },
+      "double_top": {
+        "direction_agreement": {
+          "ci95": [
+            0.609657,
+            1.0
+          ],
+          "insufficient": true,
+          "n": 6,
+          "value": 1.0
+        },
+        "f1": 0.101695,
+        "f1_ci95": [
+          0.040384,
+          0.170751
+        ],
+        "fn": 71,
+        "fp": 35,
+        "insufficient": false,
+        "latency": {
+          "insufficient": true,
+          "mean": 0,
+          "median": 0.5,
+          "n": 6,
+          "p25": -1.5,
+          "p75": 1.0
+        },
+        "precision": {
+          "ci95": [
+            0.068842,
+            0.284438
+          ],
+          "insufficient": false,
+          "n": 41,
+          "value": 0.146341
+        },
+        "predicted": 41,
+        "recall": {
+          "ci95": [
+            0.0362,
+            0.159758
+          ],
+          "insufficient": false,
+          "n": 77,
+          "value": 0.077922
+        },
+        "support": 77,
+        "tp": 6
+      },
+      "failed_breakout": {
+        "direction_agreement": {
+          "ci95": [
+            0.198242,
+            0.642536
+          ],
+          "insufficient": false,
+          "n": 15,
+          "value": 0.4
+        },
+        "f1": 0.15625,
+        "f1_ci95": [
+          0.077708,
+          0.248849
+        ],
+        "fn": 49,
+        "fp": 113,
+        "insufficient": false,
+        "latency": {
+          "insufficient": false,
+          "mean": 0.9333,
+          "median": 2,
+          "n": 15,
+          "p25": -2.0,
+          "p75": 3.5
+        },
+        "precision": {
+          "ci95": [
+            0.072316,
+            0.184368
+          ],
+          "insufficient": false,
+          "n": 128,
+          "value": 0.117188
+        },
+        "predicted": 128,
+        "recall": {
+          "ci95": [
+            0.147498,
+            0.351335
+          ],
+          "insufficient": false,
+          "n": 64,
+          "value": 0.234375
+        },
+        "support": 64,
+        "tp": 15
+      },
+      "h1": {
+        "direction_agreement": {
+          "ci95": null,
+          "insufficient": true,
+          "n": 0,
+          "value": 0.0
+        },
+        "f1": 0.0,
+        "f1_ci95": [
+          0.0,
+          0.0
+        ],
+        "fn": 1,
+        "fp": 69,
+        "insufficient": false,
+        "latency": {
+          "insufficient": true,
+          "mean": null,
+          "median": null,
+          "n": 0,
+          "p25": null,
+          "p75": null
+        },
+        "precision": {
+          "ci95": [
+            0.0,
+            0.052739
+          ],
+          "insufficient": false,
+          "n": 69,
+          "value": 0.0
+        },
+        "predicted": 69,
+        "recall": {
+          "ci95": [
+            0.0,
+            0.793457
+          ],
+          "insufficient": true,
+          "n": 1,
+          "value": 0.0
+        },
+        "support": 1,
+        "tp": 0
+      },
+      "h2": {
+        "direction_agreement": {
+          "ci95": null,
+          "insufficient": true,
+          "n": 0,
+          "value": 0.0
+        },
+        "f1": 0.0,
+        "f1_ci95": [
+          0.0,
+          0.0
+        ],
+        "fn": 8,
+        "fp": 25,
+        "insufficient": false,
+        "latency": {
+          "insufficient": true,
+          "mean": null,
+          "median": null,
+          "n": 0,
+          "p25": null,
+          "p75": null
+        },
+        "precision": {
+          "ci95": [
+            0.0,
+            0.133196
+          ],
+          "insufficient": false,
+          "n": 25,
+          "value": 0.0
+        },
+        "predicted": 25,
+        "recall": {
+          "ci95": [
+            0.0,
+            0.324416
+          ],
+          "insufficient": true,
+          "n": 8,
+          "value": 0.0
+        },
+        "support": 8,
+        "tp": 0
+      },
+      "l1": {
+        "direction_agreement": {
+          "ci95": null,
+          "insufficient": true,
+          "n": 0,
+          "value": 0.0
+        },
+        "f1": 0.0,
+        "f1_ci95": [
+          0.0,
+          0.0
+        ],
+        "fn": 0,
+        "fp": 55,
+        "insufficient": false,
+        "latency": {
+          "insufficient": true,
+          "mean": null,
+          "median": null,
+          "n": 0,
+          "p25": null,
+          "p75": null
+        },
+        "precision": {
+          "ci95": [
+            0.0,
+            0.065287
+          ],
+          "insufficient": false,
+          "n": 55,
+          "value": 0.0
+        },
+        "predicted": 55,
+        "recall": {
+          "ci95": null,
+          "insufficient": true,
+          "n": 0,
+          "value": 0.0
+        },
+        "support": 0,
+        "tp": 0
+      },
+      "l2": {
+        "direction_agreement": {
+          "ci95": [
+            0.206543,
+            1.0
+          ],
+          "insufficient": true,
+          "n": 1,
+          "value": 1.0
+        },
+        "f1": 0.090909,
+        "f1_ci95": [
+          0.0,
+          0.26087
+        ],
+        "fn": 1,
+        "fp": 19,
+        "insufficient": false,
+        "latency": {
+          "insufficient": true,
+          "mean": 4,
+          "median": 4,
+          "n": 1,
+          "p25": 4,
+          "p75": 4
+        },
+        "precision": {
+          "ci95": [
+            0.008881,
+            0.236136
+          ],
+          "insufficient": false,
+          "n": 20,
+          "value": 0.05
+        },
+        "predicted": 20,
+        "recall": {
+          "ci95": [
+            0.094529,
+            0.905471
+          ],
+          "insufficient": true,
+          "n": 2,
+          "value": 0.5
+        },
+        "support": 2,
+        "tp": 1
+      },
+      "major_bear_surprise": {
+        "direction_agreement": {
+          "ci95": null,
+          "insufficient": true,
+          "n": 0,
+          "value": 0.0
+        },
+        "f1": 0.0,
+        "f1_ci95": [
+          0.0,
+          0.0
+        ],
+        "fn": 2,
+        "fp": 10,
+        "insufficient": true,
+        "latency": {
+          "insufficient": true,
+          "mean": null,
+          "median": null,
+          "n": 0,
+          "p25": null,
+          "p75": null
+        },
+        "precision": {
+          "ci95": [
+            0.0,
+            0.27754
+          ],
+          "insufficient": true,
+          "n": 10,
+          "value": 0.0
+        },
+        "predicted": 10,
+        "recall": {
+          "ci95": [
+            0.0,
+            0.657628
+          ],
+          "insufficient": true,
+          "n": 2,
+          "value": 0.0
+        },
+        "support": 2,
+        "tp": 0
+      },
+      "major_bull_surprise": {
+        "direction_agreement": {
+          "ci95": [
+            0.206543,
+            1.0
+          ],
+          "insufficient": true,
+          "n": 1,
+          "value": 1.0
+        },
+        "f1": 0.111111,
+        "f1_ci95": [
+          0.0,
+          0.352941
+        ],
+        "fn": 2,
+        "fp": 14,
+        "insufficient": false,
+        "latency": {
+          "insufficient": true,
+          "mean": -1,
+          "median": -1,
+          "n": 1,
+          "p25": -1,
+          "p75": -1
+        },
+        "precision": {
+          "ci95": [
+            0.011867,
+            0.298171
+          ],
+          "insufficient": false,
+          "n": 15,
+          "value": 0.066667
+        },
+        "predicted": 15,
+        "recall": {
+          "ci95": [
+            0.06149,
+            0.792345
+          ],
+          "insufficient": true,
+          "n": 3,
+          "value": 0.333333
+        },
+        "support": 3,
+        "tp": 1
+      },
+      "major_trend_reversal": {
+        "direction_agreement": {
+          "ci95": [
+            0.207655,
+            0.93851
+          ],
+          "insufficient": true,
+          "n": 3,
+          "value": 0.666667
+        },
+        "f1": 0.032967,
+        "f1_ci95": [
+          0.0,
+          0.073301
+        ],
+        "fn": 8,
+        "fp": 168,
+        "insufficient": false,
+        "latency": {
+          "insufficient": true,
+          "mean": -0.6667,
+          "median": 0,
+          "n": 3,
+          "p25": -2.5,
+          "p75": 1.5
+        },
+        "precision": {
+          "ci95": [
+            0.005984,
+            0.050305
+          ],
+          "insufficient": false,
+          "n": 171,
+          "value": 0.017544
+        },
+        "predicted": 171,
+        "recall": {
+          "ci95": [
+            0.097459,
+            0.56565
+          ],
+          "insufficient": true,
+          "n": 11,
+          "value": 0.272727
+        },
+        "support": 11,
+        "tp": 3
+      },
+      "measured_move": {
+        "direction_agreement": {
+          "ci95": [
+            0.387462,
+            0.67944
+          ],
+          "insufficient": false,
+          "n": 41,
+          "value": 0.536585
+        },
+        "f1": 0.081028,
+        "f1_ci95": [
+          0.058203,
+          0.099878
+        ],
+        "fn": 28,
+        "fp": 902,
+        "insufficient": false,
+        "latency": {
+          "insufficient": false,
+          "mean": -0.122,
+          "median": 0,
+          "n": 41,
+          "p25": -2.0,
+          "p75": 1.0
+        },
+        "precision": {
+          "ci95": [
+            0.032209,
+            0.058452
+          ],
+          "insufficient": false,
+          "n": 943,
+          "value": 0.043478
+        },
+        "predicted": 943,
+        "recall": {
+          "ci95": [
+            0.476357,
+            0.702113
+          ],
+          "insufficient": false,
+          "n": 69,
+          "value": 0.594203
+        },
+        "support": 69,
+        "tp": 41
+      },
+      "spike": {
+        "direction_agreement": {
+          "ci95": null,
+          "insufficient": true,
+          "n": 0,
+          "value": 0.0
+        },
+        "f1": 0.0,
+        "f1_ci95": [
+          0.0,
+          0.0
+        ],
+        "fn": 20,
+        "fp": 3,
+        "insufficient": false,
+        "latency": {
+          "insufficient": true,
+          "mean": null,
+          "median": null,
+          "n": 0,
+          "p25": null,
+          "p75": null
+        },
+        "precision": {
+          "ci95": [
+            0.0,
+            0.561506
+          ],
+          "insufficient": true,
+          "n": 3,
+          "value": 0.0
+        },
+        "predicted": 3,
+        "recall": {
+          "ci95": [
+            0.0,
+            0.16113
+          ],
+          "insufficient": false,
+          "n": 20,
+          "value": 0.0
+        },
+        "support": 20,
+        "tp": 0
+      },
+      "trading_range_begin": {
+        "direction_agreement": {
+          "ci95": [
+            0.74116,
+            1.0
+          ],
+          "insufficient": true,
+          "n": 11,
+          "value": 1.0
+        },
+        "f1": 0.09322,
+        "f1_ci95": [
+          0.056665,
+          0.133346
+        ],
+        "fn": 25,
+        "fp": 189,
+        "insufficient": false,
+        "latency": {
+          "insufficient": true,
+          "mean": 0.7273,
+          "median": 2,
+          "n": 11,
+          "p25": -4.0,
+          "p75": 4.0
+        },
+        "precision": {
+          "ci95": [
+            0.030985,
+            0.095788
+          ],
+          "insufficient": false,
+          "n": 200,
+          "value": 0.055
+        },
+        "predicted": 200,
+        "recall": {
+          "ci95": [
+            0.180043,
+            0.468566
+          ],
+          "insufficient": false,
+          "n": 36,
+          "value": 0.305556
+        },
+        "support": 36,
+        "tp": 11
+      },
+      "trading_range_end": {
+        "direction_agreement": {
+          "ci95": [
+            0.016232,
+            0.377365
+          ],
+          "insufficient": true,
+          "n": 11,
+          "value": 0.090909
+        },
+        "f1": 0.118919,
+        "f1_ci95": [
+          0.058391,
+          0.177953
+        ],
+        "fn": 23,
+        "fp": 140,
+        "insufficient": false,
+        "latency": {
+          "insufficient": true,
+          "mean": 2.1818,
+          "median": 2,
+          "n": 11,
+          "p25": 1.0,
+          "p75": 4.5
+        },
+        "precision": {
+          "ci95": [
+            0.041161,
+            0.12573
+          ],
+          "insufficient": false,
+          "n": 151,
+          "value": 0.072848
+        },
+        "predicted": 151,
+        "recall": {
+          "ci95": [
+            0.191315,
+            0.491574
+          ],
+          "insufficient": false,
+          "n": 34,
+          "value": 0.323529
+        },
+        "support": 34,
+        "tp": 11
+      },
+      "trend_line_break": {
+        "direction_agreement": {
+          "ci95": [
+            0.375528,
+            0.963777
+          ],
+          "insufficient": true,
+          "n": 5,
+          "value": 0.8
+        },
+        "f1": 0.026882,
+        "f1_ci95": [
+          0.005568,
+          0.050317
+        ],
+        "fn": 2,
+        "fp": 360,
+        "insufficient": false,
+        "latency": {
+          "insufficient": true,
+          "mean": -0.2,
+          "median": -1,
+          "n": 5,
+          "p25": -2.0,
+          "p75": 0.0
+        },
+        "precision": {
+          "ci95": [
+            0.005865,
+            0.031662
+          ],
+          "insufficient": false,
+          "n": 365,
+          "value": 0.013699
+        },
+        "predicted": 365,
+        "recall": {
+          "ci95": [
+            0.358929,
+            0.917783
+          ],
+          "insufficient": true,
+          "n": 7,
+          "value": 0.714286
+        },
+        "support": 7,
+        "tp": 5
+      },
+      "wedge": {
+        "direction_agreement": {
+          "ci95": [
+            0.094529,
+            0.905471
+          ],
+          "insufficient": true,
+          "n": 2,
+          "value": 0.5
+        },
+        "f1": 0.032,
+        "f1_ci95": [
+          0.0,
+          0.080837
+        ],
+        "fn": 101,
+        "fp": 20,
+        "insufficient": false,
+        "latency": {
+          "insufficient": true,
+          "mean": -4.5,
+          "median": -4.5,
+          "n": 2,
+          "p25": -4.75,
+          "p75": -4.25
+        },
+        "precision": {
+          "ci95": [
+            0.025295,
+            0.278154
+          ],
+          "insufficient": false,
+          "n": 22,
+          "value": 0.090909
+        },
+        "predicted": 22,
+        "recall": {
+          "ci95": [
+            0.005341,
+            0.068054
+          ],
+          "insufficient": false,
+          "n": 103,
+          "value": 0.019417
+        },
+        "support": 103,
+        "tp": 2
+      }
+    },
+    "primary": {
+      "false_positives_per_day": {
+        "days_with_fp": 80,
+        "fp_per_day": 26.95,
+        "fraction_days_with_fp": 1.0,
+        "n_sessions": 80,
+        "total_fp": 2156
+      },
+      "lift_over_random_timing_f1": -0.135966,
+      "overall": {
+        "direction_agreement": {
+          "ci95": [
+            0.487396,
+            0.677907
+          ],
+          "insufficient": false,
+          "n": 99,
+          "value": 0.585859
+        },
+        "f1": 0.069376,
+        "f1_ci95": [
+          0.056454,
+          0.08129
+        ],
+        "fn": 500,
+        "fp": 2156,
+        "insufficient": false,
+        "latency": {
+          "insufficient": false,
+          "mean": 0.3636,
+          "median": 0,
+          "n": 99,
+          "p25": -2.0,
+          "p75": 3.0
+        },
+        "precision": {
+          "ci95": [
+            0.036194,
+            0.053163
+          ],
+          "insufficient": false,
+          "n": 2255,
+          "value": 0.043902
+        },
+        "predicted": 2255,
+        "recall": {
+          "ci95": [
+            0.137681,
+            0.197135
+          ],
+          "insufficient": false,
+          "n": 599,
+          "value": 0.165275
+        },
+        "support": 599,
+        "tp": 99
+      },
+      "per_kind": {
+        "channel": {
+          "direction_agreement": {
+            "ci95": null,
+            "insufficient": true,
+            "n": 0,
+            "value": 0.0
+          },
+          "f1": 0.0,
+          "f1_ci95": [
+            0.0,
+            0.0
+          ],
+          "fn": 74,
+          "fp": 3,
+          "insufficient": false,
+          "latency": {
+            "insufficient": true,
+            "mean": null,
+            "median": null,
+            "n": 0,
+            "p25": null,
+            "p75": null
+          },
+          "precision": {
+            "ci95": [
+              0.0,
+              0.561506
+            ],
+            "insufficient": true,
+            "n": 3,
+            "value": 0.0
+          },
+          "predicted": 3,
+          "recall": {
+            "ci95": [
+              0.0,
+              0.049352
+            ],
+            "insufficient": false,
+            "n": 74,
+            "value": 0.0
+          },
+          "support": 74,
+          "tp": 0
+        },
+        "double_bottom": {
+          "direction_agreement": {
+            "ci95": [
+              0.438494,
+              1.0
+            ],
+            "insufficient": true,
+            "n": 3,
+            "value": 1.0
+          },
+          "f1": 0.04918,
+          "f1_ci95": [
+            0.0,
+            0.106195
+          ],
+          "fn": 85,
+          "fp": 31,
+          "insufficient": false,
+          "latency": {
+            "insufficient": true,
+            "mean": 1.3333,
+            "median": 1,
+            "n": 3,
+            "p25": 0.0,
+            "p75": 2.5
+          },
+          "precision": {
+            "ci95": [
+              0.030465,
+              0.229608
+            ],
+            "insufficient": false,
+            "n": 34,
+            "value": 0.088235
+          },
+          "predicted": 34,
+          "recall": {
+            "ci95": [
+              0.011661,
+              0.095498
+            ],
+            "insufficient": false,
+            "n": 88,
+            "value": 0.034091
+          },
+          "support": 88,
+          "tp": 3
+        },
+        "double_top": {
+          "direction_agreement": {
+            "ci95": [
+              0.609657,
+              1.0
+            ],
+            "insufficient": true,
+            "n": 6,
+            "value": 1.0
+          },
+          "f1": 0.101695,
+          "f1_ci95": [
+            0.040384,
+            0.170751
+          ],
+          "fn": 71,
+          "fp": 35,
+          "insufficient": false,
+          "latency": {
+            "insufficient": true,
+            "mean": 0,
+            "median": 0.5,
+            "n": 6,
+            "p25": -1.5,
+            "p75": 1.0
+          },
+          "precision": {
+            "ci95": [
+              0.068842,
+              0.284438
+            ],
+            "insufficient": false,
+            "n": 41,
+            "value": 0.146341
+          },
+          "predicted": 41,
+          "recall": {
+            "ci95": [
+              0.0362,
+              0.159758
+            ],
+            "insufficient": false,
+            "n": 77,
+            "value": 0.077922
+          },
+          "support": 77,
+          "tp": 6
+        },
+        "failed_breakout": {
+          "direction_agreement": {
+            "ci95": [
+              0.198242,
+              0.642536
+            ],
+            "insufficient": false,
+            "n": 15,
+            "value": 0.4
+          },
+          "f1": 0.15625,
+          "f1_ci95": [
+            0.077708,
+            0.248849
+          ],
+          "fn": 49,
+          "fp": 113,
+          "insufficient": false,
+          "latency": {
+            "insufficient": false,
+            "mean": 0.9333,
+            "median": 2,
+            "n": 15,
+            "p25": -2.0,
+            "p75": 3.5
+          },
+          "precision": {
+            "ci95": [
+              0.072316,
+              0.184368
+            ],
+            "insufficient": false,
+            "n": 128,
+            "value": 0.117188
+          },
+          "predicted": 128,
+          "recall": {
+            "ci95": [
+              0.147498,
+              0.351335
+            ],
+            "insufficient": false,
+            "n": 64,
+            "value": 0.234375
+          },
+          "support": 64,
+          "tp": 15
+        },
+        "h1": {
+          "direction_agreement": {
+            "ci95": null,
+            "insufficient": true,
+            "n": 0,
+            "value": 0.0
+          },
+          "f1": 0.0,
+          "f1_ci95": [
+            0.0,
+            0.0
+          ],
+          "fn": 1,
+          "fp": 69,
+          "insufficient": false,
+          "latency": {
+            "insufficient": true,
+            "mean": null,
+            "median": null,
+            "n": 0,
+            "p25": null,
+            "p75": null
+          },
+          "precision": {
+            "ci95": [
+              0.0,
+              0.052739
+            ],
+            "insufficient": false,
+            "n": 69,
+            "value": 0.0
+          },
+          "predicted": 69,
+          "recall": {
+            "ci95": [
+              0.0,
+              0.793457
+            ],
+            "insufficient": true,
+            "n": 1,
+            "value": 0.0
+          },
+          "support": 1,
+          "tp": 0
+        },
+        "h2": {
+          "direction_agreement": {
+            "ci95": null,
+            "insufficient": true,
+            "n": 0,
+            "value": 0.0
+          },
+          "f1": 0.0,
+          "f1_ci95": [
+            0.0,
+            0.0
+          ],
+          "fn": 8,
+          "fp": 25,
+          "insufficient": false,
+          "latency": {
+            "insufficient": true,
+            "mean": null,
+            "median": null,
+            "n": 0,
+            "p25": null,
+            "p75": null
+          },
+          "precision": {
+            "ci95": [
+              0.0,
+              0.133196
+            ],
+            "insufficient": false,
+            "n": 25,
+            "value": 0.0
+          },
+          "predicted": 25,
+          "recall": {
+            "ci95": [
+              0.0,
+              0.324416
+            ],
+            "insufficient": true,
+            "n": 8,
+            "value": 0.0
+          },
+          "support": 8,
+          "tp": 0
+        },
+        "l1": {
+          "direction_agreement": {
+            "ci95": null,
+            "insufficient": true,
+            "n": 0,
+            "value": 0.0
+          },
+          "f1": 0.0,
+          "f1_ci95": [
+            0.0,
+            0.0
+          ],
+          "fn": 0,
+          "fp": 55,
+          "insufficient": false,
+          "latency": {
+            "insufficient": true,
+            "mean": null,
+            "median": null,
+            "n": 0,
+            "p25": null,
+            "p75": null
+          },
+          "precision": {
+            "ci95": [
+              0.0,
+              0.065287
+            ],
+            "insufficient": false,
+            "n": 55,
+            "value": 0.0
+          },
+          "predicted": 55,
+          "recall": {
+            "ci95": null,
+            "insufficient": true,
+            "n": 0,
+            "value": 0.0
+          },
+          "support": 0,
+          "tp": 0
+        },
+        "l2": {
+          "direction_agreement": {
+            "ci95": [
+              0.206543,
+              1.0
+            ],
+            "insufficient": true,
+            "n": 1,
+            "value": 1.0
+          },
+          "f1": 0.090909,
+          "f1_ci95": [
+            0.0,
+            0.26087
+          ],
+          "fn": 1,
+          "fp": 19,
+          "insufficient": false,
+          "latency": {
+            "insufficient": true,
+            "mean": 4,
+            "median": 4,
+            "n": 1,
+            "p25": 4,
+            "p75": 4
+          },
+          "precision": {
+            "ci95": [
+              0.008881,
+              0.236136
+            ],
+            "insufficient": false,
+            "n": 20,
+            "value": 0.05
+          },
+          "predicted": 20,
+          "recall": {
+            "ci95": [
+              0.094529,
+              0.905471
+            ],
+            "insufficient": true,
+            "n": 2,
+            "value": 0.5
+          },
+          "support": 2,
+          "tp": 1
+        },
+        "major_bear_surprise": {
+          "direction_agreement": {
+            "ci95": null,
+            "insufficient": true,
+            "n": 0,
+            "value": 0.0
+          },
+          "f1": 0.0,
+          "f1_ci95": [
+            0.0,
+            0.0
+          ],
+          "fn": 2,
+          "fp": 10,
+          "insufficient": true,
+          "latency": {
+            "insufficient": true,
+            "mean": null,
+            "median": null,
+            "n": 0,
+            "p25": null,
+            "p75": null
+          },
+          "precision": {
+            "ci95": [
+              0.0,
+              0.27754
+            ],
+            "insufficient": true,
+            "n": 10,
+            "value": 0.0
+          },
+          "predicted": 10,
+          "recall": {
+            "ci95": [
+              0.0,
+              0.657628
+            ],
+            "insufficient": true,
+            "n": 2,
+            "value": 0.0
+          },
+          "support": 2,
+          "tp": 0
+        },
+        "major_bull_surprise": {
+          "direction_agreement": {
+            "ci95": [
+              0.206543,
+              1.0
+            ],
+            "insufficient": true,
+            "n": 1,
+            "value": 1.0
+          },
+          "f1": 0.111111,
+          "f1_ci95": [
+            0.0,
+            0.352941
+          ],
+          "fn": 2,
+          "fp": 14,
+          "insufficient": false,
+          "latency": {
+            "insufficient": true,
+            "mean": -1,
+            "median": -1,
+            "n": 1,
+            "p25": -1,
+            "p75": -1
+          },
+          "precision": {
+            "ci95": [
+              0.011867,
+              0.298171
+            ],
+            "insufficient": false,
+            "n": 15,
+            "value": 0.066667
+          },
+          "predicted": 15,
+          "recall": {
+            "ci95": [
+              0.06149,
+              0.792345
+            ],
+            "insufficient": true,
+            "n": 3,
+            "value": 0.333333
+          },
+          "support": 3,
+          "tp": 1
+        },
+        "major_trend_reversal": {
+          "direction_agreement": {
+            "ci95": [
+              0.207655,
+              0.93851
+            ],
+            "insufficient": true,
+            "n": 3,
+            "value": 0.666667
+          },
+          "f1": 0.032967,
+          "f1_ci95": [
+            0.0,
+            0.073301
+          ],
+          "fn": 8,
+          "fp": 168,
+          "insufficient": false,
+          "latency": {
+            "insufficient": true,
+            "mean": -0.6667,
+            "median": 0,
+            "n": 3,
+            "p25": -2.5,
+            "p75": 1.5
+          },
+          "precision": {
+            "ci95": [
+              0.005984,
+              0.050305
+            ],
+            "insufficient": false,
+            "n": 171,
+            "value": 0.017544
+          },
+          "predicted": 171,
+          "recall": {
+            "ci95": [
+              0.097459,
+              0.56565
+            ],
+            "insufficient": true,
+            "n": 11,
+            "value": 0.272727
+          },
+          "support": 11,
+          "tp": 3
+        },
+        "measured_move": {
+          "direction_agreement": {
+            "ci95": [
+              0.387462,
+              0.67944
+            ],
+            "insufficient": false,
+            "n": 41,
+            "value": 0.536585
+          },
+          "f1": 0.081028,
+          "f1_ci95": [
+            0.058203,
+            0.099878
+          ],
+          "fn": 28,
+          "fp": 902,
+          "insufficient": false,
+          "latency": {
+            "insufficient": false,
+            "mean": -0.122,
+            "median": 0,
+            "n": 41,
+            "p25": -2.0,
+            "p75": 1.0
+          },
+          "precision": {
+            "ci95": [
+              0.032209,
+              0.058452
+            ],
+            "insufficient": false,
+            "n": 943,
+            "value": 0.043478
+          },
+          "predicted": 943,
+          "recall": {
+            "ci95": [
+              0.476357,
+              0.702113
+            ],
+            "insufficient": false,
+            "n": 69,
+            "value": 0.594203
+          },
+          "support": 69,
+          "tp": 41
+        },
+        "spike": {
+          "direction_agreement": {
+            "ci95": null,
+            "insufficient": true,
+            "n": 0,
+            "value": 0.0
+          },
+          "f1": 0.0,
+          "f1_ci95": [
+            0.0,
+            0.0
+          ],
+          "fn": 20,
+          "fp": 3,
+          "insufficient": false,
+          "latency": {
+            "insufficient": true,
+            "mean": null,
+            "median": null,
+            "n": 0,
+            "p25": null,
+            "p75": null
+          },
+          "precision": {
+            "ci95": [
+              0.0,
+              0.561506
+            ],
+            "insufficient": true,
+            "n": 3,
+            "value": 0.0
+          },
+          "predicted": 3,
+          "recall": {
+            "ci95": [
+              0.0,
+              0.16113
+            ],
+            "insufficient": false,
+            "n": 20,
+            "value": 0.0
+          },
+          "support": 20,
+          "tp": 0
+        },
+        "trading_range_begin": {
+          "direction_agreement": {
+            "ci95": [
+              0.74116,
+              1.0
+            ],
+            "insufficient": true,
+            "n": 11,
+            "value": 1.0
+          },
+          "f1": 0.09322,
+          "f1_ci95": [
+            0.056665,
+            0.133346
+          ],
+          "fn": 25,
+          "fp": 189,
+          "insufficient": false,
+          "latency": {
+            "insufficient": true,
+            "mean": 0.7273,
+            "median": 2,
+            "n": 11,
+            "p25": -4.0,
+            "p75": 4.0
+          },
+          "precision": {
+            "ci95": [
+              0.030985,
+              0.095788
+            ],
+            "insufficient": false,
+            "n": 200,
+            "value": 0.055
+          },
+          "predicted": 200,
+          "recall": {
+            "ci95": [
+              0.180043,
+              0.468566
+            ],
+            "insufficient": false,
+            "n": 36,
+            "value": 0.305556
+          },
+          "support": 36,
+          "tp": 11
+        },
+        "trading_range_end": {
+          "direction_agreement": {
+            "ci95": [
+              0.016232,
+              0.377365
+            ],
+            "insufficient": true,
+            "n": 11,
+            "value": 0.090909
+          },
+          "f1": 0.118919,
+          "f1_ci95": [
+            0.058391,
+            0.177953
+          ],
+          "fn": 23,
+          "fp": 140,
+          "insufficient": false,
+          "latency": {
+            "insufficient": true,
+            "mean": 2.1818,
+            "median": 2,
+            "n": 11,
+            "p25": 1.0,
+            "p75": 4.5
+          },
+          "precision": {
+            "ci95": [
+              0.041161,
+              0.12573
+            ],
+            "insufficient": false,
+            "n": 151,
+            "value": 0.072848
+          },
+          "predicted": 151,
+          "recall": {
+            "ci95": [
+              0.191315,
+              0.491574
+            ],
+            "insufficient": false,
+            "n": 34,
+            "value": 0.323529
+          },
+          "support": 34,
+          "tp": 11
+        },
+        "trend_line_break": {
+          "direction_agreement": {
+            "ci95": [
+              0.375528,
+              0.963777
+            ],
+            "insufficient": true,
+            "n": 5,
+            "value": 0.8
+          },
+          "f1": 0.026882,
+          "f1_ci95": [
+            0.005568,
+            0.050317
+          ],
+          "fn": 2,
+          "fp": 360,
+          "insufficient": false,
+          "latency": {
+            "insufficient": true,
+            "mean": -0.2,
+            "median": -1,
+            "n": 5,
+            "p25": -2.0,
+            "p75": 0.0
+          },
+          "precision": {
+            "ci95": [
+              0.005865,
+              0.031662
+            ],
+            "insufficient": false,
+            "n": 365,
+            "value": 0.013699
+          },
+          "predicted": 365,
+          "recall": {
+            "ci95": [
+              0.358929,
+              0.917783
+            ],
+            "insufficient": true,
+            "n": 7,
+            "value": 0.714286
+          },
+          "support": 7,
+          "tp": 5
+        },
+        "wedge": {
+          "direction_agreement": {
+            "ci95": [
+              0.094529,
+              0.905471
+            ],
+            "insufficient": true,
+            "n": 2,
+            "value": 0.5
+          },
+          "f1": 0.032,
+          "f1_ci95": [
+            0.0,
+            0.080837
+          ],
+          "fn": 101,
+          "fp": 20,
+          "insufficient": false,
+          "latency": {
+            "insufficient": true,
+            "mean": -4.5,
+            "median": -4.5,
+            "n": 2,
+            "p25": -4.75,
+            "p75": -4.25
+          },
+          "precision": {
+            "ci95": [
+              0.025295,
+              0.278154
+            ],
+            "insufficient": false,
+            "n": 22,
+            "value": 0.090909
+          },
+          "predicted": 22,
+          "recall": {
+            "ci95": [
+              0.005341,
+              0.068054
+            ],
+            "insufficient": false,
+            "n": 103,
+            "value": 0.019417
+          },
+          "support": 103,
+          "tp": 2
+        }
+      }
+    },
+    "primary_tolerance": 5,
+    "random_timing_baseline": {
+      "note": "Random-timing baseline keeps each human event's kind and direction but places it at a uniformly random bar in the same session; it isolates timing skill.",
+      "tolerances": {
+        "1": {
+          "f1": 0.070117,
+          "fn": 557,
+          "fp": 557,
+          "insufficient": false,
+          "name": "oracle-kind-and-direction-random-timing",
+          "precision": 0.070117,
+          "recall": 0.070117,
+          "tp": 42
+        },
+        "3": {
+          "f1": 0.136895,
+          "fn": 517,
+          "fp": 517,
+          "insufficient": false,
+          "name": "oracle-kind-and-direction-random-timing",
+          "precision": 0.136895,
+          "recall": 0.136895,
+          "tp": 82
+        },
+        "5": {
+          "f1": 0.205342,
+          "fn": 476,
+          "fp": 476,
+          "insufficient": false,
+          "name": "oracle-kind-and-direction-random-timing",
+          "precision": 0.205342,
+          "recall": 0.205342,
+          "tp": 123
+        }
+      }
+    },
+    "title_prior_day_type": {
+      "checkpoints": {
+        "bar_12": {
+          "accuracy": {
+            "ci95": [
+              0.566074,
+              0.776745
+            ],
+            "insufficient": false,
+            "n": 72,
+            "value": 0.680556
+          },
+          "engine_accuracy_on_same_subset": {
+            "ci95": [
+              0.175936,
+              0.375761
+            ],
+            "insufficient": false,
+            "n": 72,
+            "value": 0.263889
+          },
+          "lift_vs_title_prior": -0.416667,
+          "macro_f1": 0.51752,
+          "n": 72
+        },
+        "bar_24": {
+          "accuracy": {
+            "ci95": [
+              0.566074,
+              0.776745
+            ],
+            "insufficient": false,
+            "n": 72,
+            "value": 0.680556
+          },
+          "engine_accuracy_on_same_subset": {
+            "ci95": [
+              0.087506,
+              0.253225
+            ],
+            "insufficient": false,
+            "n": 72,
+            "value": 0.152778
+          },
+          "lift_vs_title_prior": -0.527778,
+          "macro_f1": 0.51752,
+          "n": 72
+        },
+        "bar_36": {
+          "accuracy": {
+            "ci95": [
+              0.566074,
+              0.776745
+            ],
+            "insufficient": false,
+            "n": 72,
+            "value": 0.680556
+          },
+          "engine_accuracy_on_same_subset": {
+            "ci95": [
+              0.021814,
+              0.134322
+            ],
+            "insufficient": false,
+            "n": 72,
+            "value": 0.055556
+          },
+          "lift_vs_title_prior": -0.625,
+          "macro_f1": 0.51752,
+          "n": 72
+        },
+        "eod": {
+          "accuracy": {
+            "ci95": [
+              0.566074,
+              0.776745
+            ],
+            "insufficient": false,
+            "n": 72,
+            "value": 0.680556
+          },
+          "engine_accuracy_on_same_subset": {
+            "ci95": [
+              0.067177,
+              0.220813
+            ],
+            "insufficient": false,
+            "n": 72,
+            "value": 0.125
+          },
+          "lift_vs_title_prior": -0.555556,
+          "macro_f1": 0.51752,
+          "n": 72
+        }
+      },
+      "eod_engine_vs_title_agreement": {
+        "ci95": [
+          0.021814,
+          0.134322
+        ],
+        "insufficient": false,
+        "n": 72,
+        "value": 0.055556
+      },
+      "eod_title_vs_label_accuracy": {
+        "ci95": [
+          0.566074,
+          0.776745
+        ],
+        "insufficient": false,
+        "n": 72,
+        "value": 0.680556
+      },
+      "note": "~0.7-0.8 vs on-chart reading (vision-vs-title 0.706 on 34 comparable)"
+    },
+    "tolerances": {
+      "1": {
+        "false_positives_per_day": {
+          "days_with_fp": 80,
+          "fp_per_day": 27.8125,
+          "fraction_days_with_fp": 1.0,
+          "n_sessions": 80,
+          "total_fp": 2225
+        },
+        "overall": {
+          "direction_agreement": {
+            "ci95": [
+              0.39197,
+              0.726228
+            ],
+            "insufficient": false,
+            "n": 30,
+            "value": 0.566667
+          },
+          "f1": 0.021023,
+          "f1_ci95": [
+            0.014942,
+            0.028531
+          ],
+          "fn": 569,
+          "fp": 2225,
+          "insufficient": false,
+          "latency": {
+            "insufficient": false,
+            "mean": 0,
+            "median": 0.0,
+            "n": 30,
+            "p25": -1.0,
+            "p75": 1.0
+          },
+          "precision": {
+            "ci95": [
+              0.009335,
+              0.018928
+            ],
+            "insufficient": false,
+            "n": 2255,
+            "value": 0.013304
+          },
+          "predicted": 2255,
+          "recall": {
+            "ci95": [
+              0.035304,
+              0.070597
+            ],
+            "insufficient": false,
+            "n": 599,
+            "value": 0.050083
+          },
+          "support": 599,
+          "tp": 30
+        },
+        "per_kind": {
+          "channel": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 74,
+            "fp": 3,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.561506
+              ],
+              "insufficient": true,
+              "n": 3,
+              "value": 0.0
+            },
+            "predicted": 3,
+            "recall": {
+              "ci95": [
+                0.0,
+                0.049352
+              ],
+              "insufficient": false,
+              "n": 74,
+              "value": 0.0
+            },
+            "support": 74,
+            "tp": 0
+          },
+          "double_bottom": {
+            "direction_agreement": {
+              "ci95": [
+                0.342372,
+                1.0
+              ],
+              "insufficient": true,
+              "n": 2,
+              "value": 1.0
+            },
+            "f1": 0.032787,
+            "f1_ci95": [
+              0.0,
+              0.083387
+            ],
+            "fn": 86,
+            "fp": 32,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": 0,
+              "median": 0.0,
+              "n": 2,
+              "p25": -0.5,
+              "p75": 0.5
+            },
+            "precision": {
+              "ci95": [
+                0.016282,
+                0.190939
+              ],
+              "insufficient": false,
+              "n": 34,
+              "value": 0.058824
+            },
+            "predicted": 34,
+            "recall": {
+              "ci95": [
+                0.006255,
+                0.079127
+              ],
+              "insufficient": false,
+              "n": 88,
+              "value": 0.022727
+            },
+            "support": 88,
+            "tp": 2
+          },
+          "double_top": {
+            "direction_agreement": {
+              "ci95": [
+                0.438494,
+                1.0
+              ],
+              "insufficient": true,
+              "n": 3,
+              "value": 1.0
+            },
+            "f1": 0.050847,
+            "f1_ci95": [
+              0.0,
+              0.111179
+            ],
+            "fn": 74,
+            "fp": 38,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": 0.6667,
+              "median": 1,
+              "n": 3,
+              "p25": 0.5,
+              "p75": 1.0
+            },
+            "precision": {
+              "ci95": [
+                0.025197,
+                0.194277
+              ],
+              "insufficient": false,
+              "n": 41,
+              "value": 0.073171
+            },
+            "predicted": 41,
+            "recall": {
+              "ci95": [
+                0.013338,
+                0.108402
+              ],
+              "insufficient": false,
+              "n": 77,
+              "value": 0.038961
+            },
+            "support": 77,
+            "tp": 3
+          },
+          "failed_breakout": {
+            "direction_agreement": {
+              "ci95": [
+                0.094529,
+                0.905471
+              ],
+              "insufficient": true,
+              "n": 2,
+              "value": 0.5
+            },
+            "f1": 0.020833,
+            "f1_ci95": [
+              0.0,
+              0.057157
+            ],
+            "fn": 62,
+            "fp": 126,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": 0.5,
+              "median": 0.5,
+              "n": 2,
+              "p25": 0.25,
+              "p75": 0.75
+            },
+            "precision": {
+              "ci95": [
+                0.004295,
+                0.055182
+              ],
+              "insufficient": false,
+              "n": 128,
+              "value": 0.015625
+            },
+            "predicted": 128,
+            "recall": {
+              "ci95": [
+                0.008612,
+                0.106975
+              ],
+              "insufficient": false,
+              "n": 64,
+              "value": 0.03125
+            },
+            "support": 64,
+            "tp": 2
+          },
+          "h1": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 1,
+            "fp": 69,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.052739
+              ],
+              "insufficient": false,
+              "n": 69,
+              "value": 0.0
+            },
+            "predicted": 69,
+            "recall": {
+              "ci95": [
+                0.0,
+                0.793457
+              ],
+              "insufficient": true,
+              "n": 1,
+              "value": 0.0
+            },
+            "support": 1,
+            "tp": 0
+          },
+          "h2": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 8,
+            "fp": 25,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.133196
+              ],
+              "insufficient": false,
+              "n": 25,
+              "value": 0.0
+            },
+            "predicted": 25,
+            "recall": {
+              "ci95": [
+                0.0,
+                0.324416
+              ],
+              "insufficient": true,
+              "n": 8,
+              "value": 0.0
+            },
+            "support": 8,
+            "tp": 0
+          },
+          "l1": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 0,
+            "fp": 55,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.065287
+              ],
+              "insufficient": false,
+              "n": 55,
+              "value": 0.0
+            },
+            "predicted": 55,
+            "recall": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "support": 0,
+            "tp": 0
+          },
+          "l2": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 2,
+            "fp": 20,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.16113
+              ],
+              "insufficient": false,
+              "n": 20,
+              "value": 0.0
+            },
+            "predicted": 20,
+            "recall": {
+              "ci95": [
+                0.0,
+                0.657628
+              ],
+              "insufficient": true,
+              "n": 2,
+              "value": 0.0
+            },
+            "support": 2,
+            "tp": 0
+          },
+          "major_bear_surprise": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 2,
+            "fp": 10,
+            "insufficient": true,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.27754
+              ],
+              "insufficient": true,
+              "n": 10,
+              "value": 0.0
+            },
+            "predicted": 10,
+            "recall": {
+              "ci95": [
+                0.0,
+                0.657628
+              ],
+              "insufficient": true,
+              "n": 2,
+              "value": 0.0
+            },
+            "support": 2,
+            "tp": 0
+          },
+          "major_bull_surprise": {
+            "direction_agreement": {
+              "ci95": [
+                0.206543,
+                1.0
+              ],
+              "insufficient": true,
+              "n": 1,
+              "value": 1.0
+            },
+            "f1": 0.111111,
+            "f1_ci95": [
+              0.0,
+              0.352941
+            ],
+            "fn": 2,
+            "fp": 14,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": -1,
+              "median": -1,
+              "n": 1,
+              "p25": -1,
+              "p75": -1
+            },
+            "precision": {
+              "ci95": [
+                0.011867,
+                0.298171
+              ],
+              "insufficient": false,
+              "n": 15,
+              "value": 0.066667
+            },
+            "predicted": 15,
+            "recall": {
+              "ci95": [
+                0.06149,
+                0.792345
+              ],
+              "insufficient": true,
+              "n": 3,
+              "value": 0.333333
+            },
+            "support": 3,
+            "tp": 1
+          },
+          "major_trend_reversal": {
+            "direction_agreement": {
+              "ci95": [
+                0.206543,
+                1.0
+              ],
+              "insufficient": true,
+              "n": 1,
+              "value": 1.0
+            },
+            "f1": 0.010989,
+            "f1_ci95": [
+              0.0,
+              0.03143
+            ],
+            "fn": 10,
+            "fp": 170,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": 0,
+              "median": 0,
+              "n": 1,
+              "p25": 0,
+              "p75": 0
+            },
+            "precision": {
+              "ci95": [
+                0.001033,
+                0.032378
+              ],
+              "insufficient": false,
+              "n": 171,
+              "value": 0.005848
+            },
+            "predicted": 171,
+            "recall": {
+              "ci95": [
+                0.016232,
+                0.377365
+              ],
+              "insufficient": true,
+              "n": 11,
+              "value": 0.090909
+            },
+            "support": 11,
+            "tp": 1
+          },
+          "measured_move": {
+            "direction_agreement": {
+              "ci95": [
+                0.261648,
+                0.690371
+              ],
+              "insufficient": false,
+              "n": 17,
+              "value": 0.470588
+            },
+            "f1": 0.033597,
+            "f1_ci95": [
+              0.019554,
+              0.050107
+            ],
+            "fn": 52,
+            "fp": 926,
+            "insufficient": false,
+            "latency": {
+              "insufficient": false,
+              "mean": -0.0588,
+              "median": 0,
+              "n": 17,
+              "p25": -1.0,
+              "p75": 1.0
+            },
+            "precision": {
+              "ci95": [
+                0.011285,
+                0.028681
+              ],
+              "insufficient": false,
+              "n": 943,
+              "value": 0.018028
+            },
+            "predicted": 943,
+            "recall": {
+              "ci95": [
+                0.159896,
+                0.359609
+              ],
+              "insufficient": false,
+              "n": 69,
+              "value": 0.246377
+            },
+            "support": 69,
+            "tp": 17
+          },
+          "spike": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 20,
+            "fp": 3,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.561506
+              ],
+              "insufficient": true,
+              "n": 3,
+              "value": 0.0
+            },
+            "predicted": 3,
+            "recall": {
+              "ci95": [
+                0.0,
+                0.16113
+              ],
+              "insufficient": false,
+              "n": 20,
+              "value": 0.0
+            },
+            "support": 20,
+            "tp": 0
+          },
+          "trading_range_begin": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 36,
+            "fp": 200,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.018846
+              ],
+              "insufficient": false,
+              "n": 200,
+              "value": 0.0
+            },
+            "predicted": 200,
+            "recall": {
+              "ci95": [
+                0.0,
+                0.096422
+              ],
+              "insufficient": false,
+              "n": 36,
+              "value": 0.0
+            },
+            "support": 36,
+            "tp": 0
+          },
+          "trading_range_end": {
+            "direction_agreement": {
+              "ci95": [
+                0.0,
+                0.657628
+              ],
+              "insufficient": true,
+              "n": 2,
+              "value": 0.0
+            },
+            "f1": 0.021622,
+            "f1_ci95": [
+              0.0,
+              0.057176
+            ],
+            "fn": 32,
+            "fp": 149,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": 0,
+              "median": 0.0,
+              "n": 2,
+              "p25": 0.0,
+              "p75": 0.0
+            },
+            "precision": {
+              "ci95": [
+                0.00364,
+                0.047003
+              ],
+              "insufficient": false,
+              "n": 151,
+              "value": 0.013245
+            },
+            "predicted": 151,
+            "recall": {
+              "ci95": [
+                0.016282,
+                0.190939
+              ],
+              "insufficient": false,
+              "n": 34,
+              "value": 0.058824
+            },
+            "support": 34,
+            "tp": 2
+          },
+          "trend_line_break": {
+            "direction_agreement": {
+              "ci95": [
+                0.094529,
+                0.905471
+              ],
+              "insufficient": true,
+              "n": 2,
+              "value": 0.5
+            },
+            "f1": 0.010753,
+            "f1_ci95": [
+              0.0,
+              0.028409
+            ],
+            "fn": 5,
+            "fp": 363,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": -0.5,
+              "median": -0.5,
+              "n": 2,
+              "p25": -0.75,
+              "p75": -0.25
+            },
+            "precision": {
+              "ci95": [
+                0.001504,
+                0.019756
+              ],
+              "insufficient": false,
+              "n": 365,
+              "value": 0.005479
+            },
+            "predicted": 365,
+            "recall": {
+              "ci95": [
+                0.082217,
+                0.641071
+              ],
+              "insufficient": true,
+              "n": 7,
+              "value": 0.285714
+            },
+            "support": 7,
+            "tp": 2
+          },
+          "wedge": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 103,
+            "fp": 22,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.14866
+              ],
+              "insufficient": false,
+              "n": 22,
+              "value": 0.0
+            },
+            "predicted": 22,
+            "recall": {
+              "ci95": [
+                0.0,
+                0.035956
+              ],
+              "insufficient": false,
+              "n": 103,
+              "value": 0.0
+            },
+            "support": 103,
+            "tp": 0
+          }
+        }
+      },
+      "3": {
+        "false_positives_per_day": {
+          "days_with_fp": 80,
+          "fp_per_day": 27.4125,
+          "fraction_days_with_fp": 1.0,
+          "n_sessions": 80,
+          "total_fp": 2193
+        },
+        "overall": {
+          "direction_agreement": {
+            "ci95": [
+              0.488476,
+              0.724155
+            ],
+            "insufficient": false,
+            "n": 62,
+            "value": 0.612903
+          },
+          "f1": 0.043448,
+          "f1_ci95": [
+            0.032016,
+            0.056817
+          ],
+          "fn": 537,
+          "fp": 2193,
+          "insufficient": false,
+          "latency": {
+            "insufficient": false,
+            "mean": 0.2258,
+            "median": 0.0,
+            "n": 62,
+            "p25": -1.0,
+            "p75": 2.0
+          },
+          "precision": {
+            "ci95": [
+              0.021507,
+              0.035089
+            ],
+            "insufficient": false,
+            "n": 2255,
+            "value": 0.027494
+          },
+          "predicted": 2255,
+          "recall": {
+            "ci95": [
+              0.081585,
+              0.13048
+            ],
+            "insufficient": false,
+            "n": 599,
+            "value": 0.103506
+          },
+          "support": 599,
+          "tp": 62
+        },
+        "per_kind": {
+          "channel": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 74,
+            "fp": 3,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.561506
+              ],
+              "insufficient": true,
+              "n": 3,
+              "value": 0.0
+            },
+            "predicted": 3,
+            "recall": {
+              "ci95": [
+                0.0,
+                0.049352
+              ],
+              "insufficient": false,
+              "n": 74,
+              "value": 0.0
+            },
+            "support": 74,
+            "tp": 0
+          },
+          "double_bottom": {
+            "direction_agreement": {
+              "ci95": [
+                0.342372,
+                1.0
+              ],
+              "insufficient": true,
+              "n": 2,
+              "value": 1.0
+            },
+            "f1": 0.032787,
+            "f1_ci95": [
+              0.0,
+              0.076351
+            ],
+            "fn": 86,
+            "fp": 32,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": 0,
+              "median": 0.0,
+              "n": 2,
+              "p25": -0.5,
+              "p75": 0.5
+            },
+            "precision": {
+              "ci95": [
+                0.016282,
+                0.190939
+              ],
+              "insufficient": false,
+              "n": 34,
+              "value": 0.058824
+            },
+            "predicted": 34,
+            "recall": {
+              "ci95": [
+                0.006255,
+                0.079127
+              ],
+              "insufficient": false,
+              "n": 88,
+              "value": 0.022727
+            },
+            "support": 88,
+            "tp": 2
+          },
+          "double_top": {
+            "direction_agreement": {
+              "ci95": [
+                0.5101,
+                1.0
+              ],
+              "insufficient": true,
+              "n": 4,
+              "value": 1.0
+            },
+            "f1": 0.067797,
+            "f1_ci95": [
+              0.014885,
+              0.137998
+            ],
+            "fn": 73,
+            "fp": 37,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": 0,
+              "median": 0.5,
+              "n": 4,
+              "p25": -0.5,
+              "p75": 1.0
+            },
+            "precision": {
+              "ci95": [
+                0.038596,
+                0.22548
+              ],
+              "insufficient": false,
+              "n": 41,
+              "value": 0.097561
+            },
+            "predicted": 41,
+            "recall": {
+              "ci95": [
+                0.020384,
+                0.126095
+              ],
+              "insufficient": false,
+              "n": 77,
+              "value": 0.051948
+            },
+            "support": 77,
+            "tp": 4
+          },
+          "failed_breakout": {
+            "direction_agreement": {
+              "ci95": [
+                0.250454,
+                0.841783
+              ],
+              "insufficient": true,
+              "n": 7,
+              "value": 0.571429
+            },
+            "f1": 0.072917,
+            "f1_ci95": [
+              0.010581,
+              0.143112
+            ],
+            "fn": 57,
+            "fp": 121,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": 2,
+              "median": 2,
+              "n": 7,
+              "p25": 1.5,
+              "p75": 3.0
+            },
+            "precision": {
+              "ci95": [
+                0.02674,
+                0.108586
+              ],
+              "insufficient": false,
+              "n": 128,
+              "value": 0.054688
+            },
+            "predicted": 128,
+            "recall": {
+              "ci95": [
+                0.054,
+                0.208989
+              ],
+              "insufficient": false,
+              "n": 64,
+              "value": 0.109375
+            },
+            "support": 64,
+            "tp": 7
+          },
+          "h1": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 1,
+            "fp": 69,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.052739
+              ],
+              "insufficient": false,
+              "n": 69,
+              "value": 0.0
+            },
+            "predicted": 69,
+            "recall": {
+              "ci95": [
+                0.0,
+                0.793457
+              ],
+              "insufficient": true,
+              "n": 1,
+              "value": 0.0
+            },
+            "support": 1,
+            "tp": 0
+          },
+          "h2": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 8,
+            "fp": 25,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.133196
+              ],
+              "insufficient": false,
+              "n": 25,
+              "value": 0.0
+            },
+            "predicted": 25,
+            "recall": {
+              "ci95": [
+                0.0,
+                0.324416
+              ],
+              "insufficient": true,
+              "n": 8,
+              "value": 0.0
+            },
+            "support": 8,
+            "tp": 0
+          },
+          "l1": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 0,
+            "fp": 55,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.065287
+              ],
+              "insufficient": false,
+              "n": 55,
+              "value": 0.0
+            },
+            "predicted": 55,
+            "recall": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "support": 0,
+            "tp": 0
+          },
+          "l2": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 2,
+            "fp": 20,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.16113
+              ],
+              "insufficient": false,
+              "n": 20,
+              "value": 0.0
+            },
+            "predicted": 20,
+            "recall": {
+              "ci95": [
+                0.0,
+                0.657628
+              ],
+              "insufficient": true,
+              "n": 2,
+              "value": 0.0
+            },
+            "support": 2,
+            "tp": 0
+          },
+          "major_bear_surprise": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 2,
+            "fp": 10,
+            "insufficient": true,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.27754
+              ],
+              "insufficient": true,
+              "n": 10,
+              "value": 0.0
+            },
+            "predicted": 10,
+            "recall": {
+              "ci95": [
+                0.0,
+                0.657628
+              ],
+              "insufficient": true,
+              "n": 2,
+              "value": 0.0
+            },
+            "support": 2,
+            "tp": 0
+          },
+          "major_bull_surprise": {
+            "direction_agreement": {
+              "ci95": [
+                0.206543,
+                1.0
+              ],
+              "insufficient": true,
+              "n": 1,
+              "value": 1.0
+            },
+            "f1": 0.111111,
+            "f1_ci95": [
+              0.0,
+              0.353493
+            ],
+            "fn": 2,
+            "fp": 14,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": -1,
+              "median": -1,
+              "n": 1,
+              "p25": -1,
+              "p75": -1
+            },
+            "precision": {
+              "ci95": [
+                0.011867,
+                0.298171
+              ],
+              "insufficient": false,
+              "n": 15,
+              "value": 0.066667
+            },
+            "predicted": 15,
+            "recall": {
+              "ci95": [
+                0.06149,
+                0.792345
+              ],
+              "insufficient": true,
+              "n": 3,
+              "value": 0.333333
+            },
+            "support": 3,
+            "tp": 1
+          },
+          "major_trend_reversal": {
+            "direction_agreement": {
+              "ci95": [
+                0.342372,
+                1.0
+              ],
+              "insufficient": true,
+              "n": 2,
+              "value": 1.0
+            },
+            "f1": 0.021978,
+            "f1_ci95": [
+              0.0,
+              0.046591
+            ],
+            "fn": 9,
+            "fp": 169,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": 1.5,
+              "median": 1.5,
+              "n": 2,
+              "p25": 0.75,
+              "p75": 2.25
+            },
+            "precision": {
+              "ci95": [
+                0.003213,
+                0.041636
+              ],
+              "insufficient": false,
+              "n": 171,
+              "value": 0.011696
+            },
+            "predicted": 171,
+            "recall": {
+              "ci95": [
+                0.051367,
+                0.476986
+              ],
+              "insufficient": true,
+              "n": 11,
+              "value": 0.181818
+            },
+            "support": 11,
+            "tp": 2
+          },
+          "measured_move": {
+            "direction_agreement": {
+              "ci95": [
+                0.364492,
+                0.691309
+              ],
+              "insufficient": false,
+              "n": 32,
+              "value": 0.53125
+            },
+            "f1": 0.063241,
+            "f1_ci95": [
+              0.042448,
+              0.084423
+            ],
+            "fn": 37,
+            "fp": 911,
+            "insufficient": false,
+            "latency": {
+              "insufficient": false,
+              "mean": -0.5,
+              "median": -1.0,
+              "n": 32,
+              "p25": -2.0,
+              "p75": 1.0
+            },
+            "precision": {
+              "ci95": [
+                0.024138,
+                0.047512
+              ],
+              "insufficient": false,
+              "n": 943,
+              "value": 0.033934
+            },
+            "predicted": 943,
+            "recall": {
+              "ci95": [
+                0.35114,
+                0.580218
+              ],
+              "insufficient": false,
+              "n": 69,
+              "value": 0.463768
+            },
+            "support": 69,
+            "tp": 32
+          },
+          "spike": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 20,
+            "fp": 3,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.561506
+              ],
+              "insufficient": true,
+              "n": 3,
+              "value": 0.0
+            },
+            "predicted": 3,
+            "recall": {
+              "ci95": [
+                0.0,
+                0.16113
+              ],
+              "insufficient": false,
+              "n": 20,
+              "value": 0.0
+            },
+            "support": 20,
+            "tp": 0
+          },
+          "trading_range_begin": {
+            "direction_agreement": {
+              "ci95": [
+                0.5101,
+                1.0
+              ],
+              "insufficient": true,
+              "n": 4,
+              "value": 1.0
+            },
+            "f1": 0.033898,
+            "f1_ci95": [
+              0.008224,
+              0.070888
+            ],
+            "fn": 32,
+            "fp": 196,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": 2.5,
+              "median": 2.5,
+              "n": 4,
+              "p25": 2.0,
+              "p75": 3.0
+            },
+            "precision": {
+              "ci95": [
+                0.007804,
+                0.050288
+              ],
+              "insufficient": false,
+              "n": 200,
+              "value": 0.02
+            },
+            "predicted": 200,
+            "recall": {
+              "ci95": [
+                0.044066,
+                0.253151
+              ],
+              "insufficient": false,
+              "n": 36,
+              "value": 0.111111
+            },
+            "support": 36,
+            "tp": 4
+          },
+          "trading_range_end": {
+            "direction_agreement": {
+              "ci95": [
+                0.030053,
+                0.563509
+              ],
+              "insufficient": true,
+              "n": 6,
+              "value": 0.166667
+            },
+            "f1": 0.064865,
+            "f1_ci95": [
+              0.021371,
+              0.116345
+            ],
+            "fn": 28,
+            "fp": 145,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": 1.5,
+              "median": 2.0,
+              "n": 6,
+              "p25": 0.5,
+              "p75": 2.0
+            },
+            "precision": {
+              "ci95": [
+                0.018336,
+                0.083973
+              ],
+              "insufficient": false,
+              "n": 151,
+              "value": 0.039735
+            },
+            "predicted": 151,
+            "recall": {
+              "ci95": [
+                0.083489,
+                0.335141
+              ],
+              "insufficient": false,
+              "n": 34,
+              "value": 0.176471
+            },
+            "support": 34,
+            "tp": 6
+          },
+          "trend_line_break": {
+            "direction_agreement": {
+              "ci95": [
+                0.300636,
+                0.954414
+              ],
+              "insufficient": true,
+              "n": 4,
+              "value": 0.75
+            },
+            "f1": 0.021505,
+            "f1_ci95": [
+              0.005037,
+              0.042579
+            ],
+            "fn": 3,
+            "fp": 361,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": -1.25,
+              "median": -1.5,
+              "n": 4,
+              "p25": -2.0,
+              "p75": -0.75
+            },
+            "precision": {
+              "ci95": [
+                0.00427,
+                0.027835
+              ],
+              "insufficient": false,
+              "n": 365,
+              "value": 0.010959
+            },
+            "predicted": 365,
+            "recall": {
+              "ci95": [
+                0.250454,
+                0.841783
+              ],
+              "insufficient": true,
+              "n": 7,
+              "value": 0.571429
+            },
+            "support": 7,
+            "tp": 4
+          },
+          "wedge": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 103,
+            "fp": 22,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.14866
+              ],
+              "insufficient": false,
+              "n": 22,
+              "value": 0.0
+            },
+            "predicted": 22,
+            "recall": {
+              "ci95": [
+                0.0,
+                0.035956
+              ],
+              "insufficient": false,
+              "n": 103,
+              "value": 0.0
+            },
+            "support": 103,
+            "tp": 0
+          }
+        }
+      },
+      "5": {
+        "false_positives_per_day": {
+          "days_with_fp": 80,
+          "fp_per_day": 26.95,
+          "fraction_days_with_fp": 1.0,
+          "n_sessions": 80,
+          "total_fp": 2156
+        },
+        "lift_over_random_timing_f1": -0.135966,
+        "overall": {
+          "direction_agreement": {
+            "ci95": [
+              0.487396,
+              0.677907
+            ],
+            "insufficient": false,
+            "n": 99,
+            "value": 0.585859
+          },
+          "f1": 0.069376,
+          "f1_ci95": [
+            0.056454,
+            0.08129
+          ],
+          "fn": 500,
+          "fp": 2156,
+          "insufficient": false,
+          "latency": {
+            "insufficient": false,
+            "mean": 0.3636,
+            "median": 0,
+            "n": 99,
+            "p25": -2.0,
+            "p75": 3.0
+          },
+          "precision": {
+            "ci95": [
+              0.036194,
+              0.053163
+            ],
+            "insufficient": false,
+            "n": 2255,
+            "value": 0.043902
+          },
+          "predicted": 2255,
+          "recall": {
+            "ci95": [
+              0.137681,
+              0.197135
+            ],
+            "insufficient": false,
+            "n": 599,
+            "value": 0.165275
+          },
+          "support": 599,
+          "tp": 99
+        },
+        "per_kind": {
+          "channel": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 74,
+            "fp": 3,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.561506
+              ],
+              "insufficient": true,
+              "n": 3,
+              "value": 0.0
+            },
+            "predicted": 3,
+            "recall": {
+              "ci95": [
+                0.0,
+                0.049352
+              ],
+              "insufficient": false,
+              "n": 74,
+              "value": 0.0
+            },
+            "support": 74,
+            "tp": 0
+          },
+          "double_bottom": {
+            "direction_agreement": {
+              "ci95": [
+                0.438494,
+                1.0
+              ],
+              "insufficient": true,
+              "n": 3,
+              "value": 1.0
+            },
+            "f1": 0.04918,
+            "f1_ci95": [
+              0.0,
+              0.106195
+            ],
+            "fn": 85,
+            "fp": 31,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": 1.3333,
+              "median": 1,
+              "n": 3,
+              "p25": 0.0,
+              "p75": 2.5
+            },
+            "precision": {
+              "ci95": [
+                0.030465,
+                0.229608
+              ],
+              "insufficient": false,
+              "n": 34,
+              "value": 0.088235
+            },
+            "predicted": 34,
+            "recall": {
+              "ci95": [
+                0.011661,
+                0.095498
+              ],
+              "insufficient": false,
+              "n": 88,
+              "value": 0.034091
+            },
+            "support": 88,
+            "tp": 3
+          },
+          "double_top": {
+            "direction_agreement": {
+              "ci95": [
+                0.609657,
+                1.0
+              ],
+              "insufficient": true,
+              "n": 6,
+              "value": 1.0
+            },
+            "f1": 0.101695,
+            "f1_ci95": [
+              0.040384,
+              0.170751
+            ],
+            "fn": 71,
+            "fp": 35,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": 0,
+              "median": 0.5,
+              "n": 6,
+              "p25": -1.5,
+              "p75": 1.0
+            },
+            "precision": {
+              "ci95": [
+                0.068842,
+                0.284438
+              ],
+              "insufficient": false,
+              "n": 41,
+              "value": 0.146341
+            },
+            "predicted": 41,
+            "recall": {
+              "ci95": [
+                0.0362,
+                0.159758
+              ],
+              "insufficient": false,
+              "n": 77,
+              "value": 0.077922
+            },
+            "support": 77,
+            "tp": 6
+          },
+          "failed_breakout": {
+            "direction_agreement": {
+              "ci95": [
+                0.198242,
+                0.642536
+              ],
+              "insufficient": false,
+              "n": 15,
+              "value": 0.4
+            },
+            "f1": 0.15625,
+            "f1_ci95": [
+              0.077708,
+              0.248849
+            ],
+            "fn": 49,
+            "fp": 113,
+            "insufficient": false,
+            "latency": {
+              "insufficient": false,
+              "mean": 0.9333,
+              "median": 2,
+              "n": 15,
+              "p25": -2.0,
+              "p75": 3.5
+            },
+            "precision": {
+              "ci95": [
+                0.072316,
+                0.184368
+              ],
+              "insufficient": false,
+              "n": 128,
+              "value": 0.117188
+            },
+            "predicted": 128,
+            "recall": {
+              "ci95": [
+                0.147498,
+                0.351335
+              ],
+              "insufficient": false,
+              "n": 64,
+              "value": 0.234375
+            },
+            "support": 64,
+            "tp": 15
+          },
+          "h1": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 1,
+            "fp": 69,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.052739
+              ],
+              "insufficient": false,
+              "n": 69,
+              "value": 0.0
+            },
+            "predicted": 69,
+            "recall": {
+              "ci95": [
+                0.0,
+                0.793457
+              ],
+              "insufficient": true,
+              "n": 1,
+              "value": 0.0
+            },
+            "support": 1,
+            "tp": 0
+          },
+          "h2": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 8,
+            "fp": 25,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.133196
+              ],
+              "insufficient": false,
+              "n": 25,
+              "value": 0.0
+            },
+            "predicted": 25,
+            "recall": {
+              "ci95": [
+                0.0,
+                0.324416
+              ],
+              "insufficient": true,
+              "n": 8,
+              "value": 0.0
+            },
+            "support": 8,
+            "tp": 0
+          },
+          "l1": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 0,
+            "fp": 55,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.065287
+              ],
+              "insufficient": false,
+              "n": 55,
+              "value": 0.0
+            },
+            "predicted": 55,
+            "recall": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "support": 0,
+            "tp": 0
+          },
+          "l2": {
+            "direction_agreement": {
+              "ci95": [
+                0.206543,
+                1.0
+              ],
+              "insufficient": true,
+              "n": 1,
+              "value": 1.0
+            },
+            "f1": 0.090909,
+            "f1_ci95": [
+              0.0,
+              0.26087
+            ],
+            "fn": 1,
+            "fp": 19,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": 4,
+              "median": 4,
+              "n": 1,
+              "p25": 4,
+              "p75": 4
+            },
+            "precision": {
+              "ci95": [
+                0.008881,
+                0.236136
+              ],
+              "insufficient": false,
+              "n": 20,
+              "value": 0.05
+            },
+            "predicted": 20,
+            "recall": {
+              "ci95": [
+                0.094529,
+                0.905471
+              ],
+              "insufficient": true,
+              "n": 2,
+              "value": 0.5
+            },
+            "support": 2,
+            "tp": 1
+          },
+          "major_bear_surprise": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 2,
+            "fp": 10,
+            "insufficient": true,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.27754
+              ],
+              "insufficient": true,
+              "n": 10,
+              "value": 0.0
+            },
+            "predicted": 10,
+            "recall": {
+              "ci95": [
+                0.0,
+                0.657628
+              ],
+              "insufficient": true,
+              "n": 2,
+              "value": 0.0
+            },
+            "support": 2,
+            "tp": 0
+          },
+          "major_bull_surprise": {
+            "direction_agreement": {
+              "ci95": [
+                0.206543,
+                1.0
+              ],
+              "insufficient": true,
+              "n": 1,
+              "value": 1.0
+            },
+            "f1": 0.111111,
+            "f1_ci95": [
+              0.0,
+              0.352941
+            ],
+            "fn": 2,
+            "fp": 14,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": -1,
+              "median": -1,
+              "n": 1,
+              "p25": -1,
+              "p75": -1
+            },
+            "precision": {
+              "ci95": [
+                0.011867,
+                0.298171
+              ],
+              "insufficient": false,
+              "n": 15,
+              "value": 0.066667
+            },
+            "predicted": 15,
+            "recall": {
+              "ci95": [
+                0.06149,
+                0.792345
+              ],
+              "insufficient": true,
+              "n": 3,
+              "value": 0.333333
+            },
+            "support": 3,
+            "tp": 1
+          },
+          "major_trend_reversal": {
+            "direction_agreement": {
+              "ci95": [
+                0.207655,
+                0.93851
+              ],
+              "insufficient": true,
+              "n": 3,
+              "value": 0.666667
+            },
+            "f1": 0.032967,
+            "f1_ci95": [
+              0.0,
+              0.073301
+            ],
+            "fn": 8,
+            "fp": 168,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": -0.6667,
+              "median": 0,
+              "n": 3,
+              "p25": -2.5,
+              "p75": 1.5
+            },
+            "precision": {
+              "ci95": [
+                0.005984,
+                0.050305
+              ],
+              "insufficient": false,
+              "n": 171,
+              "value": 0.017544
+            },
+            "predicted": 171,
+            "recall": {
+              "ci95": [
+                0.097459,
+                0.56565
+              ],
+              "insufficient": true,
+              "n": 11,
+              "value": 0.272727
+            },
+            "support": 11,
+            "tp": 3
+          },
+          "measured_move": {
+            "direction_agreement": {
+              "ci95": [
+                0.387462,
+                0.67944
+              ],
+              "insufficient": false,
+              "n": 41,
+              "value": 0.536585
+            },
+            "f1": 0.081028,
+            "f1_ci95": [
+              0.058203,
+              0.099878
+            ],
+            "fn": 28,
+            "fp": 902,
+            "insufficient": false,
+            "latency": {
+              "insufficient": false,
+              "mean": -0.122,
+              "median": 0,
+              "n": 41,
+              "p25": -2.0,
+              "p75": 1.0
+            },
+            "precision": {
+              "ci95": [
+                0.032209,
+                0.058452
+              ],
+              "insufficient": false,
+              "n": 943,
+              "value": 0.043478
+            },
+            "predicted": 943,
+            "recall": {
+              "ci95": [
+                0.476357,
+                0.702113
+              ],
+              "insufficient": false,
+              "n": 69,
+              "value": 0.594203
+            },
+            "support": 69,
+            "tp": 41
+          },
+          "spike": {
+            "direction_agreement": {
+              "ci95": null,
+              "insufficient": true,
+              "n": 0,
+              "value": 0.0
+            },
+            "f1": 0.0,
+            "f1_ci95": [
+              0.0,
+              0.0
+            ],
+            "fn": 20,
+            "fp": 3,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": null,
+              "median": null,
+              "n": 0,
+              "p25": null,
+              "p75": null
+            },
+            "precision": {
+              "ci95": [
+                0.0,
+                0.561506
+              ],
+              "insufficient": true,
+              "n": 3,
+              "value": 0.0
+            },
+            "predicted": 3,
+            "recall": {
+              "ci95": [
+                0.0,
+                0.16113
+              ],
+              "insufficient": false,
+              "n": 20,
+              "value": 0.0
+            },
+            "support": 20,
+            "tp": 0
+          },
+          "trading_range_begin": {
+            "direction_agreement": {
+              "ci95": [
+                0.74116,
+                1.0
+              ],
+              "insufficient": true,
+              "n": 11,
+              "value": 1.0
+            },
+            "f1": 0.09322,
+            "f1_ci95": [
+              0.056665,
+              0.133346
+            ],
+            "fn": 25,
+            "fp": 189,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": 0.7273,
+              "median": 2,
+              "n": 11,
+              "p25": -4.0,
+              "p75": 4.0
+            },
+            "precision": {
+              "ci95": [
+                0.030985,
+                0.095788
+              ],
+              "insufficient": false,
+              "n": 200,
+              "value": 0.055
+            },
+            "predicted": 200,
+            "recall": {
+              "ci95": [
+                0.180043,
+                0.468566
+              ],
+              "insufficient": false,
+              "n": 36,
+              "value": 0.305556
+            },
+            "support": 36,
+            "tp": 11
+          },
+          "trading_range_end": {
+            "direction_agreement": {
+              "ci95": [
+                0.016232,
+                0.377365
+              ],
+              "insufficient": true,
+              "n": 11,
+              "value": 0.090909
+            },
+            "f1": 0.118919,
+            "f1_ci95": [
+              0.058391,
+              0.177953
+            ],
+            "fn": 23,
+            "fp": 140,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": 2.1818,
+              "median": 2,
+              "n": 11,
+              "p25": 1.0,
+              "p75": 4.5
+            },
+            "precision": {
+              "ci95": [
+                0.041161,
+                0.12573
+              ],
+              "insufficient": false,
+              "n": 151,
+              "value": 0.072848
+            },
+            "predicted": 151,
+            "recall": {
+              "ci95": [
+                0.191315,
+                0.491574
+              ],
+              "insufficient": false,
+              "n": 34,
+              "value": 0.323529
+            },
+            "support": 34,
+            "tp": 11
+          },
+          "trend_line_break": {
+            "direction_agreement": {
+              "ci95": [
+                0.375528,
+                0.963777
+              ],
+              "insufficient": true,
+              "n": 5,
+              "value": 0.8
+            },
+            "f1": 0.026882,
+            "f1_ci95": [
+              0.005568,
+              0.050317
+            ],
+            "fn": 2,
+            "fp": 360,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": -0.2,
+              "median": -1,
+              "n": 5,
+              "p25": -2.0,
+              "p75": 0.0
+            },
+            "precision": {
+              "ci95": [
+                0.005865,
+                0.031662
+              ],
+              "insufficient": false,
+              "n": 365,
+              "value": 0.013699
+            },
+            "predicted": 365,
+            "recall": {
+              "ci95": [
+                0.358929,
+                0.917783
+              ],
+              "insufficient": true,
+              "n": 7,
+              "value": 0.714286
+            },
+            "support": 7,
+            "tp": 5
+          },
+          "wedge": {
+            "direction_agreement": {
+              "ci95": [
+                0.094529,
+                0.905471
+              ],
+              "insufficient": true,
+              "n": 2,
+              "value": 0.5
+            },
+            "f1": 0.032,
+            "f1_ci95": [
+              0.0,
+              0.080837
+            ],
+            "fn": 101,
+            "fp": 20,
+            "insufficient": false,
+            "latency": {
+              "insufficient": true,
+              "mean": -4.5,
+              "median": -4.5,
+              "n": 2,
+              "p25": -4.75,
+              "p75": -4.25
+            },
+            "precision": {
+              "ci95": [
+                0.025295,
+                0.278154
+              ],
+              "insufficient": false,
+              "n": 22,
+              "value": 0.090909
+            },
+            "predicted": 22,
+            "recall": {
+              "ci95": [
+                0.005341,
+                0.068054
+              ],
+              "insufficient": false,
+              "n": 103,
+              "value": 0.019417
+            },
+            "support": 103,
+            "tp": 2
+          }
+        }
+      }
+    }
+  },
+  "generated_at": "2026-12-22T07:17:41+00:00",
+  "load": {
+    "date_range_end": "2026-07-22",
+    "date_range_start": "2026-03-04",
+    "excluded": {
+      "unresolved_date": 1
+    },
+    "majority_day_type_source": "dev artifact",
+    "n_gold_sample_ids": 95,
+    "n_labeled_resolved": 80,
+    "n_split_ids": 81,
+    "split": "test",
+    "split_rule": "frozen Gold-Test sample ids (sample_gold_test.json)",
+    "test_start_date": "2026-03-05"
+  },
+  "schema_version": 1,
+  "split": "test",
+  "taxonomy_version": "1.3"
+}
